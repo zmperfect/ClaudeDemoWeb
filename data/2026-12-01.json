@@ -1,0 +1,280 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "百度开放 Unlimited-SVG，将位图重绘为可编辑的矢量图",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "summary": "模型先把 2048 × 2048 图像编码为 1024 个视觉词元，再逐步生成 SVG 路径，每个解码词元约激活 5 亿个参数。百度同时发布了权重和推理代码，生成结果可在矢量编辑器中继续修改。",
+      "source": "百度 ERNIE 多模态团队模型卡的发布记录，2026-12-01 发布。2026-12-01 核验并归档。",
+      "highlight": "可用带小字、细线和曲线的素材检查矢量化结果，重点看放大后的边缘与文字是否完整。",
+      "tags": [
+        "Vector Graphics",
+        "Vision-Language Models",
+        "Image Vectorization"
+      ],
+      "id": 1,
+      "time": "2026-12-01",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Cursor 更名为 Grok Build，桌面和终端共用智能体执行框架",
+      "url": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623",
+      "summary": "团队把桌面与终端编程工具统一到 Grok Build 名下。桌面端重写的智能体窗口进入公开测试，成员可在同一项目内共享任务上下文。终端版接入 Cursor 的智能体执行框架，并支持第三方模型。",
+      "source": "Cursor 团队官方公告，北京时间 2026-12-01 02:38 发布（UTC 11 月 30 日）。2026-12-01 核验并归档。",
+      "highlight": "多人协作时可以共享项目上下文，个人仍可从终端选择模型并接手运行中的任务。",
+      "tags": [
+        "Coding Agents",
+        "Team Collaboration",
+        "Developer Tools"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 2,
+      "time": "2026-12-01",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Ai2 发布 Olmicro，开放五种规模的模型和中间训练检查点",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "summary": "五个基础模型从 2.75 亿到 27 亿参数，使用相同训练方案，结合循环层与全注意力层，均支持 64K 上下文。团队公开中间检查点，并用同一组数学推理任务展示不同规模模型接受后训练后的变化。",
+      "source": "Ai2 团队发布说明，北京时间 2026-12-01 00:17 发布（UTC 11 月 30 日）。2026-12-01 核验并归档。",
+      "highlight": "用同一份题集测试不同训练阶段的检查点，可以区分参数规模和训练进度对表现的影响。",
+      "tags": [
+        "Open Models",
+        "Training Checkpoints",
+        "Hybrid Architecture"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 3,
+      "time": "2026-12-01",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Mistral 的 Clipstral 让文字、图片和视频共用一个检索索引",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "summary": "Clipstral 将多语言文字、图片和视频映射到同一个向量空间，支持按原始宽高比处理视觉输入。用户既能用文字查找相应片段，也能用图片查相似视频，权重和推理代码以 Apache 2.0 许可发布。",
+      "source": "Mistral 官方模型公告，2026-11-30 发布。2026-12-01 核验并归档。",
+      "highlight": "媒体库可以用相同的近邻检索流程做跨语言搜索、视觉去重和素材分类。",
+      "tags": [
+        "Multimodal Embeddings",
+        "Video Retrieval",
+        "Semantic Search"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 4,
+      "time": "2026-12-01",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Claude Code 的本地代码审查开始读取仓库级 REVIEW.md",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "summary": "2.1.333 版的本地代码审查会读取仓库默认分支根目录中的 REVIEW.md。工作流中的某个智能体也可以单独停止，同一工作流中的其他智能体可继续运行。",
+      "source": "Anthropic 官方版本记录，北京时间 2026-12-01 06:30 发布（UTC 11 月 30 日）。2026-12-01 核验并归档。",
+      "highlight": "团队可以把审查时反复提醒的规则写进版本库，并在并行任务中只停掉需要调整的那一项。",
+      "tags": [
+        "Code Review",
+        "Coding Agents",
+        "Workflow"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 5,
+      "time": "2026-12-01",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Langfuse 4.90.0 让监控、仪表盘和 API 查询计费单位",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.90.0",
+      "summary": "新版本把计费单位指标接入仪表盘、Metrics API v2、MCP 和监控，方便在不同入口核对用量。AI 网关的概览页增加用户预算指示，并支持通过 AWS IAM 角色连接 Bedrock。",
+      "source": "Langfuse 官方版本记录，北京时间 2026-12-01 01:43 发布（UTC 11 月 30 日）。2026-12-01 核验并归档。",
+      "highlight": "做模型用量告警时，可以让人工查看的面板与自动监控使用同一项指标。",
+      "tags": [
+        "Observability",
+        "Usage Metrics",
+        "AI Gateway"
+      ],
+      "id": 6,
+      "time": "2026-12-01",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "从 Transformers 源码找到模型架构与权重的对应关系",
+      "url": "https://huggingface.co/blog/TensorCruncher/transformers-guide",
+      "summary": "作者结合为 TransformerLens 适配模型的经历，介绍如何从检查点配置找到 Transformers 中对应的架构实现。教程比较配置文件、模块化定义与生成的建模文件，并展示如何把不同模型的层名映射到统一接口。",
+      "source": "TransformerLens 贡献者 Syed Adil Ahmed 的开发笔记，2026-11-30 发布。2026-12-01 核验并归档。",
+      "highlight": "接入新架构或定位激活值时，可以沿着配置、模型类、层名三个位置核对实现。",
+      "tags": [
+        "Transformers",
+        "Model Architecture",
+        "Interpretability"
+      ],
+      "id": 7,
+      "time": "2026-12-01",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Skill-Venus 让智能体按当前步骤检索技能",
+      "url": "https://github.com/inclusionAI/Skill-Venus",
+      "summary": "任务开始后，智能体可根据当前步骤提出新查询，读取候选技能，再决定是否载入。作者用近十万项可执行任务收集轨迹，用技能是否被采用、能否推动任务进展等信号训练检索器。",
+      "source": "作者项目仓库及论文 arXiv:2611.38132，首版于 2026-11-27（UTC）提交，入选 2026-12-01 Hugging Face Daily Papers。2026-12-01 核验并归档。",
+      "highlight": "技能库扩大时，除了离线检索准确率，还可以测量每次完成任务所需的搜索次数。",
+      "tags": [
+        "Skill Retrieval",
+        "Tool Use",
+        "Contrastive Learning"
+      ],
+      "topic": [
+        "agent",
+        "rag"
+      ],
+      "id": 8,
+      "time": "2026-12-01",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "MeT 把视频模型能够保留的历史状态变成独立可调参数",
+      "url": "https://arxiv.org/abs/2611.37432",
+      "summary": "模型逐帧更新分层记忆，再把记忆读回当前视觉表示。即使视频变长，需要保留的状态大小也有固定上限。作者固定视觉主干并改变记忆宽度，在动作识别实验中分别测量准确率、峰值显存和逐帧延迟。",
+      "source": "作者论文 arXiv:2611.37432，首版于 2026-11-27（UTC）提交，入选 2026-12-01 Hugging Face Daily Papers。2026-12-01 核验并归档。",
+      "highlight": "处理长视频流时，可用这组消融实验判断增加记忆容量是否比加宽主干更合算。",
+      "tags": [
+        "Video Understanding",
+        "Recurrent Memory",
+        "Vision Transformers"
+      ],
+      "topic": [
+        "memory"
+      ],
+      "id": 9,
+      "time": "2026-12-01",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "LiT 随机选取少量原始权重，研究连续微调中的遗忘",
+      "url": "https://arxiv.org/abs/2611.41224",
+      "summary": "LiT 固定随机抽取的一组权重坐标，训练时直接更新这些位置。作者在可训练参数量相同的条件下与 LoRA 比较，在 TRACE 的连续学习实验中观察到，LiT 对较早任务的保留更好。",
+      "source": "作者论文 arXiv:2611.41224，首版于 2026-11-30（UTC）提交，入选 2026-12-01 Hugging Face Daily Papers。2026-12-01 核验并归档。",
+      "highlight": "微调预算紧张时，可以同时对照新任务得分和旧任务遗忘幅度。",
+      "tags": [
+        "Continual Learning",
+        "Parameter-Efficient Training",
+        "LoRA"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 10,
+      "time": "2026-12-01",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "LiveCue 帮视频助手判断何时该主动提醒",
+      "url": "https://arxiv.org/abs/2611.40933",
+      "summary": "LiveCue 根据用户意图选取交互规则，记录已经播报的内容，再安排下一次推理的时间。作者保持视觉语言模型的权重固定，在六项主动交互基准中测试等待、首次报告与后续更新的表现。",
+      "source": "作者论文 arXiv:2611.40933，首版于 2026-11-30（UTC）提交，入选 2026-12-01 Hugging Face Daily Papers。2026-12-01 核验并归档。",
+      "highlight": "适合检验实时助手会不会错过事件，也能判断它会不会反复打断用户。",
+      "tags": [
+        "Streaming Video",
+        "Proactive Assistants",
+        "Interaction State"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 11,
+      "time": "2026-12-01",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Kiln 只更新被选中的网格区域，保留三维模型的其余部分",
+      "url": "https://arxiv.org/abs/2611.37349",
+      "summary": "Kiln 把网格顶点的隐表示绑定到三维锚点，编辑时只更新目标区域。作者在三角形与四边形网格上测试局部修改、拓扑修复和顶点数控制，使用户能够在给定复杂度下调整形状。",
+      "source": "作者论文 arXiv:2611.37349，首版于 2026-11-27（UTC）提交，入选 2026-12-01 Hugging Face Daily Papers。2026-12-01 核验并归档。",
+      "highlight": "制作游戏或动画资产时，可以分别检查编辑区域的几何质量和周围拓扑是否保持完好。",
+      "tags": [
+        "3D Graphics",
+        "Mesh Editing",
+        "Flow Matching"
+      ],
+      "id": 12,
+      "time": "2026-12-01",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "FrontierVideo 用可编辑工程和渲染成片考查视频编程智能体",
+      "url": "https://github.com/FrontierVideo/FrontierVideo",
+      "summary": "基准包含五类共 100 项制作任务，每项都要求交付可编辑工程和成片。复刻任务运行工程并逐对象核对属性，按剧本创作的任务则从镜头中检查指定对象和事件，允许实现者自行决定视觉风格。",
+      "source": "作者项目仓库及论文 arXiv:2611.39988，首版于 2026-11-29（UTC）提交，入选 2026-12-01 Hugging Face Daily Papers。2026-12-01 核验并归档。",
+      "highlight": "验收视频生成工具时，这套方法能区分工程是否可修改、对象是否出现、镜头是否符合要求。",
+      "tags": [
+        "Video Production",
+        "Coding Agents",
+        "Evaluation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 13,
+      "time": "2026-12-01",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "FrontierSD 找出长任务中智能体最先失手的步骤，再做局部蒸馏",
+      "url": "https://arxiv.org/abs/2611.40408",
+      "summary": "方法根据轨迹定位智能体尚未稳定掌握的步骤，从事后信息提炼出规则，再把规则引导的决策蒸馏回原始上下文。作者在两种规模的 Qwen3 上评测，报告该方法提高了 WebShop 等环境中的任务成功率，测试阶段无需提供规则。",
+      "source": "作者论文 arXiv:2611.40408，首版于 2026-11-30（UTC）提交，入选 2026-12-01 Hugging Face Daily Papers。2026-12-01 核验并归档。",
+      "highlight": "训练中记录首次失手的位置，有助于判断新一轮训练该优先覆盖哪一段轨迹。",
+      "tags": [
+        "Self-Distillation",
+        "Long-Horizon Tasks",
+        "Reinforcement Learning"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 14,
+      "time": "2026-12-01",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "AAAWorld 让评审先试玩，再判断生成游戏还原了多少体验",
+      "url": "https://github.com/InfRec-Cardinal/AAAWorld",
+      "summary": "AAAWorld 以 15 个大类的 1001 款游戏作为参照，记录试玩画面与操作，再请评审判断生成版本达到原作体验的程度。作者发现，同一批系统在自动清单和玩家评分中的排名会变化，多轮制作中玩家反馈也有助于改善可玩性。",
+      "source": "作者项目仓库及论文 arXiv:2611.38800，首版于 2026-11-28（UTC）提交，入选 2026-12-01 Hugging Face Daily Papers。2026-12-01 核验并归档。",
+      "highlight": "验收生成游戏时，可以把自动检查和试玩记录放在一起，看哪类操作问题被清单漏掉。",
+      "tags": [
+        "Game Generation",
+        "Human Evaluation",
+        "Coding Agents"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 15,
+      "time": "2026-12-01",
+      "stars": null
+    }
+  ]
+}

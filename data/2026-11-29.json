@@ -1,0 +1,267 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "Moeru AI 发布面向对话与创作的 Verre 预览权重",
+      "url": "https://blog.moeru.ai/introducing-verre/",
+      "summary": "Verre 在 Inkling 2 Mini 上做后训练，保留视觉编码器和 DSpark 推测解码，提供完整权重、GGUF 文件与 LoRA 适配器。团队用相同提示展示了基座和新模型在中文对话、日语写作与角色扮演中的回答，便于比较语气与表达方式。",
+      "source": "Moeru AI 官方发布文章及模型首发提交，2026-11-29 发布。2026-12-01 核验，归档至 2026-11-29 日报。",
+      "highlight": "完整权重和单独的适配器都已公开，可以用自己的提示测试风格变化。",
+      "tags": [
+        "Open Weights",
+        "LoRA",
+        "Creative Writing"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 1,
+      "time": "2026-11-29",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "kniv v8 在写入事实前回到原文检查否定、计划和转述",
+      "url": "https://huggingface.co/blog/dragonscale-ai/introducing-kniv-v8",
+      "summary": "kniv v8 先按指定的实体和关系提取候选事实，再用第二个编码器判断原文究竟是在肯定、否定、计划还是转述。作者发布了六种大小的英文模型，并报告在召回率相同的条件下，精确率较对应的 v7.1 模型高 14 至 24 个百分点。",
+      "source": "Dragonscale AI 作者发布于 Hugging Face，2026-11-29。2026-12-01 核验，归档至 2026-11-29 日报。",
+      "highlight": "保存对话记忆时，可以先检查一句话的语气，避免把尚未发生的计划写成既成事实。",
+      "tags": [
+        "Information Extraction",
+        "Fact Verification",
+        "Encoders"
+      ],
+      "topic": [
+        "memory"
+      ],
+      "id": 2,
+      "time": "2026-11-29",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "用留出的法规章节检验嵌入模型能否找到相似条文",
+      "url": "https://huggingface.co/blog/nitya-gupta/hipaa-retriever-fine-tuning",
+      "summary": "作者将美国 HIPAA 监管文本按章节切分，为段落合成提问，并微调 bge-base 检索器。为了减少同一章节出现在训练和验证两侧的影响，实验按法规留出测试材料。在仅含 33 个验证分块的候选库上，NDCG@10 从 0.880 提升至 0.926。",
+      "source": "Nitya Gupta 发布于 Hugging Face，UTC 2026-11-28 23:35，北京时间 2026-11-29 07:35。2026-12-01 核验，归档至 2026-11-29 日报。",
+      "highlight": "评测领域检索时，候选库大小和训练集切分方式都会影响分数，文中分别给出了对照。",
+      "tags": [
+        "Dense Retrieval",
+        "Domain Adaptation",
+        "Retrieval Evaluation"
+      ],
+      "topic": [
+        "rag",
+        "post-training"
+      ],
+      "id": 3,
+      "time": "2026-11-29",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Phonon 1.5 让本地听写结合声学重评分和屏幕词汇",
+      "url": "https://github.com/Infatoshi/phonon/releases/tag/v1.5.0",
+      "summary": "Phonon 的新版本用 Parakeet 对候选转写重新做声学评分，并提取屏幕上的词汇作为听写上下文。macOS、Windows 和 Linux 均支持自定义单键或组合键，发布页还提供命令行和 MCP 入口。",
+      "source": "Phonon 官方 v1.5.0 发布记录，UTC 2026-11-28 19:43，北京时间 2026-11-29 03:43。2026-12-01 核验，归档至 2026-11-29 日报。",
+      "highlight": "测试会议术语或代码标识符的听写时，可以对比屏幕上有无这些词对转写的影响。",
+      "tags": [
+        "Speech Recognition",
+        "Dictation",
+        "On-device AI"
+      ],
+      "id": 4,
+      "time": "2026-11-29",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "如何估算 12 GB 显卡在长上下文下的实际显存需求",
+      "url": "https://huggingface.co/blog/carloscbrls/will-it-fit-sizing-local-llms-on-a-12-gb-gpu-the-m",
+      "summary": "作者把显存预算拆成量化权重、随词元数增长的 KV 缓存和运行时缓冲区。以 Qwen3-8B 的 Q4_K_M 权重、半精度缓存和 32K 上下文为例，按文中假设估算两者分别占 4.40 GB 和 4.82 GB，加上缓冲区共约 10.02 GB。",
+      "source": "Carlos 的本地推理容量估算教程，Hugging Face 于 2026-11-29 发布。2026-12-01 核验，归档至 2026-11-29 日报。",
+      "highlight": "确定能否容纳完整文档时，输入长度和缓存精度与参数量同样值得先算清楚。",
+      "tags": [
+        "VRAM",
+        "KV Cache",
+        "Quantization"
+      ],
+      "id": 5,
+      "time": "2026-11-29",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "llama.cpp 减少分词阶段重复的 UTF-8 转换",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12842",
+      "summary": "b12842 在分词路径中直接处理已经有效的 UTF-8 字节，并省掉按字节进行的字符串复制。贡献者用约 180 KB 文本做交错测试，llama-bpe 词表的中位分词时间从 9.98 毫秒降至 5.99 毫秒，其他词表的收益较小。",
+      "source": "ggml-org 构建 b12842 及关联 PR #33164，UTC 2026-11-28 21:59 发布，北京时间 2026-11-29 05:59。2026-12-01 核验，归档至 2026-11-29 日报。",
+      "highlight": "预处理的提速取决于词表，适合在自己的输入语种与分词器上复测。",
+      "tags": [
+        "Tokenization",
+        "UTF-8",
+        "Inference"
+      ],
+      "id": 6,
+      "time": "2026-11-29",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "ANEMLL 实测两台 M6 Mac mini 分担一个 27B 模型",
+      "url": "https://huggingface.co/blog/anemll/two-mac-m6-tp2-thunderbolt-rdma",
+      "summary": "作者通过雷雳 4 连接两台 Mac mini，将每层注意力头与前馈通道分到两台机器，再与相同权重、提示和草稿模型的单机配置对照。在其量化模型与运行时下，2K 到 64K 上下文中的生成速度为单机的 1.8 至 2.2 倍，报告也单列了跨机通信开销。",
+      "source": "ANEMLL 作者实验报告，Hugging Face 于 UTC 2026-11-28 18:24 发布，北京时间 2026-11-29 02:24。2026-12-01 核验，归档至 2026-11-29 日报。",
+      "highlight": "复现多机推理收益时，可分别记录提示处理、逐词生成和设备间同步的耗时。",
+      "tags": [
+        "Tensor Parallelism",
+        "Apple Silicon",
+        "Inference Benchmark"
+      ],
+      "id": 7,
+      "time": "2026-11-29",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "PolyMerge 按张量逐个合并语言和语音模型权重",
+      "url": "https://huggingface.co/blog/ehristoforu/merging-models-that-dont-exist-yet",
+      "summary": "作者演示了直接流式读取 SafeTensors 或 GGUF、逐个合并张量并写出新检查点的方法。工具校验张量名称和形状的兼容性，文中也说明了量化比例、元数据和输出模型验证会影响合并结果。",
+      "source": "PolyMerge 作者发布于 Hugging Face，2026-11-29。2026-12-01 核验，归档至 2026-11-29 日报。",
+      "highlight": "合并工具遇到新架构时，可以先核对两套权重的张量对应关系，再决定是否需要专门的架构支持。",
+      "tags": [
+        "Model Merging",
+        "SafeTensors",
+        "GGUF"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 8,
+      "time": "2026-11-29",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "用 FiftyOne 检查火星地形分割中的未标注像素",
+      "url": "https://huggingface.co/blog/harpreetsahota/s5mars-fiftyone-analysis",
+      "summary": "作者用 FiftyOne 加载 S5Mars 的 6,000 张好奇号图像，按难度和数据集划分查看九类地形标注。示例指出，标注者只圈出有把握的部分，掩码值零表示未标注区域，计算监督损失时需忽略这些像素。",
+      "source": "Harpreet Sahota 在 Hugging Face 发布的教程，UTC 2026-11-28 23:22，北京时间 2026-11-29 07:22。原始 S5Mars 研究发表于 2024 年。2026-12-01 核验，归档至 2026-11-29 日报。",
+      "highlight": "稀疏标注数据很容易把未标区域误当背景，直观看掩码有助于在训练前发现这个问题。",
+      "tags": [
+        "Semantic Segmentation",
+        "Dataset Inspection",
+        "Sparse Labels"
+      ],
+      "id": 9,
+      "time": "2026-11-29",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "amem 用文件哈希提醒编程智能体重新核实旧记忆",
+      "url": "https://huggingface.co/blog/7bunnies/stop-paying-your-agent-to-relearn-your-codebase",
+      "summary": "amem 将项目约束、决策和操作经验存在本地 SQLite 中，并为关联的源文件保存内容哈希。文件变化后，下次取回对应记忆时会标记待复核。作者也公开了包含 36 条记忆和 40 个问题的小型检索基准。",
+      "source": "amem 作者发布于 Hugging Face，UTC 2026-11-28 19:15，北京时间 2026-11-29 03:15。2026-12-01 核验，归档至 2026-11-29 日报。",
+      "highlight": "将记忆绑定到源文件，可以明确提示哪些经验可能已随代码变更而失效。",
+      "tags": [
+        "Agent Memory",
+        "SQLite",
+        "Code Retrieval"
+      ],
+      "topic": [
+        "memory",
+        "agent"
+      ],
+      "id": 10,
+      "time": "2026-11-29",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "在浏览器 CPU 上运行 Qwen，76 KB 的推理引擎里装了什么？",
+      "url": "https://huggingface.co/blog/Konark-Tesseracted-Labs-GmbH/private-ai-in-a-browser-tab-from-28kb-to-76-kb-qwe",
+      "summary": "作者用 Zig 和 C 编写 WebAssembly 推理引擎，在浏览器里加载 0.6B 到 2B 的量化 Qwen 模型。约 76 KB 指引擎模块本身，权重需要另行加载。文章还拆解了如何让多个 Web Worker 共享权重，以及浏览器预留内存对可加载模型大小的限制。",
+      "source": "Tesseracted Labs 作者发布于 Hugging Face，2026-11-29。2026-12-01 核验，归档至 2026-11-29 日报。",
+      "highlight": "把引擎体积、模型下载大小和运行内存分开估算，有助于判断端侧网页能否在目标浏览器中工作。",
+      "tags": [
+        "WebAssembly",
+        "Browser Inference",
+        "Quantization"
+      ],
+      "id": 11,
+      "time": "2026-11-29",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "LiteLLM 1.111.1 调整未通过身份验证的模型请求记账方式",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.111.1",
+      "summary": "旧版本会把认证阶段就被拒绝的请求写成零成本用量记录。新补丁在生成费用日志和每日用量时跳过这些请求，已经成功认证、后来因预算或模型权限被拒绝的请求仍会留下记录。",
+      "source": "LiteLLM 官方发布记录及关联 PR #54608，2026-11-29 发布。2026-12-01 核验，归档至 2026-11-29 日报。",
+      "highlight": "对照费用表与错误监控时，可以据此判断拒绝请求为何只出现在其中一处。",
+      "tags": [
+        "LLM Gateway",
+        "Usage Accounting",
+        "Observability"
+      ],
+      "id": 12,
+      "time": "2026-11-29",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Papillon AI 介绍在 VS Code 内配置模型、外部工具与审批",
+      "url": "https://huggingface.co/blog/salakash/papillon-ai-giving-wings-to-agentic-engineering",
+      "summary": "项目作者介绍了面向产品开发流程的 VS Code 扩展，可连接托管模型、本地模型与 MCP 工具。开发者能为不同任务切换工作模式，并通过人工批准和工作区信任设置限定智能体能动用的资源。",
+      "source": "Papillon AI 项目作者于 2026-11-29 发布的扩展介绍。2026-12-01 核验，归档至 2026-11-29 日报。",
+      "highlight": "评估编程扩展时，可以用同一项任务测试模型切换后，工具权限和审批行为是否一致。",
+      "tags": [
+        "Coding Agents",
+        "MCP",
+        "VS Code"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 13,
+      "time": "2026-11-29",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Amazon WorkSpaces 在俄亥俄区域预览内置工作区智能体",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
+      "summary": "用户登录云桌面后，可以从聊天、终端或桌面调用按岗位配置的智能体，协助审阅代码、分析数据或起草文档。管理员可指定允许使用的 Bedrock 模型、连接器、文件夹和工具，并收集模型使用日志。",
+      "source": "AWS 官方 What's New 公告，2026-11-29 发布。2026-12-01 核验，归档至 2026-11-29 日报。",
+      "highlight": "管理者可以按岗位将模型、外部工具和文件访问范围放进同一套云桌面配置。",
+      "tags": [
+        "Cloud Desktops",
+        "Enterprise AI",
+        "Access Control"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 14,
+      "time": "2026-11-29",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "用 FiftyOne 对照罕见驾驶场景中的轨迹和专家推理",
+      "url": "https://huggingface.co/blog/harpreetsahota/kitscenes-longtail-fiftyone-analysis",
+      "summary": "教程将 KITScenes-LongTail 的多摄像头片段、驾驶指令和规划轨迹放到同一时间轴上，并演示如何按画面独特性找到少见场景。当前公开的 FiftyOne 包中，103 组样本只有 3 组训练样本附带未来轨迹和专家推理，其余 100 组测试样本隐藏答案。",
+      "source": "Harpreet Sahota 在 Hugging Face 发布的教程，UTC 2026-11-27 23:21，北京时间 2026-11-28 07:21。2026-12-01 核验，归档至 2026-11-29 日报。",
+      "highlight": "查看可用标注再设计评测，可以避免把测试集的隐藏答案或模型估算的几何信息当作真实标签。",
+      "tags": [
+        "Vision-language Models",
+        "Dataset Inspection",
+        "Autonomous Driving"
+      ],
+      "id": 15,
+      "time": "2026-11-29",
+      "stars": null
+    }
+  ]
+}

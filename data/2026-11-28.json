@@ -1,0 +1,278 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "Qwen Code 0.29.0 可在故障转移后续跑原来的任务",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+      "summary": "托管服务切换 Broker 后，会核对原任务的结果与检查点，再恢复被中断的这一轮执行。新版本还把工作区记忆绑定到会话起始目录或已登记的工作区，同一项目为不同任务建立 Git 工作树时可以继续使用这份记忆。",
+      "source": "Qwen Code 官方 GitHub Releases，北京时间 2026-11-28 18:00 发布。2026-12-01 核验，归档至 2026-11-28 日报。",
+      "highlight": "并行使用多个工作树开发时，可以保留项目约定，也能追查服务切换前后的同一轮操作。",
+      "tags": [
+        "Coding Agents",
+        "Session Recovery",
+        "Workspace Memory"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 1,
+      "time": "2026-11-28",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Pydantic AI 2.77.0 增加三种对话存储后端和上下文压缩事件",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0",
+      "summary": "应用可用 SQLite、Postgres 或 MongoDB 保存对话。框架允许在运行中显式请求压缩历史记录，并在压缩开始和结束时发出事件，方便界面记录长会话何时缩短。",
+      "source": "Pydantic AI 官方 GitHub Releases，北京时间 2026-11-28 07:32 发布。2026-12-01 核验，归档至 2026-11-28 日报。",
+      "highlight": "可以结合存储记录与事件流，检查恢复会话时实际使用了哪段上下文。",
+      "tags": [
+        "Conversation Storage",
+        "Context Compaction",
+        "Agent Framework"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 2,
+      "time": "2026-11-28",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "llama.cpp 修复长输入触发 ADD_ID 算子启动失败的问题",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12823",
+      "summary": "在 CUDA 和 HIP 后端，ADD_ID 原先将词元数直接作为计算网格的一维大小，超过 65,535 个词元时可能启动失败。b12823 限制网格大小并分步处理其余位置，项目新增了 70,000 词元的回归测试。",
+      "source": "llama.cpp 官方 GitHub Releases，北京时间 2026-11-28 09:24 发布。2026-12-01 核验，归档至 2026-11-28 日报。",
+      "highlight": "排查长上下文推理失败时，这个案例能帮助区分显存不足与计算网格维度超限。",
+      "tags": [
+        "Long Context",
+        "GPU Inference",
+        "Regression Testing"
+      ],
+      "id": 3,
+      "time": "2026-11-28",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Open Interpreter 0.0.65 为目标更新通知加入固定标识",
+      "url": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65",
+      "summary": "同一对话里替换目标后，新版通知会携带目标自己的 ID，客户端可以据此判断后到的更新属于哪个目标。模型目录也加入 MiniMax M3.1 Flash，并修正了别名覆盖正式模型 ID 的情况。",
+      "source": "Open Interpreter 官方 GitHub Releases，北京时间 2026-11-28 15:39 发布。2026-12-01 核验，归档至 2026-11-28 日报。",
+      "highlight": "做多轮任务界面时，可以避免把旧目标的进度显示到新目标上。",
+      "tags": [
+        "Agent Clients",
+        "Task Tracking",
+        "Model Routing"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 4,
+      "time": "2026-11-28",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "用冻结的视觉编码器和几何关系读取指针仪表",
+      "url": "https://huggingface.co/blog/denys-cherniavskyi/open-gauge-reader",
+      "summary": "作者用冻结的 9,300 万参数编码器定位表盘、指针和刻度，再识别数字并插值得到读数。在 MeasureBench 的 546 张真实单指针仪表照片上，这套流程按基准规则读对了 45.1%，文章也展示了读错的样例。",
+      "source": "Denys Cherniavsky 在 Hugging Face 发表的项目文章，北京时间 2026-11-28 22:09 发布。2026-12-01 核验，归档至 2026-11-28 日报。",
+      "highlight": "任务拆开后，可以定位误差来自指针端点、数字识别还是刻度换算。",
+      "tags": [
+        "Computer Vision",
+        "OCR",
+        "Measurement"
+      ],
+      "id": 5,
+      "time": "2026-11-28",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "AtMem 在模型请求中去除重复的文件读取结果",
+      "url": "https://huggingface.co/blog/javadtaghia/read-twice-pay-once-inside-atmems-verified-context",
+      "summary": "AtMem 的测试版 SDK 根据执行记录识别内容完全相同的重复读取，保留完整历史，只缩短下一次发给模型的消息。在作者构造的 28 个累积请求快照上，这项功能使估算的输入词元总数下降 14.53%。",
+      "source": "Javad Taghia 在 Hugging Face 发表的项目文章，北京时间 2026-11-28 15:36 发布。2026-12-01 核验，归档至 2026-11-28 日报。",
+      "highlight": "可以用自己的会话记录分别测量词元节省和缓存命中情况，判断去重对实际服务的影响。",
+      "tags": [
+        "Context Management",
+        "Tool Results",
+        "Token Accounting"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 6,
+      "time": "2026-11-28",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "本地 Kafka 运维助手如何用隐藏场景检验检索质量",
+      "url": "https://huggingface.co/blog/aywengo/kafka-sre-agent-part-6",
+      "summary": "作者在 Gemma 4 31B 旁接入事实条目和文档索引，比较证据变化如何影响回答。在相同的 60 个隐藏场景里，新版出现实质错误的回答从 47 个降至 28 个，但给出可能造成实际损害建议的回答仍有 7 个，与旧版相同。",
+      "source": "Roman Melnyk 在 Hugging Face 发表的项目文章，北京时间 2026-11-28 20:09 发布。2026-12-01 核验，归档至 2026-11-28 日报。",
+      "highlight": "这个对照说明，检索改动上线前应分别统计一般事实错误和可能影响服务运行的建议。",
+      "tags": [
+        "Retrieval Evaluation",
+        "Local LLMs",
+        "Kafka"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 7,
+      "time": "2026-11-28",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "66 个韩语语音识别模型在同一张显卡上重测",
+      "url": "https://huggingface.co/blog/xbuzz/korean-asr-66-models-remeasured",
+      "summary": "评测者在一张 RTX 4090 上转录 Zeroth 测试集的 457 句韩语，按忽略空格的字错率比较 66 个模型，并额外记录了其中 15 个的延迟。榜单把模型卡注明曾使用 Zeroth 训练的九个模型单列，同时公开逐句结果供核查。",
+      "source": "Seungwoo Hong 在 Hugging Face 的实验报告，北京时间 2026-11-28 15:50 发布。2026-12-01 核验，归档至 2026-11-28 日报。",
+      "highlight": "为语音助手选模型时，可以分别考察转录错误、响应时间，以及训练数据与测试集是否重合。",
+      "tags": [
+        "Korean ASR",
+        "Speech Recognition",
+        "Evaluation"
+      ],
+      "id": 8,
+      "time": "2026-11-28",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Lookers v1.2 报告比较图像描述微调对普通对话的影响",
+      "url": "https://huggingface.co/blog/AbstractPowered/lookers-v1-2",
+      "summary": "团队发布了覆盖九种基础模型、十五个视觉语言模型的训练与评测报告。新版在学习图片描述、提示词和艺术点评的同时增加了保持基础模型行为的训练目标。作者用一百个普通对话样本评测，每个新版模型都没有在这些回答里套用图片描述格式。",
+      "source": "AbstractPowered 在 Hugging Face 的 v1.2 技术报告，北京时间 2026-11-28 14:53 发布。2026-12-01 核验，归档至 2026-11-28 日报。",
+      "highlight": "专项微调时，可以把普通对话保留为独立测试集，检查训练格式有没有渗入其他任务。",
+      "tags": [
+        "Vision-language Models",
+        "Behavior Retention",
+        "Fine-tuning"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 9,
+      "time": "2026-11-28",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "BiSAT 作者解析语音分词器如何保留声学与语义信息",
+      "url": "https://huggingface.co/blog/zenkingsama/bisat",
+      "summary": "SeekMind Lab 介绍了 BiSAT 的两个编码分支，它们分别处理语义和声学特征，再用一个共享索引生成同一串离散语音词元。作者用固定词元表示的识别测试和语音合成样例展示两类信息保留的程度，文中说明代码和预训练检查点仍在准备公开。",
+      "source": "SeekMind Lab 作者在 Hugging Face 发表论文配套文章，北京时间 2026-11-28 01:39（UTC 11 月 27 日 17:39）。对应论文 arXiv:2611.30723 首版于 11 月 23 日提交。2026-12-01 核验，归档至 2026-11-28 日报。",
+      "highlight": "在语音重建之外测量固定词元能否支持识别，有助于判断编码器究竟保留了多少语言信息。",
+      "tags": [
+        "Speech Tokenization",
+        "Speech Synthesis",
+        "Audio Representation"
+      ],
+      "id": 10,
+      "time": "2026-11-28",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Hermes Agent v0.23.5 将空闲会话的上下文压缩移到后台",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5",
+      "summary": "这次稳定版让各路由中的空闲网关会话在后台压缩上下文。文件读取工具也支持从末尾开始读取和列出目录，版本说明还列出了配置档案改名或移动后插件仍能正确关联的多项修复。",
+      "source": "Nous Research 官方 GitHub Releases，北京时间 2026-11-28 11:20 上线，版本说明所列日期为 11 月 27 日。2026-12-01 核验，归档至 2026-11-28 日报。",
+      "highlight": "长会话可以在空闲时整理历史，调试日志时也可以直接从文件末尾读起。",
+      "tags": [
+        "Agent Framework",
+        "Context Compaction",
+        "File Tools"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 11,
+      "time": "2026-11-28",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Pitbi 开放带官方文档出处的接口问答集",
+      "url": "https://huggingface.co/blog/Pitbiapp/open-dataset-docs-grounded-answers",
+      "summary": "Pitbi 的当日快照收录 189 条英文问答和使用笔记，覆盖多个交易平台接口。记录包含最近核对时间，除三条外均带至少一个官方文档链接。作者说明答案由 AI 依据文档整理，可用于检查检索结果是否指回正确页面。",
+      "source": "Pitbi 团队在 Hugging Face 的数据集说明，北京时间 2026-11-28 20:02 发布。2026-12-01 核验，归档至 2026-11-28 日报。",
+      "highlight": "用作检索评测时，可以分别核对命中的条目、原文依据和文档版本。",
+      "tags": [
+        "RAG",
+        "Knowledge Base",
+        "Documentation"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 12,
+      "time": "2026-11-28",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "Protocol Explorer 用结构化课程数据校验 AI 生成的网络动画",
+      "url": "https://huggingface.co/blog/a2aprotocol/ai-can-create-network-scene-can-it-create-lesson",
+      "summary": "项目作者展示了如何让模型辅助生成网络协议教学场景，再由课程数据决定每一步的设备、数据包与事件顺序。播放某一步时，界面直接读取对应字段和示例字节，未解密或未知的部分会显示为问号。",
+      "source": "Protocol Explorer 作者 zhangcheng 在 Hugging Face 的开发记录，北京时间 2026-11-28 20:05 发布。2026-12-01 核验，归档至 2026-11-28 日报。",
+      "highlight": "做 AI 教学动画时，可以让可复查的课程数据决定每一帧传达的事实。",
+      "tags": [
+        "Generative AI",
+        "Education",
+        "Visualization"
+      ],
+      "id": 13,
+      "time": "2026-11-28",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Cherry Studio 2.2.5 修复智能体停止时丢失后续消息的问题",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.5",
+      "summary": "发布说明列出了智能体运行队列的修复，停止执行后会保留已排队的后续消息，失败的运行也能在有待处理消息时正确结束。聊天界面同时改为显示运行时返回的具体故障原因，便于区分模型运行失败和网络异常。",
+      "source": "Cherry Studio 官方 GitHub Releases，北京时间 2026-11-28 21:32 发布。2026-12-01 核验，归档至 2026-11-28 日报。",
+      "highlight": "连续提交任务时，可以对照队列和报错详情判断该重试哪一步。",
+      "tags": [
+        "Agent Clients",
+        "Task Queues",
+        "Error Handling"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 14,
+      "time": "2026-11-28",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "七个模型的小样本实验检验长技能文件中的指令位置",
+      "url": "https://huggingface.co/blog/TonyDzi/kaper-tail-anchor-recency-bias-eval-2026-11-26",
+      "summary": "作者在四个业务情境中比较三种技能文件，把角色说明放在开头，或在文件末尾再加九行提醒。七个模型共接受 84 次单轮测试，在作者定义的全部条件通过指标上，仅开头说明的版本为 0/28，增加末尾提醒后为 15/28。",
+      "source": "Tony Dzi 在 Hugging Face 的实验报告，北京时间 2026-11-28 08:33 发布。2026-12-01 核验，归档至 2026-11-28 日报。",
+      "highlight": "这个小实验提供了可复用的对照方法，测试技能文件改动时能分别看到整体收益与个别模型的退步。",
+      "tags": [
+        "Prompt Design",
+        "Agent Skills",
+        "Evaluation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 15,
+      "time": "2026-11-28",
+      "stars": null
+    }
+  ]
+}

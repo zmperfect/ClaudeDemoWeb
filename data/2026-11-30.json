@@ -1,0 +1,278 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "Anthropic 将下一代模型的预训练推迟至 2027 年 1 月",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "summary": "Anthropic 首席执行官 Dario Amodei 写道，公司已把下一代模型的预训练至少推迟六周，将这段时间用于加强权重保护和模型对齐。他还提出前沿模型立法应覆盖风险评估、独立测试和第三方评估人员的持续访问。",
+      "source": "Dario Amodei 个人网站原文，2026-11-30 发布。2026-12-01 核验，归档至 2026-11-30 日报。",
+      "highlight": "原文区分了公司已执行的延期决定，以及仍处于倡议阶段的行业规则。",
+      "tags": [
+        "Frontier Models",
+        "AI Governance",
+        "Model Evaluation"
+      ],
+      "id": 1,
+      "time": "2026-11-30",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "IBM Granite Embedding Vision R2 直接检索扫描页与图表",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+      "summary": "这款 7.48 亿参数模型直接编码页面图像，一次推理同时产出页面级向量和多个局部向量。前者可用于快速召回候选页，后者能将查询词与页面区域对应，用于细排包含图表或复杂排版的文档。",
+      "source": "IBM Granite 团队发表于 Hugging Face，北京时间 2026-11-30 23:00 发布。2026-12-01 核验，归档至 2026-11-30 日报。",
+      "highlight": "同一批页面只需编码一次，就能比较检索速度、排序质量和局部向量的存储开销。",
+      "tags": [
+        "Visual Retrieval",
+        "Document Embeddings",
+        "Reranking"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 2,
+      "time": "2026-11-30",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Amazon OpenSearch Service 支持在单个域内检索万亿级向量",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/",
+      "summary": "这项配置把常查数据留在热层，其他向量保留在仍可搜索和写入的低成本层。AWS 报告，在 OpenSearch 3.9 及以上版本的测试中，热数据查询的 P90 延迟低于 25 毫秒，召回率超过 90%。",
+      "source": "AWS 官方公告，北京时间 2026-11-30 04:18 发布（原站标注 11 月 29 日）。2026-12-01 核验，归档至 2026-11-30 日报。",
+      "highlight": "规划大规模检索库时，可以按热数据和温数据分别估算读写成本，并用自己的查询分布检验延迟。",
+      "tags": [
+        "Vector Search",
+        "OpenSearch",
+        "Retrieval Infrastructure"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "time": "2026-11-30",
+      "stars": null,
+      "id": 3
+    },
+    {
+      "category": "tool",
+      "title": "NVIDIA AutoFA 从评测轨迹中定位模型失败的原因",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "summary": "AutoFA 让评审智能体为失败任务标出主要原因，并用执行轨迹和评分器输出说明问题出在模型、运行环境还是题目本身。除了复核已有分类，系统还会从反复出现的错误中提出新类别，再检验相应的检测器。",
+      "source": "NVIDIA 团队发表于 Hugging Face，北京时间 2026-11-30 21:56 发布。2026-12-01 核验，归档至 2026-11-30 日报。",
+      "highlight": "当两版模型总分相近时，可以比较哪类错误增多，以及该改训练数据、工具环境还是评测题。",
+      "tags": [
+        "Failure Analysis",
+        "Agent Evaluation",
+        "Error Taxonomy"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 4,
+      "time": "2026-11-30",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "IBM Granite Docling V2 把页面转成保留阅读顺序的结构化文档",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "summary": "IBM 发布 2B 和 500M 两个规模的文档视觉语言模型，将标题、段落、公式和表格转成保留位置与阅读顺序的 DocLang。开发者可通过 Docling 转出 Markdown、HTML 或 JSON，也可以请求提取页面中的特定内容。",
+      "source": "IBM Granite 团队发表于 Hugging Face，北京时间 2026-11-30 23:10 发布。2026-12-01 核验，归档至 2026-11-30 日报。",
+      "highlight": "在文档问答中，可以用结构化表格逐行核对答案，再通过位置字段回到原页。",
+      "tags": [
+        "Document Conversion",
+        "Vision-Language Models",
+        "OCR",
+        "Docling"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 5,
+      "time": "2026-11-30",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "Arm 实测手机和树莓派上的离线语音合成",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "summary": "Arm 的演示在 vivo X300 手机上运行 Qwen3-TTS 0.6B，用演讲者自己的声音合成普通话。文章还介绍了更小的 Phonon-31M，团队在树莓派 5 的单个 CPU 核心上测得约 128 毫秒延迟，生成速度约为实时语速的 2.5 倍。",
+      "source": "Arm 团队发表于 Hugging Face，北京时间 2026-11-30 19:16 发布。2026-12-01 核验，归档至 2026-11-30 日报。",
+      "highlight": "选端侧语音模型时，可以分别比较首段响应延迟、连续合成速度和所需语言覆盖。",
+      "tags": [
+        "On-device AI",
+        "Text-to-Speech",
+        "Arm",
+        "Edge Inference"
+      ],
+      "id": 6,
+      "time": "2026-11-30",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Maco-RL 按任务域分配训练配额，再按掌握程度分配采样算力",
+      "url": "https://arxiv.org/abs/2611.34703",
+      "summary": "Maco-RL 用一套策略同时训练多类智能体任务，通过配额调度异步采样，平衡不同任务域对训练更新的贡献。另一层采样机制按模型对样本的掌握程度分配计算预算，兼顾尝试新题与巩固已有能力。",
+      "source": "论文作者于 2026-11-25 在 arXiv 首次提交 2611.34703，11 月 26 日修订，入选 11 月 30 日 Hugging Face Daily Papers。2026-12-01 核验，归档至 2026-11-30 日报。",
+      "highlight": "为混合训练增加新任务时，采样配额和难度分布可以分别调整和评测。",
+      "tags": [
+        "Mixed-task Learning",
+        "Reinforcement Learning",
+        "Rollout Scheduling"
+      ],
+      "topic": [
+        "post-training",
+        "agent"
+      ],
+      "id": 7,
+      "time": "2026-11-30",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "RAG 蒸馏实验发现，教师看见正确证据也可能给学生错误的训练信号",
+      "url": "https://arxiv.org/abs/2611.36826",
+      "summary": "研究让教师额外看到标准答案或支持证据，再对学生自己生成的词元打分。作者在多个问答集上发现，教师挑选正确答案的能力可以提高，但打给学生回答各词元的分数仍可能偏离目标，在 HotpotQA 的同条件实验中 F1 反而下降。",
+      "source": "论文作者于 2026-11-27 在 arXiv 首次提交 2611.36826，入选 11 月 30 日 Hugging Face Daily Papers。2026-12-01 核验，归档至 2026-11-30 日报。",
+      "highlight": "给检索问答模型做蒸馏时，值得检查哪些词元实际受到了奖励，而不仅仅检查教师能否答对。",
+      "tags": [
+        "Retrieval-Augmented Generation",
+        "On-policy Distillation",
+        "Evaluation"
+      ],
+      "topic": [
+        "rag",
+        "post-training"
+      ],
+      "id": 8,
+      "time": "2026-11-30",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Workflow-CAD 让建模智能体调用工程师常用的操作组合",
+      "url": "https://github.com/workflowcad/Workflow-CAD",
+      "summary": "作者从 CAD 特征树和装配关系中提取常用建模流程，让智能体每一步可以选择一组有工程含义的操作。配套评测分别检查从文本生成零件、按三视图重建零件，以及装配后的零件能否按预期运动。",
+      "source": "论文作者于 2026-11-28 在 arXiv 首次提交 2611.38444，链接为作者项目仓库，入选 11 月 30 日 Hugging Face Daily Papers。2026-12-01 核验，归档至 2026-11-30 日报。",
+      "highlight": "衡量自动建模质量时，可以把零件外形和装配件的运动有效性分开检查。",
+      "tags": [
+        "CAD",
+        "Tool Use",
+        "Spatial Reasoning"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 9,
+      "time": "2026-11-30",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "μ-Bench 检查多人共用一个语音助手时能否兼顾各自的请求与权限",
+      "url": "https://github.com/lqh1106/mu-bench",
+      "summary": "模拟参与者各自持有独立的目标、知识与权限，并会根据助手说的话和工具执行结果继续回应。800 个用例考查多人的目标能否同时完成，严格指标还会把未经授权的工具调用计为失败。",
+      "source": "论文作者于 2026-11-25 在 arXiv 首次提交 2611.34920，链接为作者评测仓库，入选 11 月 30 日 Hugging Face Daily Papers。2026-12-01 核验，归档至 2026-11-30 日报。",
+      "highlight": "测试共享音箱或会议助手时，可以单独定位认错说话人、串接错话题和协调失败。",
+      "tags": [
+        "Voice Agents",
+        "Multi-user Interaction",
+        "Tool Use"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 10,
+      "time": "2026-11-30",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "LongWM-Bench 用返回旧地点的任务检验交互世界的一致性",
+      "url": "https://arxiv.org/abs/2611.36088",
+      "summary": "评测包含 300 个目标时长为 60 至 180 秒的任务，让模型持续响应控制输入，并在不同轨迹中多次返回已经过的位置。作者比较 12 个交互世界模型后发现，短期画面外观相近的模型，在重访时保留原场景细节的能力仍可能差异明显。",
+      "source": "论文作者于 2026-11-26 在 arXiv 首次提交 2611.36088，入选 11 月 30 日 Hugging Face Daily Papers。2026-12-01 核验，归档至 2026-11-30 日报。",
+      "highlight": "测试可导航的视频世界时，可把镜头是否响应转向与返回原地后场景是否一致分开评分。",
+      "tags": [
+        "World Models",
+        "Long-horizon Evaluation",
+        "Interactive Video"
+      ],
+      "id": 11,
+      "time": "2026-11-30",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "DMTP 先预测可靠的首词元，再并行生成后续推测块",
+      "url": "https://arxiv.org/abs/2611.37561",
+      "summary": "DMTP 先由目标模型的多词元预测模块给出第一个词元，再把它及隐藏状态交给 DFlash，并行补出其余候选。作者在多个 Qwen 模型及不同上下文长度上测试，报告这种组合提高了候选块的接受长度，并改善了部分服务负载的吞吐量。",
+      "source": "论文作者于 2026-11-27 在 arXiv 首次提交 2611.37561，11 月 30 日修订，入选 11 月 30 日 Hugging Face Daily Papers。2026-12-01 核验，归档至 2026-11-30 日报。",
+      "highlight": "第一个候选出错会使整块草稿失效，这项实验说明首词元接受率值得单独测量。",
+      "tags": [
+        "Speculative Decoding",
+        "Multi-token Prediction",
+        "Inference"
+      ],
+      "id": 12,
+      "time": "2026-11-30",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "DSArena 用真实用户的匿名对比投票评估数据分析智能体",
+      "url": "https://arxiv.org/abs/2611.36888",
+      "summary": "用户提交数据集与分析问题，在模型身份隐藏、左右位置随机的界面中比较两份完整报告。研究者对比用户投票和模型评审后发现，用户更常选择图表较多的报告，而模型评审更强调验证过程、数值一致性和统计依据。",
+      "source": "论文作者于 2026-11-27 在 arXiv 首次提交 2611.36888，入选 11 月 30 日 Hugging Face Daily Papers。2026-12-01 核验，归档至 2026-11-30 日报。",
+      "highlight": "评测数据分析助手时，可以同时记录报告是否受用户青睐以及结论是否经得起检查。",
+      "tags": [
+        "Data Science Agents",
+        "Human Preference",
+        "Evaluation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 13,
+      "time": "2026-11-30",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "AnyStitch 利用三维几何对齐大视差照片并生成全景图",
+      "url": "https://arxiv.org/abs/2611.37898",
+      "summary": "AnyStitch 从输入照片估计三维几何关系，把不同视角映射到全景画布，再分区域生成图像。作者用三维高斯场景构建配对训练数据，并展示了在相机位移较大、输入照片数量不同时的拼接结果。",
+      "source": "论文作者于 2026-11-27 在 arXiv 首次提交 2611.37898，入选 11 月 30 日 Hugging Face Daily Papers。2026-12-01 核验，归档至 2026-11-30 日报。",
+      "highlight": "评价生成式拼接时，可以重点检查物体交界处有无重影，以及新视角是否保留了原物体的结构。",
+      "tags": [
+        "Panorama Stitching",
+        "Computational Photography",
+        "3D Geometry"
+      ],
+      "id": 14,
+      "time": "2026-11-30",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "PocketRL 在单张 RTX 5090 上对 7B 模型做可验证奖励强化学习",
+      "url": "https://github.com/dualverse-ai/pocketrl",
+      "summary": "PocketRL 将梯度与优化器状态投影到由输入激活估计出的低维空间，并额外保存舍入误差，使小幅权重更新得以累积。作者报告，在其训练配置下，7B 模型可在单张 RTX 5090 上完成强化学习，无需将状态卸载到 CPU。",
+      "source": "论文作者于 2026-11-27 在 arXiv 首次提交 2611.37942，链接为作者代码库，入选 11 月 30 日 Hugging Face Daily Papers。2026-12-01 核验，归档至 2026-11-30 日报。",
+      "highlight": "代码给出了在显存受限时复算训练占用的方法，便于判断同一思路是否适合自己的模型。",
+      "tags": [
+        "RLVR",
+        "Memory-efficient Training",
+        "Optimization"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 15,
+      "time": "2026-11-30",
+      "stars": null
+    }
+  ]
+}
