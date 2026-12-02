@@ -1,0 +1,280 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "Amazon 发布开放权重的编程与工具调用模型 Ergo",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "summary": "开发者可以通过 Bedrock 调用 Ergo，也可以下载权重自行部署或微调。它采用混合专家架构，总参数约 1.1 万亿，每个词元激活约 550 亿个参数，上下文窗口为 100 万词元，面向编程和多步骤工具调用。",
+      "source": "Amazon Frontier Model Research 官方公告，北京时间 2026-12-02 01:45 发布（UTC 12 月 1 日）。2026-12-02 核验并归档。",
+      "highlight": "评估长程编程任务时，可同时记录完成率、耗时和重试成本，再比较托管与自行部署的方案。",
+      "tags": [
+        "Open Weights",
+        "Coding Agents",
+        "Model Evaluation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 1,
+      "time": "2026-12-02",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "腾讯更新元宝 0.4B 重排模型评测，给出剪枝前后的排序分差",
+      "url": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B",
+      "summary": "元宝重排模型 v1.5 将前馈层宽度从 3072 缩至 2560，层数由 28 减至 18，用约 4.1 亿个参数逐一给候选文档打分。更新后的模型卡显示，在相同的前 100 条召回结果上，其五组评测的平均 nDCG@10（百分制）为 69.50，参数较前代少约 31%，平均分低 1.46。",
+      "source": "腾讯元宝搜索团队于北京时间 2026-12-01 发布该模型，12 月 2 日 10:47 更新模型卡的同口径评测对比。2026-12-02 核验并归档。",
+      "highlight": "选择 RAG 的重排器时，可按自己的语种和代码检索需求核对分项成绩，再衡量缩小模型的代价。",
+      "tags": [
+        "Reranking",
+        "Document Retrieval",
+        "Structured Pruning",
+        "Evaluation"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 2,
+      "time": "2026-12-02",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Gboard 美国手语转文字扩展至更多品牌的 Android 手机",
+      "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+      "summary": "继 8 月在 Pixel 11 上公布后，Google 在 12 月更新中将支持设备列为部分搭载 Gemini Intelligence 且运行 Android 17 的 Motorola、Samsung 和 Pixel 手机。用户可以面对摄像头打单手、双手美国手语或使用指拼，Gboard 会将其转为文字，直接输入消息或搜索框。",
+      "source": "Google 官方 Android 更新公告，北京时间 2026-12-02 03:00 发布（UTC 12 月 1 日）。2026-12-02 核验并归档。",
+      "highlight": "这是把手语识别接入系统键盘的实例，同一种输入方式可跨应用使用。",
+      "tags": [
+        "Accessibility",
+        "Sign Language Recognition",
+        "Computer Vision",
+        "Android"
+      ],
+      "id": 3,
+      "time": "2026-12-02",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Ai2 按领域整理 DR Tulu 2 的离线搜索训练配置",
+      "url": "https://github.com/allenai/dr-tulu2",
+      "summary": "DR-Anything 从文档和少量种子问题构造训练题、评分规则及本地搜索环境，让智能体能在固定语料上反复练习查找和整合证据。Ai2 开放了 4B 模型及网页、金融、科学三个领域的数据，并在本次仓库更新中按领域整理训练配方与实验配置。",
+      "source": "Ai2 项目公告于北京时间 2026-12-01 23:56 发布，官方仓库于 12 月 2 日 01:05 更新分领域训练与实验配置（提交 3732b81）。2026-12-02 核验并归档。",
+      "highlight": "用相同的文档、问题和评分标准重复实验，可以更准确地归因检索策略的改动。",
+      "tags": [
+        "Deep Research",
+        "Search Agents",
+        "Training Environments"
+      ],
+      "topic": [
+        "rag",
+        "agent",
+        "post-training"
+      ],
+      "id": 4,
+      "time": "2026-12-02",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Trainium3SR 进入限量预览，亚马逊把提示词处理与逐词元生成交给不同芯片",
+      "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "summary": "新系统由 Trainium3 处理输入提示词，再由采用片上 SRAM 的专用芯片负责解码，以减少逐个生成词元时搬运模型权重的开销。亚马逊报告 Ergo 在这一组合上最高可达每秒 2,200 个输出词元，目前系统仅限量预览。",
+      "source": "亚马逊官方芯片公告，北京时间 2026-12-02 01:45 发布（UTC 12 月 1 日）。2026-12-02 核验并归档。",
+      "highlight": "解读推理硬件指标时，可分别查看提示词处理和持续生成速度，并核对测试所用模型。",
+      "tags": [
+        "AI Accelerators",
+        "LLM Inference",
+        "SRAM",
+        "Hardware"
+      ],
+      "id": 5,
+      "time": "2026-12-02",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Transformers 5.25.0 加载模型时默认启用优化算子",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+      "summary": "新版将 kernels 纳入基础依赖，用 from_pretrained 加载模型时，会为支持的 RMSNorm、RoPE 等操作选用优化实现。在兼容硬件上指定 flash_attention_2 时，即使没有单独安装 Flash Attention，也可回退到 Hub 提供的算子。",
+      "source": "Hugging Face Transformers 官方 v5.25.0 发布记录，UTC 2026-12-01 18:05，北京时间 2026-12-02 02:05。2026-12-02 核验并归档。",
+      "highlight": "升级后可用 use_kernels=False 做同权重对照，分辨结果或性能差异是否来自新增的算子路径。",
+      "tags": [
+        "Transformers",
+        "Inference Kernels",
+        "Flash Attention"
+      ],
+      "id": 6,
+      "time": "2026-12-02",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "异步 GRPO 训练为什么在等 SQL？用同一条时间轴看采样、评分和 GPU",
+      "url": "https://huggingface.co/blog/aminediroHF/profiling-a-text-to-sql-rl-run-from-60-s-to-33-s-p",
+      "summary": "作者在 Qwen3.5-9B 文本转 SQL 训练中记录训练器、采样进程和 vLLM 的时间线，发现少数评分查询会占满执行槽，让其他样本长时间排队。预计算参考答案、将数据库放到本地盘，并分开限制评分和工具调用的并发数后，30 步对照运行的单步平均耗时由 60.0 秒降到 33.4 秒，中位数变化很小。",
+      "source": "训练脚本与性能分析器作者发布于 Hugging Face，UTC 2026-12-01 17:02，北京时间 2026-12-02 01:02。2026-12-02 核验并归档。",
+      "highlight": "当单步均值上升而中位数稳定时，查看工具排队时间有助于定位拖慢整轮训练的少量长尾请求。",
+      "tags": [
+        "GRPO",
+        "Training Profiler",
+        "Text-to-SQL",
+        "Rollout"
+      ],
+      "topic": [
+        "post-training",
+        "agent"
+      ],
+      "id": 7,
+      "time": "2026-12-02",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "ippon 让多个编程智能体在 Mac 上共用一个决策模型",
+      "url": "https://huggingface.co/blog/Sqwish/ippon",
+      "summary": "Sqwish Labs 发布了基于 MLX 的本地运行时，可从 Hugging Face Hub 加载决策模型，返回各候选结果的概率，并复用重复输入的计算。在团队演示中，八个编程子智能体共用一个模型为 GitHub 议题分类，30,807 次判断的中位延迟为 70 毫秒。",
+      "source": "Sqwish Labs 官方发布文章，UTC 2026-12-01 18:10，北京时间 2026-12-02 02:10。2026-12-02 核验并归档。",
+      "highlight": "需要对同一组材料反复做分类或路由时，可测试共享本地模型后每次判断的延迟。",
+      "tags": [
+        "Decision Models",
+        "Apple Silicon",
+        "MLX",
+        "Local Inference"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 8,
+      "time": "2026-12-02",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "ComfyUI 0.47.0 为可灵视频节点加入 4K 和 HDR 输出",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0",
+      "summary": "新版为接入可灵 4.0 的合作方节点增加 4K 分辨率和 HDR 输出选项。对需要先生成提示文本、再制作图像或视频的工作流，TextGenerateV2 节点也支持在生成过程中预览文字。",
+      "source": "ComfyUI 官方 v0.47.0 发布记录及 PR #17862、#17996，北京时间 2026-12-02 12:46 发布。2026-12-02 核验并归档。",
+      "highlight": "把文本预览放在视频节点前面，可以提前检查生成的提示是否遗漏了镜头或风格要求。",
+      "tags": [
+        "ComfyUI",
+        "Video Generation",
+        "HDR",
+        "Workflow"
+      ],
+      "id": 9,
+      "time": "2026-12-02",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "在 FiftyOne 中对齐雨夜驾驶的可见光、热成像和雷达数据",
+      "url": "https://huggingface.co/blog/harpreetsahota/cmht-autonomous-driving-fiftyone-analysis",
+      "summary": "作者将 CMHT 的四段驾驶记录重新封装成可按时间查看的多传感器数据，演示如何逐帧对照画面与点云。三段雨夜记录中，激光雷达会触发可见光和热成像相机，毫米波雷达则独立采样，只能按最近时间戳匹配。",
+      "source": "数据整理者 Harpreet Sahota 发布于 Hugging Face 的教程，UTC 2026-12-01 23:02，北京时间 2026-12-02 07:02。2026-12-02 核验并归档。",
+      "highlight": "制作多模态评测集时，可先检查哪些传感器共享硬件触发，以免把时间差误判成模型识别错误。",
+      "tags": [
+        "Multimodal Data",
+        "Sensor Fusion",
+        "FiftyOne",
+        "Dataset Inspection"
+      ],
+      "id": 10,
+      "time": "2026-12-02",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "EnvOpt 根据智能体反复出错的步骤生成下一轮训练环境",
+      "url": "https://github.com/microsoft/EnvOpt",
+      "summary": "EnvOpt 从工具调用记录中找出反复出现的问题，把每个训练目标对应到原始记录，再据此编写和检查可执行的练习环境。智能体在这些环境中接受强化学习，下一轮的环境设计会用到上一轮的训练结果。",
+      "source": "作者项目仓库及论文 arXiv:2611.41901，首版于 2026-11-30（UTC）提交，入选 2026-12-02 Hugging Face Daily Papers。2026-12-02 核验并归档。",
+      "highlight": "开发工具调用助手时，可以沿着同一个错误案例检查，从定位问题到生成练习的每一步是否对症。",
+      "tags": [
+        "Agent Training",
+        "Reinforcement Learning",
+        "Environment Generation"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 11,
+      "time": "2026-12-02",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "OPSE 让模型自拟数学题，再用只有教师可见的提示训练自己",
+      "url": "https://arxiv.org/abs/2612.00577",
+      "summary": "同一个模型围绕自己解题时容易忽略的策略生成题目和提示，再把能看到提示的教师模型的回答方式蒸馏给看不到提示的学生模型。作者报告，Qwen3-4B 在四项竞赛数学基准上的平均准确率从训练前的 55.7% 升至一轮后的 59.0%，三轮后达到 62.6%。",
+      "source": "作者论文 arXiv:2612.00577，首版于 2026-11-30（UTC）提交，入选 2026-12-02 Hugging Face Daily Papers。2026-12-02 核验并归档。",
+      "highlight": "这组结果把自拟练习带来的收益限定在可复测的数学任务上，适合比较多轮蒸馏是否继续有效。",
+      "tags": [
+        "On-policy Distillation",
+        "Self-training",
+        "Mathematical Reasoning"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 12,
+      "time": "2026-12-02",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Agent2Figure 将论文方法图中的内容选择和几何排版分开",
+      "url": "https://github.com/Enderfga/Agent2Figure",
+      "summary": "模型先从论文原文提取组件、关系和分组，写成带有出处、不含坐标的图形描述，再由编译器确定位置和连线。发现对齐或遮挡问题时，系统修改描述并重新排版，生成的 SVG 和 PowerPoint 图形仍可编辑。",
+      "source": "作者项目仓库及论文 arXiv:2612.02439，首版于 2026-12-01（UTC）提交，入选 2026-12-02 Hugging Face Daily Papers。2026-12-02 核验并归档。",
+      "highlight": "需要核对箭头是否忠实表达论文方法时，可以追查这条关系的原文依据，并单独修改它。",
+      "tags": [
+        "Scientific Figures",
+        "Vector Graphics",
+        "Diagram Generation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 13,
+      "time": "2026-12-02",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "H200 上的 4 位 KV 缓存加快批量解码，长文本检索仍有精度损失",
+      "url": "https://github.com/thomaszhang2661/kv4-hopper",
+      "summary": "作者让读取缓存和解码重叠执行，在 H200 上测试了没有原生 FP4 支持时的 4 位 KV 缓存。其 vLLM 实验中，Llama 3.1 8B 在批量至少为 8 时，单步解码较 FlashInfer FP8 快 1.12 至 1.64 倍，但在 120K 词元的多键检索测试中，准确率比 BF16 缓存低 15 个百分点。",
+      "source": "作者仓库及论文 arXiv:2611.30027，首版于 2026-11-23 提交，11 月 29 日修订，入选 2026-12-02 Hugging Face Daily Papers。2026-12-02 核验并归档。",
+      "highlight": "评估低精度缓存时，可同时检查目标批量的解码延迟及长文本准确率，避免把内核测速当成服务吞吐量。",
+      "tags": [
+        "KV Cache",
+        "Quantization",
+        "Inference",
+        "GPU Kernels"
+      ],
+      "id": 14,
+      "time": "2026-12-02",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "GROW 用果园现场视频检验视觉语言模型的作业判断",
+      "url": "https://arxiv.org/abs/2612.00853",
+      "summary": "研究者录制约十小时的果园第一视角视频，覆盖八种作物和十七类作业，并请专家解释现场判断。基准把问题分为视觉证据、农业知识和决策推理三类，作者发现被测视觉语言模型在识别细微现场线索时仍有明显困难。",
+      "source": "作者论文 arXiv:2612.00853，首版于 2026-12-01（UTC）提交，入选 2026-12-02 Hugging Face Daily Papers。2026-12-02 核验并归档。",
+      "highlight": "把同一段视频拆成三类问题，有助于判断错误答案来自知识缺口还是观察失误。",
+      "tags": [
+        "Video Question Answering",
+        "Egocentric Vision",
+        "Multimodal Evaluation"
+      ],
+      "id": 15,
+      "time": "2026-12-02",
+      "stars": null
+    }
+  ]
+}
