@@ -1,0 +1,280 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "LiteRT-LM 支持在本机运行开放权重的 Qwen4-35B-A3B",
+      "url": "https://huggingface.co/blog/litert-community/qwen4-in-litertlm",
+      "summary": "LiteRT 团队展示了如何用同一份模型文件在 Mac、Windows 或 Linux 上运行 Qwen4-35B-A3B，并将其作为本地的 OpenAI 兼容服务。终端和已有聊天界面都可以接入，文中还演示了图片理解和工具调用。",
+      "source": "LiteRT-LM 团队在 Hugging Face 的作者文章，北京时间 2026-12-04 10:15 发布。2026-12-10 核验，归档至 2026-12-04 日报。",
+      "highlight": "可以用自己的截图与工具调用任务比较本机运行效果，并在目标设备上测量长上下文占用。",
+      "tags": [
+        "On-device AI",
+        "Multimodal Models",
+        "Tool Calling"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 1,
+      "time": "2026-12-04",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Salesforce 开放支持语音理解、推理和工具调用的 SOV-Omni-1-Mini",
+      "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+      "summary": "模型将语音编码器与 Gemma 4 31B 骨干相连，可以直接从口述请求判断是否调用工具，例如更新一条业务记录。需要语音回复时可另接语音合成模型，团队提供了把这些部件连成语音助手的运行示例。",
+      "source": "Salesforce Sovereign AI 团队在 Hugging Face 的作者文章，北京时间 2026-12-04 00:34 发布。2026-12-10 核验，归档至 2026-12-04 日报。",
+      "highlight": "能用真实的停顿、打断与中途改口测试语音助手是否仍能调用正确工具。",
+      "tags": [
+        "Speech Understanding",
+        "Tool Calling",
+        "Open Weights"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 2,
+      "time": "2026-12-04",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "MiniMax 公开 Forge V2 在大规模智能体强化学习中的调度设计",
+      "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+      "summary": "团队说明了如何预测哪些训练轨迹要运行更久，将它们分配到低延迟推理引擎，并按负载切换实例职责。推理与训练还共享独立的视觉编码器资源池，文章讨论了长上下文和集群故障对训练效率的影响。",
+      "source": "MiniMax 团队在 Hugging Face 的作者文章，北京时间 2026-12-04 19:40 发布。2026-12-10 核验，归档至 2026-12-04 日报。",
+      "highlight": "评估多步骤智能体训练的吞吐时，可以分开测量长尾轨迹的等待与视觉编码的重复开销。",
+      "tags": [
+        "Agent Training",
+        "Reinforcement Learning",
+        "Distributed Systems"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 3,
+      "time": "2026-12-04",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "PaddleOCR-VL-1.8 改进拍照文档的版面识别和阅读顺序",
+      "url": "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+      "summary": "新版保留两阶段流程和 9 亿参数识别模型，先用四边形定位变形页面的版面元素，再联合预测相邻元素和全局先后关系。团队还围绕罕见字符、少数民族文字、复杂表格和公式重建训练样本。",
+      "source": "飞桨 PaddleOCR 团队在 Hugging Face 的作者文章，北京时间 2026-12-04 18:55 发布。2026-12-10 核验，归档至 2026-12-04 日报。",
+      "highlight": "遇到拍弯的书页或多栏页面时，可以分别检查文字识别、边界定位与阅读顺序。",
+      "tags": [
+        "OCR",
+        "Document Parsing",
+        "Reading Order"
+      ],
+      "id": 4,
+      "time": "2026-12-04",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Goldener 用可信样本的嵌入距离安排标注复核顺序",
+      "url": "https://huggingface.co/blog/Yann-CV/goldener-novelty-scoring-from-embeddings",
+      "summary": "作者为每个标签保留一组已核实样本，计算新样本与同标签最近邻之间的距离，并让距离大的项目先进入人工复核。高分可能是错标，也可能是罕见的正确样本，复核人可据此扩充参考集。",
+      "source": "Yann Chene在 Hugging Face 的作者文章，北京时间 2026-12-04 23:57 发布。2026-12-10 核验，归档至 2026-12-04 日报。",
+      "highlight": "已有固定人工复核预算时，可以用这套排序比较优先抽查与随机抽查各能发现多少问题。",
+      "tags": [
+        "Embeddings",
+        "Data Quality",
+        "Annotation Review"
+      ],
+      "id": 5,
+      "time": "2026-12-04",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "为会话压缩后的编程智能体设计可重新找到的说明",
+      "url": "https://huggingface.co/blog/phranzia/designing-developer-tools-for-context-compaction",
+      "summary": "教程建议将关键要求放在智能体能重新读取的位置，并提供最小示例和可执行检查。作者还说明如何在同一工作流中变更说明放置位置，再比较压缩之后的任务结果，判断哪些信息真实影响了执行。",
+      "source": "Golda Manuel在 Hugging Face 的作者文章，北京时间 2026-12-04 02:59 发布。2026-12-10 核验，归档至 2026-12-04 日报。",
+      "highlight": "长任务中可以直接验证助手是否仍遵循产品约定，而无需猜测压缩摘要保留了什么。",
+      "tags": [
+        "Coding Agents",
+        "Context Compaction",
+        "Developer Documentation"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 6,
+      "time": "2026-12-04",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "ScreenSpot-Efficiency 给界面元素定位任务加上人类耗时基准",
+      "url": "https://github.com/DANG-ai/ScreenSpot-Efficiency-Code",
+      "summary": "研究者为 9,160 个真实录屏任务记录专家操作时间，以同时衡量模型是否点对目标和是否能及时响应。在小目标、复杂界面或要求快速反应的任务上，被测智能体与专家仍有明显差距。",
+      "source": "作者项目仓库及论文 arXiv:2611.41659，首版于 2026-11-30（UTC）提交，收录于 2026-12-04 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-04 日报。",
+      "highlight": "界面模型多花时间缩放或推理是否值得，可以用同一目标上的正确率与用时共同判断。",
+      "tags": [
+        "GUI Grounding",
+        "Human Baselines",
+        "Latency"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 7,
+      "time": "2026-12-04",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "用只改一处的截图训练电脑智能体按当前画面行动",
+      "url": "https://arxiv.org/abs/2612.04357v1",
+      "summary": "研究者保留用户指令和既往操作，只改变屏幕里的一个元素或一段状态描述，要求智能体据此决定下一步。在 Qwen3.5-9B 上，作者用一千条操作示范进行训练，OSWorld-Verified 成功率从 37.6% 提升到 48.0%。",
+      "source": "作者论文 arXiv:2612.04357，首版于 2026-12-02（UTC）提交，收录于 2026-12-04 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-04 日报。",
+      "highlight": "可以把可点击元素改成相似但不同的目标，检查代理是看清了当前界面，还是沿用上一屏的操作。",
+      "tags": [
+        "Computer Use",
+        "Visual Grounding",
+        "Reinforcement Learning"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 8,
+      "time": "2026-12-04",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "I2S 把大模型在关键一步给出的帮助整理成小模型可复用的技能",
+      "url": "https://arxiv.org/abs/2612.05100v1",
+      "summary": "系统先结合环境反馈检查大模型介入是否真的改变了结果，再从这段交互中抽取以后仍可使用的操作方法。两个模型的权重保持固定，作者在 ALFWorld、WebShop 和 ScienceWorld 上观察到技能积累后对大模型的调用需求下降。",
+      "source": "作者论文 arXiv:2612.05100，首版于 2026-12-03（UTC）提交，收录于 2026-12-04 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-04 日报。",
+      "highlight": "如果同类求助反复发生，可以统计已保存的技能在哪些新任务中被调用，以及是否真正减少升级调用。",
+      "tags": [
+        "Agent Skills",
+        "Model Routing",
+        "Procedural Memory"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 9,
+      "time": "2026-12-04",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "PMM 让长视频问答模型在提问后按需查记录和原始画面",
+      "url": "https://github.com/Shadow-Weave/PMM",
+      "summary": "系统先把不同时间尺度的画面描述与转录按时间戳保存，并保留到原视频的对应关系。收到问题后，模型通过多轮程序查询筛选记录，再查看相关原始帧，作者用有证据标注的监督微调和结果奖励强化学习训练这种读法。",
+      "source": "作者项目仓库及论文 arXiv:2611.41408，首版于 2026-11-30（UTC）提交，收录于 2026-12-04 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-04 日报。",
+      "highlight": "查找几天录像中的几十秒证据时，可分别核验返回的时间段和画面，定位遗漏来自索引还是推理。",
+      "tags": [
+        "Video Retrieval",
+        "Multimodal Memory",
+        "Evidence Grounding"
+      ],
+      "topic": [
+        "rag",
+        "memory",
+        "post-training"
+      ],
+      "id": 10,
+      "time": "2026-12-04",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "CoBe 为持续学习系统更换基础模型保存旧任务的行为样例",
+      "url": "https://arxiv.org/abs/2612.05233v1",
+      "summary": "每学完一个任务，系统便用检索到的网络图片、生成的问题及旧模型的回答记录当时的行为。升级时新模型从这些记录恢复技能，作者在 72 种配置中观察到 38 次同时满足旧技能保留和通用能力提升等兼容标准的替换。",
+      "source": "作者论文 arXiv:2612.05233，首版于 2026-12-03（UTC）提交，收录于 2026-12-04 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-04 日报。",
+      "highlight": "模型升级前，可以先保存不含原任务样本的行为快照，再检验迁移和遗忘各发生在哪里。",
+      "tags": [
+        "Continual Learning",
+        "Model Upgrades",
+        "Knowledge Transfer"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 11,
+      "time": "2026-12-04",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "SIMPLE 用成对偏好评估文本改写是否更易读",
+      "url": "https://arxiv.org/abs/2612.06254v1",
+      "summary": "研究者训练评估器比较两个简化版本，同时输出可解释的质量分数和不确定性，评分时无需参考改写。作者在多组评测上报告，这种偏好学习方法与人类对简明程度的判断更一致。",
+      "source": "作者论文 arXiv:2612.06254，首版于 2026-12-03（UTC）提交，收录于 2026-12-04 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-04 日报。",
+      "highlight": "筛选面向不同阅读水平的改写时，可以把分数相近且不确定性高的样本留给编辑复核。",
+      "tags": [
+        "Text Simplification",
+        "Preference Learning",
+        "Evaluation"
+      ],
+      "id": 12,
+      "time": "2026-12-04",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "DStreamer 让推测解码的草稿分支复用目标模型缓存",
+      "url": "https://arxiv.org/abs/2612.04814v1",
+      "summary": "DStreamer 在模型内部加入单遍扩散适配器，复用目标模型的键值缓存产生候选，再由目标模型按原规则验证。作者还让草稿分支在在线强化学习期间跟随不断变化的策略更新，并在八张 H100 的同步实验中报告端到端训练提速。",
+      "source": "作者论文 arXiv:2612.04814，首版于 2026-12-03（UTC）提交，收录于 2026-12-04 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-04 日报。",
+      "highlight": "对在线训练使用推测解码时，可跟踪草稿接受率是否随策略变化而下滑，以及额外缓存的成本。",
+      "tags": [
+        "Speculative Decoding",
+        "KV Cache",
+        "Online Reinforcement Learning"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 13,
+      "time": "2026-12-04",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Caesura 先从无文本对话中学习说话节奏，再学习照稿朗读",
+      "url": "https://arxiv.org/abs/2612.05410v1",
+      "summary": "研究者先用约 9.6 万小时对话音频预训练一个 5.15 亿参数模型，再用 7,053 小时带转录语音教它读稿。与从头训练相比，作者发现对话预训练改善了自然度预测分数，但单次生成的朗读准确性没有随之改善。",
+      "source": "作者论文 arXiv:2612.05410，首版于 2026-12-03（UTC）提交，收录于 2026-12-04 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-04 日报。",
+      "highlight": "选用语音合成方案时，读对词语和听起来像自然交谈值得分别评分。",
+      "tags": [
+        "Speech Pretraining",
+        "Text-to-speech",
+        "Conversational Audio"
+      ],
+      "id": 14,
+      "time": "2026-12-04",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "D²RO 同时学习相邻元素与全页次序，恢复复杂页面的阅读顺序",
+      "url": "https://arxiv.org/abs/2612.03383v1",
+      "summary": "模型为每个版面元素预测下一项，同时推断全页元素之间的先后关系，再将两者协调为阅读顺序。作者报告，页面难度越高，相对先前最佳方法的阅读顺序编辑距离改进越大，困难组降幅为 41.38%。",
+      "source": "作者论文 arXiv:2612.03383，首版于 2026-12-02（UTC）提交，收录于 2026-12-04 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-04 日报。",
+      "highlight": "评估扫描报告和杂志解析器时，可以单独检查跨栏和跨区域跳转，避免识字准确掩盖顺序错误。",
+      "tags": [
+        "Document Layout",
+        "Reading Order",
+        "Document AI"
+      ],
+      "id": 15,
+      "time": "2026-12-04",
+      "stars": null
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "马自达与 OpenAI 用 Astra 迭代碰撞吸能盒，在仿真中验证候选设计",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "summary": "团队把设计和仿真规范写入 Codex 技能，让 Astra 在 Siemens NX 中修改吸能盒几何形状，再用碰撞模拟检验每次修改。经过数十轮迭代，一个候选件在仿真中的吸能接近初始矩形件的两倍，同时重量更轻，传递的峰值力相同。",
+      "source": "OpenAI 与马自达的工程案例，官方订阅源记录的北京时间为 2026-12-10 00:00。2026-12-10 核验，归档至 2026-12-10 日报。",
+      "highlight": "结果的比较基准是初始矩形件。看这类案例时，区分仿真指标和实车碰撞验证至关重要。",
+      "tags": [
+        "Engineering Simulation",
+        "Design Optimization",
+        "AI Agents"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 1,
+      "time": "2026-12-10",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Gemini Notebook 可关闭联网搜索，只用上传的材料回答",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+      "summary": "Google 正向 AI 订阅用户推送采用 Gemini 4 推理模型的 Notebook，更新了跨文档综合、电子表格计算和引用。用户可以关闭网页搜索，把问题限定在自己上传的材料中，再沿引用回查原文。",
+      "source": "Google 的 Gemini Notebook 更新公告，官方订阅源记录的北京时间为 2026-12-10 07:00。2026-12-10 核验，归档至 2026-12-10 日报。",
+      "highlight": "分析内部材料时，可以先限定来源，再抽查长文档中的引用是否确实支持答案。",
+      "tags": [
+        "Document Question Answering",
+        "Grounded Generation",
+        "Citations"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 2,
+      "time": "2026-12-10",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "IBM 展示如何让 CUGA 在仓库有变化时才唤起智能体",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "summary": "示例用只读权限观察 GitHub，把定时摘要、事件通知和提问回复送进 Discord。定时轮询先用代码判断有无变化，只有确实有事需要汇总时，才启动相应的智能体。",
+      "source": "IBM Research 在 Hugging Face 发表的工程文章，官方订阅源记录的北京时间为 2026-12-10 01:04。2026-12-10 核验，归档至 2026-12-10 日报。",
+      "highlight": "把事件去重和调度放在模型外部，可以少做无变化的推理，也能追溯每条通知的触发原因。",
+      "tags": [
+        "Event-Driven Agents",
+        "Scheduling",
+        "Observability"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 3,
+      "time": "2026-12-10",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "ComfyUI 0.48.0 的稀疏注意力节点可在 NVIDIA 和 AMD 上使用",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
+      "summary": "新版本将 Spark attention 接入 Model Sparse Attention 节点，并增加对 Ideogram 4.6 和 Direct3D-V3 的支持。节点图前端也做了交互改进，已有工作流可以直接切换设置做对照。",
+      "source": "Comfy-Org/ComfyUI 官方 GitHub Releases，北京时间 2026-12-10 04:37 发布 v0.48.0。2026-12-10 核验，归档至 2026-12-10 日报。",
+      "highlight": "可以固定模型、输入和随机种子，对照开启该节点前后的显存、耗时和输出质量。",
+      "tags": [
+        "Image Generation",
+        "Node Workflows",
+        "Sparse Attention"
+      ],
+      "id": 4,
+      "time": "2026-12-10",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "南非与 Google Research 合作开发可追溯来源的政策研究助手",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "summary": "Policy Compass 是南非总统府、斯泰伦博斯大学政策创新实验室与 Google Research 合作设计的早期原型。双方将通过两年合作研究真实政策案例，探索用公共数据和地理空间信息估计草案影响，并要求每项发现可追溯到来源。",
+      "source": "Google Research 的项目公告，官方订阅源记录的北京时间为 2026-12-10 01:00。2026-12-10 核验，归档至 2026-12-10 日报。",
+      "highlight": "这个案例说明，面向公共决策的研究工具可以先限定可用资料，再让分析人员复核证据。",
+      "tags": [
+        "Public Policy",
+        "Geospatial AI",
+        "Evidence Attribution"
+      ],
+      "id": 5,
+      "time": "2026-12-10",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Claude Code 2.1.341 修复后台会话重启后重复执行的问题",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "summary": "版本修复了后台会话重启时可能重复第一条提示或一次工具调用，以及计划任务可能在多个会话同时执行的问题。它还修复了长对话含有大量大图时可能无法压缩上下文的情况。",
+      "source": "anthropics/claude-code 官方 GitHub Releases，北京时间 2026-12-10 04:25 发布 v2.1.341。2026-12-10 核验，归档至 2026-12-10 日报。",
+      "highlight": "验证长时任务的恢复行为时，可在重启前后对照工具调用记录，检查同一个动作是否执行了两次。",
+      "tags": [
+        "Coding Agents",
+        "Session Recovery",
+        "Context Compaction"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 6,
+      "time": "2026-12-10",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "LangGraph 1.3.1 在执行步骤之间复用消息 ID 索引",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1",
+      "summary": "LangGraph 现在会在多个执行步骤之间维护消息 ID 索引，减少对同一批历史消息反复建立索引的工作。对已经标记过的消息写入，新版本也省去了额外复制。",
+      "source": "langchain-ai/langgraph 官方 GitHub Releases，北京时间 2026-12-10 09:28 发布 1.3.1。2026-12-10 核验，归档至 2026-12-10 日报。",
+      "highlight": "对于包含大量消息的长流程，可以用同一份会话历史对照升级前后每一步的处理时间。",
+      "tags": [
+        "Agent Workflows",
+        "Message State",
+        "Performance"
+      ],
+      "topic": [
+        "memory",
+        "agent"
+      ],
+      "id": 7,
+      "time": "2026-12-10",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "LiteLLM 1.113.1 修正模型重试和回退时的计费归属",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.1",
+      "summary": "修复前，消息接口在重试或改走备用部署时可能套用错误部署的价格。此次更新也修复了 Bedrock 容器凭证接近过期时请求短暂失败，以及特定跟踪配置下没有导出服务端追踪记录的问题。",
+      "source": "BerriAI/litellm 官方 GitHub Releases，北京时间 2026-12-10 07:03 发布 v1.113.1。2026-12-10 核验，归档至 2026-12-10 日报。",
+      "highlight": "测试模型网关的成本统计时，可以刻意触发一次回退，核对账单使用的部署和实际响应的部署。",
+      "tags": [
+        "Model Gateway",
+        "Cost Tracking",
+        "Observability"
+      ],
+      "id": 8,
+      "time": "2026-12-10",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "OpenAI Agents Python 0.27.0 为实时工具事件带上调用 ID",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
+      "summary": "实时会话现在会在工具开始和结束时携带调用 ID，跟踪处理器也可以选择获取函数工具的调用 ID。这样能在多个操作同时进行时，把某个开始事件与对应的结束事件配对。",
+      "source": "openai/openai-agents-python 官方 GitHub Releases，北京时间 2026-12-10 02:22 发布 v0.27.0。2026-12-10 核验，归档至 2026-12-10 日报。",
+      "highlight": "核查实时语音助手的等待时间时，可按调用 ID 还原每次工具运行的起点和终点。",
+      "tags": [
+        "Realtime Agents",
+        "Tool Calling",
+        "Tracing"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 9,
+      "time": "2026-12-10",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "LangChain Core 1.9.3 区分流式正常结束和意外断流",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3",
+      "summary": "模型的流式响应如果结束时缺少完成信号，框架现在会抛出 IncompleteStreamError。版本还会保留已取消异步生成任务的取消消息，调用端可以区分取消、截断和正常完成。",
+      "source": "langchain-ai/langchain 官方 GitHub Releases，北京时间 2026-12-10 03:30 发布 langchain-core==1.9.3。2026-12-10 核验，归档至 2026-12-10 日报。",
+      "highlight": "生成结构化结果时可以单独处理断流，避免把半个对象误当作已经生成完毕。",
+      "tags": [
+        "Streaming",
+        "Error Handling",
+        "Model Integration"
+      ],
+      "id": 10,
+      "time": "2026-12-10",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "GitHub Copilot 代码审查支持按严重程度筛选评论",
+      "url": "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+      "summary": "仓库管理员现在可以指定 Copilot 在拉取请求上发布哪些严重程度的审查评论。该设置已在支持 Copilot 代码审查的 GitHub.com 仓库正式开放，可以保留高优先级反馈并减少轻微建议。",
+      "source": "GitHub 官方更新日志，官方订阅源记录的北京时间为 2026-12-10 06:36。2026-12-10 核验，归档至 2026-12-10 日报。",
+      "highlight": "给反馈较多的仓库调整阈值后，可比较重要意见的响应速度和开发者要浏览的评论数。",
+      "tags": [
+        "AI Code Review",
+        "Developer Tools",
+        "Pull Requests"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 11,
+      "time": "2026-12-10",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "用 FiftyOne 同步核对 360 度图像、激光点云和三维标注",
+      "url": "https://huggingface.co/blog/harpreetsahota/dur360bev-extended-fiftyone-analysis",
+      "summary": "教程把 Dur360BEV-Extended 的 15,400 帧驾驶数据装入 FiftyOne，同一时刻的框可以在鱼眼画面和激光雷达点云中对照查看。作者指出，数据卡中汽车有 62,927 个标注框，自行车只有 228 个，汇总指标很容易掩盖类别差异。",
+      "source": "Harpreet Sahota 在 Hugging Face 发表的作者教程，北京时间 2026-12-10 07:02 发布。2026-12-10 核验，归档至 2026-12-10 日报。",
+      "highlight": "抽检时可以先按类别和空帧分组，再逐帧核对空间位置与传感器时间是否对应。",
+      "tags": [
+        "Computer Vision",
+        "Multimodal Datasets",
+        "Data Inspection"
+      ],
+      "id": 12,
+      "time": "2026-12-10",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "用少量已标注样本在录音中定位警报声",
+      "url": "https://huggingface.co/blog/Yann-CV/which-recordings-contain-an-alarm",
+      "summary": "教程先把录音切成短窗口，为每个窗口计算向量，并用已审核的近邻片段给新窗口投票。录音的标签可以指出该打开哪个文件，窗口分数进一步指出值得播放复核的具体位置。",
+      "source": "Yann Chene 在 Hugging Face 发表的作者教程，北京时间 2026-12-10 04:22 发布。2026-12-10 核验，归档至 2026-12-10 日报。",
+      "highlight": "近邻投票的比例取决于参考片段，换麦克风或声场时需要重新检查误报。",
+      "tags": [
+        "Audio Tagging",
+        "Nearest Neighbors",
+        "Audio Embeddings"
+      ],
+      "id": 13,
+      "time": "2026-12-10",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "在 Hugging Face Jobs 中用 DuckDB 转换 210 万条评论",
+      "url": "https://huggingface.co/blog/prpatel/duckdb-hf-4-jobs-next-to-the-data",
+      "summary": "作者演示把读取、转换和写出安排在托管任务中，在 Hub 同一侧处理约 1.2 GB 的评论 JSON Lines 数据。脚本用 DuckDB 读取源数据，再把结果直接写回自己的存储桶，便于重复运行。",
+      "source": "Pratik Patel 在 Hugging Face 发表的作者教程，北京时间 2026-12-10 03:32 发布。2026-12-10 核验，归档至 2026-12-10 日报。",
+      "highlight": "批量准备训练或评估语料时，这个例子给出了可以检查的输入规模、执行位置和输出路径。",
+      "tags": [
+        "AI Datasets",
+        "Data Pipelines",
+        "DuckDB"
+      ],
+      "id": 14,
+      "time": "2026-12-10",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "一台 GB10 工作站上，三个小模型如何协作处理企业文档",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "summary": "团队在 ThinkStation PGX 上搭建了本地文档网关，把文字识别、敏感字段匿名化和请求去向判断交给不同的小模型。文章分别记录了训练、量化、同时提供多个模型服务的配置，以及从实验室样本转到现场样本后性能如何变化。",
+      "source": "Dharma-AI 团队在 Hugging Face 发布的项目复盘，官方订阅源记录的北京时间为 2026-12-10 03:14。2026-12-10 核验，归档至 2026-12-10 日报。",
+      "highlight": "适合按处理步骤分别评估识别、脱敏和分类，找出错误最先从哪一环进入。",
+      "tags": [
+        "Small Language Models",
+        "On-Device Inference",
+        "Model Evaluation"
+      ],
+      "id": 15,
+      "time": "2026-12-10",
+      "stars": null
+    }
+  ]
+}

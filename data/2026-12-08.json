@@ -1,0 +1,271 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "阿里发布 HappyWan，一次可生成最长 45 秒、受多份素材引导的视频",
+      "url": "https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855",
+      "summary": "HappyWan 支持在一次生成中参考最多 70 份图像、视频或音频素材，并可用分镜草图指定机位和人物走位。模型还允许创作者只修改特定时间段的细节，阿里称其现已在百炼等入口开放。",
+      "source": "阿里云官方发布，2026-12-08 对外公布 HappyWan。2026-12-10 核验，归档至 2026-12-08 日报。",
+      "highlight": "制作多镜头样片时，可以用同一套角色参考素材检查服装、道具和对白能否在切镜后保持一致。",
+      "tags": [
+        "Video Generation",
+        "Multimodal Models",
+        "Video Editing"
+      ],
+      "id": 1,
+      "time": "2026-12-08",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Ai2 开放 Vernier，将北美地面天气预报细化到百米网格",
+      "url": "https://allenai.org/blog/weather-downscaling",
+      "summary": "Vernier 用气象站观测与 OlmoEarth 的卫星地表表征学习地形对天气的影响，输出 100 米网格上的近地风、气温和露点。模型既给出估计值，也可产生一组可能结果来表达不确定性，此次公开的是北美部分地区的研究版本、代码和权重。",
+      "source": "Ai2 官方新闻页标注 2026-12-07 发布，收入次日研究回顾。2026-12-10 核验，归档至 2026-12-08 日报。",
+      "highlight": "比较天气降尺度模型时，除网格分辨率外，也要检查稀疏站点之间的估计以及预报区间是否可信。",
+      "tags": [
+        "Weather Forecasting",
+        "Downscaling",
+        "Earth Observation",
+        "Uncertainty"
+      ],
+      "id": 2,
+      "time": "2026-12-08",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "vLLM 0.35.0 扩展 Kimi、混元与 Inkling 支持，并升级默认推理环境",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "summary": "新版本补齐 Kimi K3.1 Pro 在 NVIDIA Blackwell 与 AMD MI355X 上的推理路径，也列出了腾讯 HY4 系列的多模态和推测解码支持。官方发布镜像的默认 Python 升至 3.14，同时调整了 CUDA 与 ROCm 镜像的版本。",
+      "source": "vLLM 官方 GitHub Releases，北京时间 2026-12-08 19:07 发布。2026-12-10 核验，归档至 2026-12-08 日报。",
+      "highlight": "升级推理服务前，可按模型、显卡和容器镜像逐项确认组合是否受支持。",
+      "tags": [
+        "LLM Serving",
+        "vLLM",
+        "GPU Inference",
+        "Model Deployment"
+      ],
+      "id": 3,
+      "time": "2026-12-08",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Open WebUI 0.14.0 允许团队共享知识库，自动任务可在数据变化时调用模型",
+      "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.0",
+      "summary": "团队可以共享项目文件夹、模型和知识库，并将常用资源固定在团队概览中。可编程自动任务能用批准的工具读取数值、与上次记录比较，只在发生变化时触发模型调用。",
+      "source": "Open WebUI 官方 GitHub Releases，北京时间 2026-12-08 07:23 发布（UTC 12 月 7 日）。2026-12-10 核验，归档至 2026-12-08 日报。",
+      "highlight": "对定期检查的指标，这种先比对数据再调用模型的做法可以减少重复推理。",
+      "tags": [
+        "Knowledge Bases",
+        "Workflow Automation",
+        "Collaboration",
+        "Open WebUI"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 4,
+      "time": "2026-12-08",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "复现三项 NeurIPS 研究时，如何分别核对数值、方法排名和适用范围",
+      "url": "https://huggingface.co/blog/Neurips-2026-MLIntern-Repro/reproducing-three-neurips-papers",
+      "summary": "作者独立复现三篇论文并公开代码和运行日志。其中一项实验接近论文均值，但只覆盖了原研究的部分游戏与随机种子，另一项在每个种子上都保留了方法排序，提升幅度却低于原文。",
+      "source": "复现实验作者发表于 Hugging Face，北京时间 2026-12-08 11:22 发布。2026-12-10 核验，归档至 2026-12-08 日报。",
+      "highlight": "写复现报告时，可以列明重跑了哪些设置、结论的方向是否一致，以及实测增幅还差多少。",
+      "tags": [
+        "Reproducibility",
+        "Evaluation",
+        "Experimental Design"
+      ],
+      "id": 5,
+      "time": "2026-12-08",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "DejaVuBench 检查智能体积累经验后，后续任务是否做得更好",
+      "url": "https://arxiv.org/abs/2612.10884",
+      "summary": "基准覆盖六类长程任务，将持续处理相似任务与重复尝试同一道题分开评测，并对比上下文学习和外部记忆。作者发现，外部记忆可减少探索开销，但任务成功率并未稳定提高，保留下来的经验、验证反馈与随机种子都会影响结果。",
+      "source": "作者论文 arXiv:2612.10884 于 2026-12-07 首次提交。入选 Hugging Face 2026-12-08 论文日榜。2026-12-10 核验，归档至 2026-12-08 日报。",
+      "highlight": "评估长期记忆时，除了记录节省的步骤，还可以用多组随机种子检验成功率是否真的提高。",
+      "tags": [
+        "Long-term Memory",
+        "Agents",
+        "Continual Learning",
+        "Evaluation"
+      ],
+      "topic": [
+        "memory",
+        "agent"
+      ],
+      "id": 6,
+      "time": "2026-12-08",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "LoopMax 为循环 Transformer 设计推测解码，复用浅层计算生成草稿",
+      "url": "https://github.com/haiquanlu/LoopMax",
+      "summary": "方法复用目标模型权重及最后一轮的前缀缓存，在较浅的循环深度并行产生多个候选词元，再跨循环深度验证候选块。作者在三种循环 Transformer 与七项基准上测得更长的候选接受长度，并给出相对常规逐词元解码的加速结果。",
+      "source": "作者论文 arXiv:2612.11533 于 2026-12-07 首次提交。链接为论文作者的项目仓库。入选 Hugging Face 2026-12-08 论文日榜。2026-12-10 核验，归档至 2026-12-08 日报。",
+      "highlight": "对于共享权重的循环模型，可用平均接受长度和端到端延迟判断草稿是否值得生成。",
+      "tags": [
+        "Speculative Decoding",
+        "Looped Transformers",
+        "Inference"
+      ],
+      "id": 7,
+      "time": "2026-12-08",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "SAGE 为视觉推理子任务分配独立上下文和可复用的工具技能",
+      "url": "https://github.com/VoyageWang/SAGE",
+      "summary": "主智能体将复杂视觉问题拆成较小任务，为临时子智能体分配专门的工具使用步骤，各自的中间图像和执行记录保存在独立上下文中。作者还整理了用于训练调度器的轨迹数据，在十组基准设置下检验了这种分工。",
+      "source": "作者论文 arXiv:2612.11154 于 2026-12-07 首次提交。链接为论文作者的项目仓库。入选 Hugging Face 2026-12-08 论文日榜。2026-12-10 核验，归档至 2026-12-08 日报。",
+      "highlight": "多步读图任务可以分别检查主智能体有没有分对任务，以及子智能体用工具时找到了什么证据。",
+      "tags": [
+        "Visual Reasoning",
+        "Multi-agent Systems",
+        "Tool Use",
+        "Context Management"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 8,
+      "time": "2026-12-08",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "WorldRender 用不同精度的三维场景代理来测试视频模型能否记住旧视角",
+      "url": "https://github.com/TencentARC/WorldRender",
+      "summary": "数据为同一段视频配上有色或白模代理、三种细节等级，以及对齐的深度、法线和光流等信号。作者利用几何关系检索互补的历史视角，还专门按重新访问场景的间隔评估外观一致性。",
+      "source": "作者论文 arXiv:2612.11702 于 2026-12-07 首次提交。链接为论文作者的项目仓库。入选 Hugging Face 2026-12-08 论文日榜。2026-12-10 核验，归档至 2026-12-08 日报。",
+      "highlight": "可在场景几何保持一致时改变代理细节或返回间隔，定位画面失真的来源。",
+      "tags": [
+        "World Models",
+        "3D Vision",
+        "Video Datasets",
+        "View Consistency"
+      ],
+      "id": 9,
+      "time": "2026-12-08",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "PaperAvocado 将论文方法描述直接绘制为可编辑的 SVG 示意图",
+      "url": "https://arxiv.org/abs/2612.11037",
+      "summary": "框架用层级容器的局部坐标与连接端口组织图形，再利用浏览器几何检查和空间自蒸馏训练模型，使其减少文字重叠、错位与断线。作者构建了超过一万组描述与 SVG 的配对数据，评测除视觉效果外也检查连接关系。",
+      "source": "作者论文 arXiv:2612.11037 于 2026-12-07 首次提交。入选 Hugging Face 2026-12-08 论文日榜。2026-12-10 核验，归档至 2026-12-08 日报。",
+      "highlight": "生成论文插图时，可以验收箭头是否连接正确、模块是否重叠，以及图形能否继续编辑。",
+      "tags": [
+        "SVG",
+        "Diagram Generation",
+        "Layout",
+        "Self-Distillation"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 10,
+      "time": "2026-12-08",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "MGraph 用关键路径区分分布式训练里的计算、启动和等待开销",
+      "url": "https://arxiv.org/abs/2612.11421",
+      "summary": "系统把同步训练的配置与调度编译为跨设备依赖图，再把运行指标、算子轨迹和硬件遥测对齐到图上。作者给出两个生产训练变慢的案例，分别将问题定位到单机 GPU 降频和主机中断导致的停顿。",
+      "source": "作者论文 arXiv:2612.11421 于 2026-12-07 首次提交。入选 Hugging Face 2026-12-08 论文日榜。2026-12-10 核验，归档至 2026-12-08 日报。",
+      "highlight": "即使某个算子变快，整体训练步也可能不变，依赖图能帮助检查它是否位于真正的关键路径。",
+      "tags": [
+        "Distributed Training",
+        "Performance Analysis",
+        "Observability"
+      ],
+      "id": 11,
+      "time": "2026-12-08",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "MoPlan 先决定哪些物体移动，再让图生视频模型依照轨迹生成",
+      "url": "https://arxiv.org/abs/2612.10531",
+      "summary": "方法先预测首帧中各物体在去除镜头运动后如何位移，再训练视频模型跟随这些计划，并用轨迹奖励适配预测误差。作者用不同提示要求不同物体移动，检查生成结果是否混淆了物体运动与镜头变化。",
+      "source": "作者论文 arXiv:2612.10531 于 2026-12-07 首次提交。入选 Hugging Face 2026-12-08 论文日榜。2026-12-10 核验，归档至 2026-12-08 日报。",
+      "highlight": "比较图生视频时，可以直接测量主体轨迹与运动时间，补足对单帧画面质量的评价。",
+      "tags": [
+        "Image-to-Video",
+        "Motion Planning",
+        "Physical Plausibility"
+      ],
+      "id": 12,
+      "time": "2026-12-08",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Omni-H3-AV 分开修复画面与声音，减少老电影修复时的色闪和音乐损失",
+      "url": "https://github.com/RedRoman/Omni-H3-AV",
+      "summary": "系统给画面修复加入白平衡与文字笔画约束，并根据声音内容切换处理路径，以保留歌唱与伴奏。作者在现代低质量素材和带声音的档案电影上评估了分块接缝、文字清晰度与语音清理效果。",
+      "source": "作者论文 arXiv:2612.10365 于 2026-12-07 首次提交。链接为论文作者的项目仓库。入选 Hugging Face 2026-12-08 论文日榜。2026-12-10 核验，归档至 2026-12-08 日报。",
+      "highlight": "修复档案影像时，可以把画面拼接处的颜色变化与音乐误消除分别列入抽检项目。",
+      "tags": [
+        "Audio Restoration",
+        "Video Restoration",
+        "Archival Media"
+      ],
+      "id": 13,
+      "time": "2026-12-08",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Bielik 11B v3.2 分阶段评估欧洲语言模型的后训练效果",
+      "url": "https://arxiv.org/abs/2612.10041",
+      "summary": "研究保持模型规模不变，对比基础模型、监督微调模型和最终指令模型在多语言理解、工具调用和指令遵循任务上的表现。作者报告新版在多数能力组上得分提高，也指出长程任务完成和推理预算配置仍有不足。",
+      "source": "作者论文 arXiv:2612.10041 于 2026-12-06 首次提交。入选 Hugging Face 2026-12-08 论文日榜。2026-12-10 核验，归档至 2026-12-08 日报。",
+      "highlight": "比较多语言模型时，可以同时核对语言理解、函数调用格式和长程任务完成情况。",
+      "tags": [
+        "Multilingual Models",
+        "Post-training",
+        "Function Calling",
+        "European Languages"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 14,
+      "time": "2026-12-08",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "CalKV 实验分析压缩 KV 缓存后，校准究竟修复了什么",
+      "url": "https://arxiv.org/abs/2612.11620",
+      "summary": "作者比较逐层和全模型联合校准，并用另一份文档的统计量替换当前文档统计量，检验补偿器是否记住了被丢弃的具体上下文。实验显示，联合校准的主要收益来自纠正稳定的系统偏移，而原文档统计量只带来较小的额外收益。",
+      "source": "作者论文 arXiv:2612.11620 于 2026-12-07 首次提交。入选 Hugging Face 2026-12-08 论文日榜。2026-12-10 核验，归档至 2026-12-08 日报。",
+      "highlight": "评估缓存压缩时，这种替换实验能区分恢复文档细节的效果与整体校准的效果。",
+      "tags": [
+        "KV Cache Compression",
+        "Calibration",
+        "Long Context",
+        "Inference"
+      ],
+      "id": 15,
+      "time": "2026-12-08",
+      "stars": null
+    }
+  ]
+}

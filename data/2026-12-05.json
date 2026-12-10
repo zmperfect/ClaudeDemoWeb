@@ -1,0 +1,280 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "SGLang 1.0 启用新版路由器，升级时会检查旧配置",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "summary": "SGLang 推出首个 1.x 版本，用 Rust 编写的 sgl-router 接替旧网关，负责向推理工作进程分发请求。部分在 0.5 版中仅产生警告的不兼容设置现在会导致启动失败或返回 4xx，管理接口也改用独立密钥。",
+      "source": "sgl-project/sglang 官方 GitHub Releases 的 v1.0.0 版本于北京时间 2026-12-05 06:25 发布。2026-12-10 核验，归档至 2026-12-05 日报。",
+      "highlight": "迁移现有推理集群时，可以先在测试环境跑一遍旧启动参数和健康检查。",
+      "tags": [
+        "Model Serving",
+        "Inference Routing",
+        "Version Migration"
+      ],
+      "id": 1,
+      "time": "2026-12-05",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Prime-RL 0.12 让训练进程直接向环境工作进程取样本",
+      "url": "https://github.com/PrimeIntellect-ai/prime-rl/releases/tag/v0.12.0",
+      "summary": "编排器现在只接收每条采样轨迹约 15 KB 的概要，完整轨迹留在环境工作进程，由训练进程按需读取并组织小批次。版本也调整了配置目录并移除旧的文件系统传输方式，升级已有训练任务时需同步修改配置。",
+      "source": "PrimeIntellect-ai/prime-rl 官方 GitHub Releases 的 v0.12.0 版本于北京时间 2026-12-05 07:09 发布。2026-12-10 核验，归档至 2026-12-05 日报。",
+      "highlight": "长轨迹训练可分别测量编排器的传输字节数与训练进程的等待时间，检查瓶颈是否转移。",
+      "tags": [
+        "Reinforcement Learning",
+        "Training Infrastructure",
+        "Rollout"
+      ],
+      "topic": [
+        "post-training",
+        "agent"
+      ],
+      "id": 2,
+      "time": "2026-12-05",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Pydantic AI 2.79 为工具标记副作用，默认检测编程智能体循环",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0",
+      "summary": "工具定义可以声明操作是否只读、是否具有破坏性、是否可重复执行，以及是否耗时。内置编程智能体默认开启循环检测，并在接近使用上限时进入收尾流程，应用可单独关闭这些行为。",
+      "source": "pydantic/pydantic-ai 官方 GitHub Releases 的 v2.79.0 版本于北京时间 2026-12-05 05:37 发布。2026-12-10 核验，归档至 2026-12-05 日报。",
+      "highlight": "设计工具注册表时，显式描述操作的副作用，便于调用方决定重试和确认策略。",
+      "tags": [
+        "Tool Calling",
+        "Agent Framework",
+        "Loop Detection"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 3,
+      "time": "2026-12-05",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Claude Code 可从终端直接安装 Git 仓库中的插件",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "summary": "终端里的插件安装命令可以接收仓库地址，安装后即可使用。此次更新也修复了两类会话问题，包括在 Git 状态查询较慢的目录中压缩上下文后丢失分支信息，以及分叉会话后临时定时任务重复执行。",
+      "source": "anthropics/claude-code 官方 GitHub Releases 的 v2.1.337 版本于北京时间 2026-12-05 03:25 发布。2026-12-10 核验，归档至 2026-12-05 日报。",
+      "highlight": "依赖会话分叉、定时任务或大型 Git 仓库的团队，可以据这两种情况补充回归验证。",
+      "tags": [
+        "Coding Agents",
+        "Plugins",
+        "Session Management"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 4,
+      "time": "2026-12-05",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "LangChain 的 Anthropic 集成可单独设置流式分块超时",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0",
+      "summary": "langchain-anthropic 1.9.0 为 ChatAnthropic 增加 stream_chunk_timeout，允许为等待流式响应片段设置超时。版本还修复了自定义 HTTP 客户端的超时配置未得到遵守的问题，并支持将凭据传递给底层客户端。",
+      "source": "langchain-ai/langchain 官方 GitHub Releases 的 langchain-anthropic==1.9.0 版本于北京时间 2026-12-05 05:15 发布。2026-12-10 核验，归档至 2026-12-05 日报。",
+      "highlight": "流式对话服务可以分别测试首段返回后停顿、整次请求超时两种情形。",
+      "tags": [
+        "Streaming",
+        "LLM Integration",
+        "Timeouts"
+      ],
+      "id": 5,
+      "time": "2026-12-05",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Baseer 用 50 万组图文样本训练阿拉伯语文档转 Markdown",
+      "url": "https://huggingface.co/blog/Misraj/baseer-arabic-document-ocr",
+      "summary": "团队保持 Qwen2.5-VL-3B 的视觉编码器冻结，用 30 万组合成数据与 20 万组真实图文样本微调语言解码器。作者还发布含 400 页专家校核文档的评测，并修正了另一套评测答案中多写或漏写的内容。",
+      "source": "Misraj 在 Hugging Face 发布的一手文章，北京时间 2026-12-05 21:54。2026-12-10 核验，归档至 2026-12-05 日报。",
+      "highlight": "测试从右到左书写的文档时，可将文字错误率与表格、标题等结构恢复指标分开看。",
+      "tags": [
+        "Arabic OCR",
+        "Document Understanding",
+        "Supervised Fine-tuning"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 6,
+      "time": "2026-12-05",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "用修复模型对正确补丁的预测概率训练代码定位器",
+      "url": "https://huggingface.co/blog/Misraj/let-the-fixer-decide",
+      "summary": "Misraj 让定位器提出多份候选代码上下文，再由冻结的修复模型对已验证补丁评分，用评分加权做监督微调。离线实验中提供给修复器的代码量减少了 27.5%，但在 78 个开发任务上，端到端修复率的提升未达到统计显著。",
+      "source": "Misraj 在 Hugging Face 发布的一手文章，北京时间 2026-12-05 21:22。2026-12-10 核验，归档至 2026-12-05 日报。",
+      "highlight": "代码定位评测应包含调用者、测试等相关文件，并观察实际能修好的任务数。",
+      "tags": [
+        "Code Localization",
+        "Weighted SFT",
+        "Coding Agents"
+      ],
+      "topic": [
+        "post-training",
+        "agent"
+      ],
+      "id": 7,
+      "time": "2026-12-05",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Mutarjim 用 15 亿参数做阿拉伯语与英语双向翻译",
+      "url": "https://huggingface.co/blog/Misraj/mutarjim-arabic-english-translation",
+      "summary": "团队先在约 100 亿词元的平行文本上继续预训练，再用约 600 万精选句对微调。作者同时公开 5,000 个经专家复核的双向评测句对，涵盖较长句子和不同领域，分别报告两个翻译方向的成绩。",
+      "source": "Misraj 在 Hugging Face 发布的一手文章，北京时间 2026-12-05 22:11。2026-12-10 核验，归档至 2026-12-05 日报。",
+      "highlight": "测试双向翻译时，可分别从两种语言的原生文本出题，减少只翻译英文测试集带来的偏差。",
+      "tags": [
+        "Machine Translation",
+        "Arabic",
+        "Bilingual Evaluation"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 8,
+      "time": "2026-12-05",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "意图分类器遇到无关问题时，怎样知道该拒答？",
+      "url": "https://huggingface.co/blog/bhanuprakashg/95-confident-100-wrong-adding-an-abstain-path-to-a",
+      "summary": "作者在 Banking77 分类器外比较六种拒答方式，包括检查分类概率和判断输入与已知样本在嵌入空间中的距离。两种方法的整体 AUROC 接近，但在选定的实际运行阈值下，近邻方法对无关问题给出错误回答的次数约为概率阈值法的十五分之一。",
+      "source": "bhanuprakashg 在 Hugging Face 发布的一手文章，北京时间 2026-12-05 11:21。2026-12-10 核验，归档至 2026-12-05 日报。",
+      "highlight": "确定客服转接策略时，可在目标阈值上同时统计误接和误拒，并保留行业外的问题做测试。",
+      "tags": [
+        "Intent Classification",
+        "Out-of-distribution Detection",
+        "Embeddings"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 9,
+      "time": "2026-12-05",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "法律检索案例中，链接存在，引用的段落就支持结论吗？",
+      "url": "https://huggingface.co/blog/Leucassio/rag-jurisprudencia-citacao-existe",
+      "summary": "作者用一个虚构案例演示，检索系统可以找到真实案件，却把单名法官的裁定写成合议庭判决，或将未讨论的问题写成裁判结论。文章将核对过程分成确认文书存在、核对文书身份、阅读原文是否支持具体主张三步。",
+      "source": "Leucassio 在 Hugging Face 发布的一手文章，北京时间 2026-12-05 19:03。2026-12-10 核验，归档至 2026-12-05 日报。",
+      "highlight": "评估带引用的问答时，可按主张标注对应的证据段落，避免只用链接命中率衡量质量。",
+      "tags": [
+        "RAG",
+        "Citation Verification",
+        "Document Retrieval"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 10,
+      "time": "2026-12-05",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "在 Hugging Face ZeroGPU 搭建可读图的 Qwen4 演示",
+      "url": "https://huggingface.co/blog/gamedevelop/qwen4-35b-a3b-on-zerogpu",
+      "summary": "作者将 Qwen4-35B-A3B 的 FP8 权重和原生处理器接入 Gradio，在生成阶段申请 96 GB 的 GPU 配额。公开示例将输入限制为 4,096 词元并按需裁剪旧轮次，也让用户自行设定回复长度。",
+      "source": "gamedevelop 在 Hugging Face 发布的一手文章，北京时间 2026-12-05 05:28。2026-12-10 核验，归档至 2026-12-05 日报。",
+      "highlight": "部署大模型演示时，权重下载、会话裁剪和单次 GPU 使用时长需要分别预算。",
+      "tags": [
+        "Gradio",
+        "ZeroGPU",
+        "Multimodal Inference"
+      ],
+      "id": 11,
+      "time": "2026-12-05",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "Kafka 运维助手公开首次微调预览，并记录量化后掉分的项目",
+      "url": "https://huggingface.co/blog/aywengo/kafka-sre-agent-part-8",
+      "summary": "作者将微调后的 Gemma 4 31B-it 分别导出为 BF16、8 位和 4 位版本，并把这期定位为预览。报告中 DPO 和 GRPO 均未达到预设目标，多个 2 位模型严重退化而未发布，监督微调方案的比较也因评分者一致性不足而未能定论。",
+      "source": "aywengo 在 Hugging Face 发布的一手文章，北京时间 2026-12-05 16:03。2026-12-10 核验，归档至 2026-12-05 日报。",
+      "highlight": "为不同精度单列操作问答成绩和退化阈值，可以在压缩模型前保留可复查的淘汰依据。",
+      "tags": [
+        "Quantization",
+        "Operational Support",
+        "Post-training Evaluation"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 12,
+      "time": "2026-12-05",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Sentovara Studio 用可视化路由搭建小模型分工演示",
+      "url": "https://huggingface.co/blog/Sentovara/sentovara-studio",
+      "summary": "浏览器编辑器允许替换任务路由器和各个专家模型，并可通过接口调用保存的流程。作者的示例把代码类问题交给编程模型、其他问题交给通用模型，还展示了路由选择与多个模型各自回答后比置信度之间的差异。",
+      "source": "Sentovara 在 Hugging Face 发布的一手文章，北京时间 2026-12-05 02:56。2026-12-10 核验，归档至 2026-12-05 日报。",
+      "highlight": "用同一组输入替换分派规则，可单独测量路由器选错专家对最终准确率的影响。",
+      "tags": [
+        "Model Routing",
+        "Small Models",
+        "Multi-agent Systems"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 13,
+      "time": "2026-12-05",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "一家标牌工坊怎样为自托管智能体控制成本与发布权限",
+      "url": "https://huggingface.co/blog/TheSheikhhamza/alfa-signage-self-hosted-ai-agents",
+      "summary": "作者把固定的例行工作交给定时脚本，仅在内容变化或需要判断时调用模型。每个智能体的月度花费上限写在程序里，负责网站内容的智能体能提修改建议，实际发布须经人工批准。",
+      "source": "TheSheikhhamza 在 Hugging Face 发布的一手文章，北京时间 2026-12-05 03:54。2026-12-10 核验，归档至 2026-12-05 日报。",
+      "highlight": "可以先列出哪些工作有固定规则，再为仍需模型判断的步骤设定可执行的成本上限。",
+      "tags": [
+        "Small Business",
+        "Agent Operations",
+        "Human Review"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 14,
+      "time": "2026-12-05",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "MoveKit 用稳定标识符发布 697 项运动的结构化资料",
+      "url": "https://huggingface.co/blog/movekit/open-exercise-dataset",
+      "summary": "作者提供 JSON 和 CSV 版本，记录采用统一结构和稳定 ID，便于在多个镜像之间关联动作、别名和分类。文章区分了可直接分发的结构化数据与仅供开发评估的带水印预览素材。",
+      "source": "movekit 在 Hugging Face 发布的一手文章，北京时间 2026-12-05 06:33。2026-12-10 核验，归档至 2026-12-05 日报。",
+      "highlight": "构建可查询的动作目录时，优先使用稳定 ID 关联数据，并核对演示素材的使用范围。",
+      "tags": [
+        "Open Dataset",
+        "Structured Data",
+        "Data Licensing"
+      ],
+      "id": 15,
+      "time": "2026-12-05",
+      "stars": null
+    }
+  ]
+}

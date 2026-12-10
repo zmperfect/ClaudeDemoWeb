@@ -1,0 +1,280 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "蚂蚁百灵开放 Ling-3.2-flash，支持百万词元的图文和视频输入",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "summary": "Ling-3.2-flash 是原生多模态混合专家模型，总参数 5600 亿，每个词元激活约 250 亿参数。团队开放了权重和推理配置，并报告在 DeepSWE 的多步工程任务中，通过率由上一版本的 59.7% 提高到 72.1%。",
+      "source": "蚂蚁百灵团队 Hugging Face 模型卡与权重提交记录，北京时间 2026-12-07 14:09 上传模型文件。2026-12-10 核验，归档至 2026-12-07 日报。",
+      "highlight": "模型卡分别列出代码任务、专业文档和页面解析结果，方便按工作负载选择对照测试。",
+      "tags": [
+        "Multimodal Models",
+        "Mixture of Experts",
+        "Long Context",
+        "Coding Agents"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 1,
+      "time": "2026-12-07",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "MiniMax 开放 MFlashKV，将稀疏注意力缓存分批从 SSD 读回",
+      "url": "https://www.minimax.io/blog/mflashkv-open",
+      "summary": "MFlashKV 利用稀疏注意力提前两层确定需要的缓存块，在模型计算时并行从 NVMe SSD 读取数据，减少每个请求长期占用的高带宽显存。MiniMax 报告在 M4 的测试配置中，SSD 缓存的单个输出词元耗时与全显存方案相当。",
+      "source": "MiniMax 官方研究博客，北京时间 2026-12-07 20:00 发布。2026-12-10 核验，归档至 2026-12-07 日报。",
+      "highlight": "评估大上下文推理的存储方案时，可以同时记录每请求显存、并发量和生成延迟。",
+      "tags": [
+        "KV Cache",
+        "Sparse Attention",
+        "Inference Serving",
+        "NVMe"
+      ],
+      "id": 2,
+      "time": "2026-12-07",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Cohere 发布 Transcribe 2 与 Nano，支持逐字稿、整理稿和词级时间戳",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "summary": "两款语音识别模型分别为 20 亿和 4.5 亿参数，支持自动识别语言，并按需要输出保留口语细节的逐字稿或清理后的文本。团队以 Apache 2.0 许可公开权重，评测涵盖口音、远场录音、长音频和语种切换。",
+      "source": "Cohere 官方公告，北京时间 2026-12-07 22:00 发布。2026-12-10 核验，归档至 2026-12-07 日报。",
+      "highlight": "会议纪要与字幕对口头重复、停顿和时间对齐的要求不同，可以用同一段录音比较两种输出。",
+      "tags": [
+        "Speech Recognition",
+        "Multilingual ASR",
+        "Timestamps",
+        "Open Weights"
+      ],
+      "id": 3,
+      "time": "2026-12-07",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "LeRobot 数据清洗示例讲解怎样判断相机多录的帧会不会干扰训练",
+      "url": "https://huggingface.co/blog/kalanosdev/which-lerobot-episodes-should-you-keep",
+      "summary": "作者检查一段有 865 帧相机画面、却只有 369 行状态与动作记录的机器人示范。教程将原始视频、动作结束位置和训练加载器实际抽到的区间放在一起核对，再决定保留、修复、排除还是重录。",
+      "source": "Kalanos 工具维护者发表于 Hugging Face，北京时间 2026-12-07 12:05 发布。2026-12-10 核验，归档至 2026-12-07 日报。",
+      "highlight": "当多相机数据触发时长或静止画面告警时，这套检查可以避免误删有效示范。",
+      "tags": [
+        "Robotics",
+        "Dataset Quality",
+        "Imitation Learning",
+        "LeRobot"
+      ],
+      "id": 4,
+      "time": "2026-12-07",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "从注意力点积看懂 RoPE 如何表示两个词元的相对位置",
+      "url": "https://huggingface.co/blog/zhangchitc/how-rope-improves-on-sinusoidal-positional-encodin",
+      "summary": "作者先推导正弦位置编码在平移后如何变换，再展开加法位置编码的注意力点积，说明内容和位置会产生交叉项。随后将查询和键按各自位置旋转，展示点积中的旋转角怎样只取决于两者的位置差。",
+      "source": "教程作者 Chi Zhang 发表于 Hugging Face，北京时间 2026-12-07 19:36 发布。2026-12-10 核验，归档至 2026-12-07 日报。",
+      "highlight": "为检查 RoPE 实现提供了一个简单测试：同时平移两个位置，观察相对位置项是否保持一致。",
+      "tags": [
+        "Transformers",
+        "Rotary Position Embedding",
+        "Attention"
+      ],
+      "id": 5,
+      "time": "2026-12-07",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "ORGWorld 用一整天的跨部门工作测试智能体能否履行全部职责",
+      "url": "https://github.com/SecondAct-AI/ORGWorld",
+      "summary": "基准构造 56 个模拟公司环境，每个环境包含九小时工作日、九个业务系统、公司手册和 15 位模拟同事。评分同时检查必办事项、禁止操作与时间限制，要求智能体在突发事项出现时仍能推进依赖同事的任务。",
+      "source": "作者论文 arXiv:2612.04464 于 2026-12-02 首次提交。链接为论文作者的项目仓库。入选 Hugging Face 2026-12-07 论文日榜。2026-12-10 核验，归档至 2026-12-07 日报。",
+      "highlight": "如果单项工单通过率很高，可以进一步检查同一天内多个任务争用时间时的整体完成率。",
+      "tags": [
+        "Agent Evaluation",
+        "Workplace Simulation",
+        "Task Planning"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 6,
+      "time": "2026-12-07",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "ProgramGen 把真实代码仓库转为有自动验收的长程编程任务",
+      "url": "https://github.com/LegoX/ProgramGen",
+      "summary": "系统先构建可运行的工程，再生成任务并验证测试结果，验证失败时，只重新生成有问题的部分。智能体既可按规格从头实现项目，也可只观察参考程序的行为再编写实现，由测试检查结果。",
+      "source": "作者论文 arXiv:2612.03336 于 2026-12-02 首次提交。链接为论文作者的项目仓库。入选 Hugging Face 2026-12-07 论文日榜。2026-12-10 核验，归档至 2026-12-07 日报。",
+      "highlight": "需要训练跨文件、跨步骤的代码能力时，可以复用这套任务构建和验收方法。",
+      "tags": [
+        "Coding Agents",
+        "Training Environments",
+        "Software Testing"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 7,
+      "time": "2026-12-07",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "把检索证据拆成知识图谱事实，让核查系统能说明每条证据的作用",
+      "url": "https://arxiv.org/abs/2612.06456",
+      "summary": "方法为每条检索到的三元组估计支持与反驳程度，合并后证据不足时可暂缓判断。作者发现，只有召回事实本身具备明确方向时，显式融合才优于强基线，中性或方向错误的事实会抵消收益。",
+      "source": "作者论文 arXiv:2612.06456 于 2026-12-03 首次提交。入选 Hugging Face 2026-12-07 论文日榜。2026-12-10 核验，归档至 2026-12-07 日报。",
+      "highlight": "排查事实核查错误时，可以区分检索阶段没找到证据，还是推理阶段错误合并了证据。",
+      "tags": [
+        "Fact Verification",
+        "Knowledge Graphs",
+        "Evidence Retrieval"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 8,
+      "time": "2026-12-07",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "PokéWorld 用数小时前的选择检验游戏世界模型的记忆",
+      "url": "https://arxiv.org/abs/2612.07628",
+      "summary": "PokéLogic 利用《宝可梦 绿宝石》的程序状态，检查模型能否记住最初选择的伙伴，以及重返场景时是否触发正确剧情。训练时先跨整段游玩保留状态，再让模型从会引发不同结局的两段历史继续生成，作者在同条件下观察到长期事件一致性提高。",
+      "source": "作者论文 arXiv:2612.07628 于 2026-12-04 首次提交。入选 Hugging Face 2026-12-07 论文日榜。2026-12-10 核验，归档至 2026-12-07 日报。",
+      "highlight": "可把画面看似连贯的错误细分为输入未生效、状态丢失和剧情触发错误。",
+      "tags": [
+        "World Models",
+        "Long-horizon Memory",
+        "Video Generation"
+      ],
+      "topic": [
+        "memory"
+      ],
+      "id": 9,
+      "time": "2026-12-07",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "打乱开局后，大棋谱模型反而更难猜中人类下一步",
+      "url": "https://arxiv.org/abs/2612.07598",
+      "summary": "作者用同一批玩家在标准国际象棋与随机开局 Chess960 中的棋谱，比较模型预测人类棋着的效果。大模型在标准棋中预测更准，直接转到随机开局时却更差，给少量目标棋谱做微调后，大模型的适应速度又更快。",
+      "source": "作者论文 arXiv:2612.07598 于 2026-12-04 首次提交。入选 Hugging Face 2026-12-07 论文日榜。2026-12-10 核验，归档至 2026-12-07 日报。",
+      "highlight": "这组对照说明，衡量模型学习新规则的能力时，应分别报告零样本迁移与微调后的表现。",
+      "tags": [
+        "Chess",
+        "Distribution Shift",
+        "Generalization",
+        "Fine-tuning"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 10,
+      "time": "2026-12-07",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Inverse VFX 将参考画面还原成游戏引擎可执行的特效树",
+      "url": "https://arxiv.org/abs/2612.03822",
+      "summary": "模型根据文字和可选的视频帧生成受语法约束的特效程序树，由确定性执行器编译为原生引擎特效。VFX-Bench 直接检查最终渲染画面是否包含指定元素，可在同一个标准下比较检索、代码智能体和专门训练的模型。",
+      "source": "作者论文 arXiv:2612.03822 于 2026-12-02 首次提交。入选 Hugging Face 2026-12-07 论文日榜。2026-12-10 核验，归档至 2026-12-07 日报。",
+      "highlight": "对游戏特效而言，可执行且便于编辑的中间表示让工程师能逐项修改效果。",
+      "tags": [
+        "Visual Effects",
+        "Code Generation",
+        "Rendering",
+        "Game Engines"
+      ],
+      "id": 11,
+      "time": "2026-12-07",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "SnowBall 把机器人上次执行的成败转成下次可查的操作经验",
+      "url": "https://arxiv.org/abs/2612.05284",
+      "summary": "记忆智能体把执行记录整理成带适用条件和证据的案例，冻结的视觉语言模型再根据当前场景决定是否采用，必要时补做测量。新的动作反馈会反过来修订案例，作者在仿真与实体机械臂任务中都研究了经验复用的效果。",
+      "source": "作者论文 arXiv:2612.05284 于 2026-12-03 首次提交。入选 Hugging Face 2026-12-07 论文日榜。2026-12-10 核验，归档至 2026-12-07 日报。",
+      "highlight": "机器人反复做相近任务时，可以显式检查一条旧经验在什么场景下适用。",
+      "tags": [
+        "Robot Learning",
+        "Experience Replay",
+        "Memory Agents"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 12,
+      "time": "2026-12-07",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "VideoPkg 用可调用的视频工具降低小模型取证的代码难度",
+      "url": "https://github.com/HKU-MMLab/VideoPkg",
+      "summary": "项目提供裁剪画面、抽取片段和调用感知服务的 Python 辅助函数，智能体仍可编写额外代码。作者筛选答案正确且证据可定位的轨迹，用监督微调和强化学习训练 2B 模型，并对照了只提供通用 Python 的设置。",
+      "source": "作者论文 arXiv:2612.06392 于 2026-12-03 首次提交。链接为论文作者的项目仓库。入选 Hugging Face 2026-12-07 论文日榜。2026-12-10 核验，归档至 2026-12-07 日报。",
+      "highlight": "排查长视频问答失败时，可检查模型是没找到相关帧，还是读到了画面却给错答案。",
+      "tags": [
+        "Video Understanding",
+        "Tool Use",
+        "Visual Reasoning"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 13,
+      "time": "2026-12-07",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "DaRo 直接用目标图像监督扩散模型的每个采样阶段",
+      "url": "https://arxiv.org/abs/2612.05783",
+      "summary": "方法将生成过程某一步的状态，与加到相同噪声水平的真实目标图像进行分布匹配，用冻结视觉编码器提取特征。每一项损失只更新产生该状态的步骤，作者在三种图像模型上同时评估生成质量和样本多样性。",
+      "source": "作者论文 arXiv:2612.05783 于 2026-12-03 首次提交。入选 Hugging Face 2026-12-07 论文日榜。2026-12-10 核验，归档至 2026-12-07 日报。",
+      "highlight": "需要把图像生成模型适配到特定风格、又拿不到教师内部预测时，这项研究给出了可测的替代训练目标。",
+      "tags": [
+        "Diffusion Models",
+        "Post-training",
+        "Distribution Matching"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 14,
+      "time": "2026-12-07",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "相同训练预算下，语音语言模型何时开始接触音频更合算",
+      "url": "https://arxiv.org/abs/2612.06721",
+      "summary": "研究固定数据来源、模型架构和总预算，对比先做文本预训练再加入音频，以及从头联合学习文本与音频。作者在所测规模和配比下观察到，后者通常能取得更均衡的两类任务表现，即使累计文本与音频用量相同，差异仍然存在。",
+      "source": "作者论文 arXiv:2612.06721 于 2026-12-04 首次提交。入选 Hugging Face 2026-12-07 论文日榜。2026-12-10 核验，归档至 2026-12-07 日报。",
+      "highlight": "估算语音模型训练预算时，除了确定模态占比，也可以把引入音频的时机设成独立实验变量。",
+      "tags": [
+        "Audio Language Models",
+        "Pretraining",
+        "Multimodal Learning"
+      ],
+      "id": 15,
+      "time": "2026-12-07",
+      "stars": null
+    }
+  ]
+}

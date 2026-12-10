@@ -1,0 +1,276 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "高通在 NeurIPS 悉尼展示在智能眼镜上运行的实时翻译",
+      "url": "https://neurips.cc/virtual/2026/180237",
+      "summary": "QuLM-ST 是一个 7,100 万参数的双向翻译模型，现场演示方案将流式语音识别与翻译都放在眼镜端运行。会议摘要以中英互译为例，说明紧凑模型如何在受限设备上连续处理语音。",
+      "source": "NeurIPS 2026 官方悉尼 Expo 日程及主讲方摘要，活动日期为 2026-12-06（悉尼与北京同日）。2026-12-10 核验，归档至 2026-12-06 日报。",
+      "highlight": "评估可穿戴翻译时，可以分别测量识别等待和翻译等待，并记录断网情况下的表现。",
+      "tags": [
+        "Speech Translation",
+        "Edge AI",
+        "Smart Glasses"
+      ],
+      "id": 1,
+      "time": "2026-12-06",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Qwen Code 0.29.5 可在同一会话内保留 JavaScript 变量",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+      "summary": "新版为同一活跃会话中的多次工具调用复用一个 QuickJS 运行时，使后续调用可以继续处理已经载入的数据。托管会话还可选用受限 Shell 配置，通过只读镜像、独立临时存储和关闭网络来限制命令的运行环境。",
+      "source": "QwenLM/qwen-code 官方 GitHub Releases 的 v0.29.5 版本于北京时间 2026-12-06 23:11 发布。2026-12-10 核验，归档至 2026-12-06 日报。",
+      "highlight": "多步数据处理可以复用前一步的中间结果，同时按会话边界控制哪些状态会保留。",
+      "tags": [
+        "Coding Agents",
+        "JavaScript REPL",
+        "Session State"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 2,
+      "time": "2026-12-06",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Scale AI 在 NeurIPS 介绍如何把工作资料变成可验证的智能体环境",
+      "url": "https://neurips.cc/virtual/2026/180218",
+      "summary": "报告以代码库、文档和业务应用为原料，讨论怎样构造带有可检查结果的交互任务。讲者把训练和评测放在同一套环境构建流程中设计，同时保留独立的评测变体，并通过多个评分信号和轨迹审查检查智能体是否走了捷径。",
+      "source": "NeurIPS 2026 官方悉尼 Expo 日程及主讲方摘要，活动日期为 2026-12-06（悉尼与北京同日）。2026-12-10 核验，归档至 2026-12-06 日报。",
+      "highlight": "任务成功标准应能从环境状态中验证，并留出训练时没有见过的场景。",
+      "tags": [
+        "Agent Environments",
+        "Evaluation",
+        "Reinforcement Learning"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 3,
+      "time": "2026-12-06",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "模型遗忘工作坊把删除目标知识与保留通用能力放在一起评估",
+      "url": "https://neurips.cc/virtual/2026/180224",
+      "summary": "NeurIPS 悉尼教程比较精确与近似遗忘、偏好优化以及参数高效方法，讨论遗忘程度、保留能力与训练成本之间的关系。课程还将问题扩展到智能体的外部记忆、检索库和执行痕迹，提供以笔记本对照遗忘前后表现的练习。",
+      "source": "NeurIPS 2026 官方悉尼 Expo 日程及主讲方摘要，活动日期为 2026-12-06（悉尼与北京同日）。2026-12-10 核验，归档至 2026-12-06 日报。",
+      "highlight": "检查删除请求时，应逐一确认模型参数、检索文档与外部记忆三处是否仍可返回目标内容。",
+      "tags": [
+        "Machine Unlearning",
+        "Evaluation",
+        "External Memory"
+      ],
+      "topic": [
+        "post-training",
+        "memory"
+      ],
+      "id": 4,
+      "time": "2026-12-06",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Shopify 在 NeurIPS 展示 Tangle 的可复现实验流水线",
+      "url": "https://neurips.cc/virtual/2026/180235",
+      "summary": "Tangle 可将数据处理、训练和评测封装为容器组件，用图形界面连接后提交到计算集群。系统为每次运行保存执行图、日志与产物元数据，组件内容未变时可沿用中间结果，便于重跑失败步骤或比较超参数。",
+      "source": "NeurIPS 2026 官方悉尼 Expo 日程及主讲方摘要，活动日期为 2026-12-06（悉尼与北京同日）。2026-12-10 核验，归档至 2026-12-06 日报。",
+      "highlight": "对结果有差异的两次实验，可以先定位执行图中第一个发生变化的组件。",
+      "tags": [
+        "Experiment Tracking",
+        "ML Pipelines",
+        "Content-based Caching"
+      ],
+      "id": 5,
+      "time": "2026-12-06",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "用独立视觉模型检查机械臂是否真的完成了抓放",
+      "url": "https://neurips.cc/virtual/2026/180238",
+      "summary": "英特尔的 NeurIPS 示范围绕低成本 SO-101 机械臂展开，先用演示数据微调 π0.5 策略，再设置独立视觉语言模型检查每步结果。控制程序根据检查结果决定是否复位重试，课程将策略推理、视觉监督和控制逻辑分配给不同处理单元。",
+      "source": "NeurIPS 2026 官方悉尼 Expo 日程及主讲方摘要，活动日期为 2026-12-06（悉尼与北京同日）。2026-12-10 核验，归档至 2026-12-06 日报。",
+      "highlight": "评估机器人任务时，将动作发出和任务完成设为两个独立信号，可以单独统计失败识别与重试成功率。",
+      "tags": [
+        "Robotics",
+        "Vision-language-action",
+        "Task Verification"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 6,
+      "time": "2026-12-06",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "GCMP 把图像风格适配器接入 ComfyUI，并公开体积与训练耗时对照",
+      "url": "https://huggingface.co/blog/thousandml/gcmp-for-image-models-adapters-3050x-smaller-than",
+      "summary": "在作者的 Krea 2 实验中，GCMP 文件为 7.3 MB，秩为 16 的 LoRA 文件为 235 MB。作者也报告，在所测的两个模型与小型数据集上，GCMP 单步训练耗时约为 LoRA 的 2.5 至 2.7 倍，且每组只测试了一个随机种子。",
+      "source": "thousandml 在 Hugging Face 发布的一手文章，北京时间 2026-12-06 03:56。2026-12-10 核验，归档至 2026-12-06 日报。",
+      "highlight": "需要保存许多风格版本时，可把适配器体积、单步训练耗时和留出图像表现一起比较。",
+      "tags": [
+        "Image Generation",
+        "Adapters",
+        "ComfyUI"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 7,
+      "time": "2026-12-06",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "智能体审批模型在熟悉条款上答对九成，换一套政策后会怎样？",
+      "url": "https://huggingface.co/blog/bhanuprakashg/a-small-judge-for-agent-actions-and-the-test-it-fa",
+      "summary": "作者用合成业务政策训练小模型，要求它为每次工具调用输出允许、拒绝或需要人工批准，并给出依据。在五套训练时未见的政策上，模型将 556 个测试案例中的 519 个判为允许。这批样本没有应允许的案例，因而无法据此估计误拦率。",
+      "source": "bhanuprakashg 在 Hugging Face 发布的一手文章，北京时间 2026-12-06 12:43。2026-12-10 核验，归档至 2026-12-06 日报。",
+      "highlight": "把新政策整份留出测试，比打散同一套规则下的样本更容易发现模型只记住了旧条款。",
+      "tags": [
+        "Tool Calling",
+        "Policy Evaluation",
+        "Generalization"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 8,
+      "time": "2026-12-06",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "从人工改稿中提取一条可复用规则，供下次起草时调用",
+      "url": "https://huggingface.co/blog/Pitbiapp/learning-from-human-edits-without-fine",
+      "summary": "作者保留模型最初的草稿，将它与人工定稿对照，让模型只提取一句适用于其他文章的写作规则。如只改错别字，则可返回空结果。后续再次编辑同一份文稿时，系统始终以初稿为基准，避免一次轻微改字覆盖先前提取的有效规则。",
+      "source": "Pitbiapp 在 Hugging Face 发布的一手文章，北京时间 2026-12-06 23:16。2026-12-10 核验，归档至 2026-12-06 日报。",
+      "highlight": "长期保存偏好时，区分通用要求和本次文稿的专有名词，可以减少偏好被误用于新任务。",
+      "tags": [
+        "Human Feedback",
+        "Preference Memory",
+        "Editing"
+      ],
+      "topic": [
+        "memory"
+      ],
+      "id": 9,
+      "time": "2026-12-06",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "在三代 Mac 上实测，单层性能为何会误导图像模型的任务分配",
+      "url": "https://huggingface.co/blog/Nickname4th/mlx-het-turbo-m3-max",
+      "summary": "作者在 M3 Max 上反复测试同一层时，热缓存让 GPU 显得更快，但将得出的工作比例用于完整的 30 层图像生成步骤后，耗时反而上升。项目在 M3 Max、M4 与 M5 上分别测量 GPU 和神经网络引擎的实际速度，并加入首次运行时的设备校准。",
+      "source": "Nickname4th 在 Hugging Face 发布的一手文章，北京时间 2026-12-06 23:30。2026-12-10 核验，归档至 2026-12-06 日报。",
+      "highlight": "选择硬件分工时，应以完整网络和真实的权重读取方式复测单层基准。",
+      "tags": [
+        "Apple Silicon",
+        "Image Inference",
+        "Performance Profiling"
+      ],
+      "id": 10,
+      "time": "2026-12-06",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "用静态目录在连接 MCP 服务之前查看权限",
+      "url": "https://huggingface.co/blog/aabiro/mcp-permissions-before-sign-in",
+      "summary": "Xcelsior MCP Explorer 将工具名称、参数、访问类型和权限范围预先生成到静态页面，并标出生成目录所依据的源码提交。用户可以先检查哪些工具只读、哪些会写入或影响账单，再决定是否连接客户端。",
+      "source": "aabiro 在 Hugging Face 发布的一手文章，北京时间 2026-12-06 22:14。2026-12-10 核验，归档至 2026-12-06 日报。",
+      "highlight": "为工具权限文档附上源代码版本，可在服务更新后核对授权说明是否仍然适用。",
+      "tags": [
+        "MCP",
+        "Tool Discovery",
+        "Permission Scopes"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 11,
+      "time": "2026-12-06",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "llama.cpp 将未命中的专家权重分批读盘并上传",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13024",
+      "summary": "在混合专家模型需要从主机载入权重时，b13024 使用可循环利用的小块锁页缓冲区，使磁盘读取和向设备传输可以重叠。贡献者说明，相关路径为每台设备预留的锁页内存从 512 MiB 降至 64 MiB。",
+      "source": "ggml-org/llama.cpp 官方 GitHub Releases 的 b13024 版本于北京时间 2026-12-06 11:52 发布。2026-12-10 核验，归档至 2026-12-06 日报。",
+      "highlight": "测试超出显存的 MoE 模型时，可以同时观察锁页内存与未缓存专家的加载时间。",
+      "tags": [
+        "Mixture of Experts",
+        "Inference",
+        "Direct I/O"
+      ],
+      "id": 12,
+      "time": "2026-12-06",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "LiteLLM 修正异步批处理费用归属与流式工具参数兼容性",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.26",
+      "summary": "1.108.26 长期支持版修复了外部批任务的成本可能记到查询结果所用密钥名下的问题。新版还处理了 Gemini 流式工具参数启用时的解析错误，以及部分批任务中 JSON Schema 分支字段不一致导致的失败。",
+      "source": "BerriAI/litellm 官方 GitHub Releases 的 v1.108.26 版本于北京时间 2026-12-06 05:03 发布。2026-12-10 核验，归档至 2026-12-06 日报。",
+      "highlight": "多租户网关可以用不同密钥分别提交和查询同一批任务，以验证成本归属。",
+      "tags": [
+        "LLM Gateway",
+        "Batch Processing",
+        "Observability"
+      ],
+      "id": 13,
+      "time": "2026-12-06",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "PolyStrata 更新 Qwen4 长对话推理并单独验证上下文检索",
+      "url": "https://github.com/simplexai-labs/PolyStrata/releases/tag/v0.2.20-poly.11",
+      "summary": "此次发布修复了 Qwen4 在长上下文、多轮运行中出现输出损坏或崩溃的几项问题。维护者在 RTX 4090 D 的一种量化配置上报告，13 轮会话累积到 106,524 词元时仍能找回预埋信息，显存占用约为 13,541 MiB。",
+      "source": "simplexai-labs/PolyStrata 官方 GitHub Releases 的 v0.2.20-poly.11 版本于北京时间 2026-12-06 11:46 发布。2026-12-10 核验，归档至 2026-12-06 日报。",
+      "highlight": "长上下文回归测试除了记录能否跑完，也应在多轮之间插入可精确检查的检索问题。",
+      "tags": [
+        "Long-context Inference",
+        "Quantization",
+        "Regression Testing"
+      ],
+      "id": 14,
+      "time": "2026-12-06",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "用英语、葡萄牙语和中文配对提示比较微调前后的语言表征",
+      "url": "https://huggingface.co/blog/juiceb0xc0de/three-language-atlas",
+      "summary": "作者把 8,965 条提示译为三种语言，在同属 Qwen3.5-4B 系列的基座、葡语微调版与英语微调版上记录逐层神经元活动，再通过干预检查部分关联。三种语言共用题意，使研究者能比较同一语义在不同语言和不同层中的表现。",
+      "source": "juiceb0xc0de 在 Hugging Face 发布的一手文章，北京时间 2026-12-06 22:31。2026-12-10 核验，归档至 2026-12-06 日报。",
+      "highlight": "自测多语言微调影响时，可用相同题目的配对翻译控制内容差异，再区分语言适配与能力改变。",
+      "tags": [
+        "Interpretability",
+        "Multilingual Models",
+        "Fine-tuning"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 15,
+      "time": "2026-12-06",
+      "stars": null
+    }
+  ]
+}

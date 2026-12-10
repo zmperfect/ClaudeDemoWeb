@@ -1,0 +1,273 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "Nano Banana 3 支持拆分图层和导出透明背景",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "summary": "画面可以拆成多个图层，模型会补画被前景遮住的区域，让用户单独移动或修改对象。生成素材时也能直接保留透明背景，连续编辑时更容易保持同一角色的外观。",
+      "source": "Google DeepMind 模型公告，官方订阅源记录的北京时间为 2026-12-09 01:00。2026-12-10 核验，归档至 2026-12-09 日报。",
+      "highlight": "做素材时可以试着移开前景人物，检查露出的背景是否连贯，再决定哪些图层需要人工修整。",
+      "tags": [
+        "Image Editing",
+        "Layer Decomposition",
+        "Image Generation"
+      ],
+      "id": 1,
+      "time": "2026-12-09",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Google 向全球企业扩展 Gemini 工作智能体",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "summary": "Google 宣布把企业 Gemini 智能体推广到更多规模的企业，并引入面向个人或团队的专用助手 minis。团队可以给助手分配持续性工作，跨 Workspace 应用跟进任务，并为它限定可用的数据。",
+      "source": "Google 首席执行官发布的产品公告，官方订阅源记录的北京时间为 2026-12-09 22:30。2026-12-10 核验，归档至 2026-12-09 日报。",
+      "highlight": "团队助手有独立身份，部署时可以据此划清哪些共享资料可读、由谁管理授权。",
+      "tags": [
+        "Enterprise AI",
+        "Google Workspace",
+        "Agent Permissions"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 2,
+      "time": "2026-12-09",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Codex CLI 0.175.0 可从脚本启动并恢复云端任务",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "summary": "开发者可以用 codex exec --cloud 提交云任务、恢复已有会话，并接收 JSON 格式的流式结果。终端里的 /diff 也会展示整个工作树中已暂存、未暂存和未跟踪的变更。",
+      "source": "openai/codex 官方 GitHub Releases，北京时间 2026-12-09 09:53 发布 rust-v0.175.0。2026-12-10 核验，归档至 2026-12-09 日报。",
+      "highlight": "自动化脚本可以保存会话标识，再接着收取结果，减少长任务中断后的重复提交。",
+      "tags": [
+        "Coding Agents",
+        "Cloud Execution",
+        "Command Line"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 3,
+      "time": "2026-12-09",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Hugging Face 发布 recall-eval，用历史会话测试编程智能体的记忆",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "summary": "数据集收录英、中、葡三种语言的 676 个问题，要求记忆工具从历史会话中找出包含答案的消息。六组数据同时覆盖有工具调用的编程记录和可作对照的普通对话，并提供消息级标准答案与评分脚本。",
+      "source": "Hugging Face 团队的基准介绍，官方订阅源记录的北京时间为 2026-12-09 08:00。2026-12-10 核验，归档至 2026-12-09 日报。",
+      "highlight": "可以单独检查一次失败是没找到答案消息，还是找到了消息却没利用其中的内容。",
+      "tags": [
+        "Agent Memory",
+        "Retrieval Evaluation",
+        "Coding Agents"
+      ],
+      "topic": [
+        "memory",
+        "rag",
+        "agent"
+      ],
+      "id": 4,
+      "time": "2026-12-09",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "TRL 1.20 为 Qwen4 的 AsyncGRPO 增加稀疏注意力算子",
+      "url": "https://github.com/huggingface/trl/releases/tag/v1.20.0",
+      "summary": "在树状打包的训练样本中，新算子只访问每个词元实际选中的键。团队报告，在 H100 上测试 Qwen4-35B-A3B 的一个索引注意力层、序列长 64K 时，该层前向加反向耗时从 6.22 秒降到 0.98 秒。",
+      "source": "huggingface/trl 官方 GitHub Releases，北京时间 2026-12-09 20:41 发布 v1.20.0。2026-12-10 核验，归档至 2026-12-09 日报。",
+      "highlight": "这组数字衡量单层，估算整次训练收益时还要计入采样、同步权重和其他网络层。",
+      "tags": [
+        "GRPO",
+        "Sparse Attention",
+        "Training Performance"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 5,
+      "time": "2026-12-09",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "从概念图做出可导入游戏引擎的低多边形角色",
+      "url": "https://huggingface.co/blog/OzzyGT/creating-a-low-poly-game-character-with-ai",
+      "summary": "教程从中性光照的概念图开始，依次制作基础网格、细化形状、绑骨骼并生成纹理，最终导出 GLB。示例角色有 5,000 个三角面，采用与 Kimodo 相同的骨架，可以复用其生成的动作。",
+      "source": "Alvaro Somoza 在 Hugging Face 发表的作者教程，北京时间 2026-12-09 21:25 发布。2026-12-10 核验，归档至 2026-12-09 日报。",
+      "highlight": "网格预算、骨架兼容性和可导出格式这三个约束贯穿了整个示例。",
+      "tags": [
+        "Game Assets",
+        "3D Generation",
+        "Character Rigging"
+      ],
+      "id": 6,
+      "time": "2026-12-09",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "在 FPGA 上逐项核对 MicroGPT 的定点推理结果",
+      "url": "https://huggingface.co/blog/nmicic/int-llm-verilog",
+      "summary": "作者把一个有 14,272 个参数的小型 Transformer 放到 ULX3S 开发板上，板端生成的 20 个名字与整数 C 参考实现一致。另用 SystemVerilog 仿真核对 32 个训练步骤，每一步都比较前向、反向和更新后的数值。",
+      "source": "Nenad Micic 在 Hugging Face 发表的作者教程，北京时间 2026-12-09 22:55 发布。2026-12-10 核验，归档至 2026-12-09 日报。",
+      "highlight": "文章把真实板卡推理和仿真训练分开验证，便于定位数值精度或硬件时序的问题。",
+      "tags": [
+        "FPGA",
+        "Fixed Point",
+        "Transformer Inference"
+      ],
+      "id": 7,
+      "time": "2026-12-09",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "ECOS 按生成熵校准在线自蒸馏的训练目标",
+      "url": "https://arxiv.org/abs/2612.09310",
+      "summary": "强化教师与学生的词元概率差可以提供更鲜明的训练信号，也可能让学生过早集中到极少数输出。ECOS 估计目标对生成熵的影响，只校准压低熵过多的样本，作者在 15 组任务和规模配置中观察到更稳定的训练结果。",
+      "source": "arXiv:2612.09310，首版于 2026-12-06（UTC）提交，入选 2026-12-09 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-09 日报。",
+      "highlight": "若部分随机种子的训练突然坍缩，可以把生成熵和输出长度一起画出来排查。",
+      "tags": [
+        "On-Policy Distillation",
+        "Exploration",
+        "Training Stability"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 8,
+      "time": "2026-12-09",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Sophon-Realtime v2 让语音助手先开口，再报出有依据的结论",
+      "url": "https://arxiv.org/abs/2612.12517",
+      "summary": "同一个模型一边组织语音，一边根据用户音频继续推理，只有在推理已支持某个数字或结论时才把它说出口。在 1,000 道 Big Bench Audio 问题上，固定权重后仅改变这一策略，口述正确率由 83.1% 提高到 97.6%，首个声音平均晚了 0.34 秒。",
+      "source": "arXiv:2612.12517，首版于 2026-12-08（UTC）提交，入选 2026-12-09 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-09 日报。",
+      "highlight": "评估实时语音至少要分开记录开口延迟、答案正确率和说错后改口的频率。",
+      "tags": [
+        "Full-Duplex Speech",
+        "Latency",
+        "Spoken Reasoning"
+      ],
+      "id": 9,
+      "time": "2026-12-09",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Code-Any-Shape 从一张图生成可编辑的三维程序",
+      "url": "https://arxiv.org/abs/2612.11712",
+      "summary": "作者设计了几何描述语言 GeoFunc，用约 61.7 万组图像、形状和程序之间的配对训练视觉语言模型。生成的程序可执行，训练时按执行后得到的几何形状分层给奖，从而兼顾输入图像与三维结构。",
+      "source": "arXiv:2612.11712，首版于 2026-12-07（UTC）提交，入选 2026-12-09 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-09 日报。",
+      "highlight": "程序化表示保留了构件和参数，适合比较生成结果在后续修改中是否仍能保持结构。",
+      "tags": [
+        "3D Reconstruction",
+        "Program Synthesis",
+        "Reinforcement Learning"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 10,
+      "time": "2026-12-09",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "AptMem 为视频世界模型的不同注意力头分配不同形式的记忆",
+      "url": "https://arxiv.org/abs/2612.13504",
+      "summary": "AptMem 同时保留压缩的长期摘要和少量原始视觉记录，再按注意力头选择读取哪一种或两者兼用。作者在 WBench 上测得与保留完整历史接近的综合质量，另行测量时延迟和显存峰值也有所降低。",
+      "source": "arXiv:2612.13504，首版于 2026-12-08（UTC）提交，入选 2026-12-09 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-09 日报。",
+      "highlight": "回到同一个场景时，可分别观察布局和局部纹理能否复原，检验记忆压缩丢掉了什么。",
+      "tags": [
+        "World Models",
+        "KV Cache",
+        "Memory Compression"
+      ],
+      "topic": [
+        "memory"
+      ],
+      "id": 11,
+      "time": "2026-12-09",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "DreamLite2 在手机上用四步扩散生成或编辑图像",
+      "url": "https://arxiv.org/abs/2612.12225",
+      "summary": "DreamLite2 的主干约有 3.9 亿个参数，混合线性注意力和全注意力，并进一步压缩每个去噪步骤处理的潜变量。作者报告，在 iPhone 17 Pro 上，四步生成或编辑一张 1024×1024 图像耗时不到 3 秒。",
+      "source": "arXiv:2612.12225，首版于 2026-12-08（UTC）提交，入选 2026-12-09 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-09 日报。",
+      "highlight": "评估端侧生成时可以同时对照设备、分辨率和去噪步数，这三项都直接影响耗时。",
+      "tags": [
+        "On-Device AI",
+        "Diffusion Models",
+        "Image Editing"
+      ],
+      "id": 12,
+      "time": "2026-12-09",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "FORGE-Bench 检验生成视频是否完成了工业操作",
+      "url": "https://arxiv.org/abs/2612.13637",
+      "summary": "该基准用 500 组文字与图像输入考查五个工业领域，并分别检查几何结构、物理约束和关键操作是否发生等六个方面。十个参评模型中，最优模型按必需事件覆盖率调整后的综合得分为 34.23 分，满分 100。",
+      "source": "arXiv:2612.13637，首版于 2026-12-08（UTC）提交，入选 2026-12-09 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-09 日报。",
+      "highlight": "一段视频即使看上去流畅，也能用必需事件清单检查它究竟演示了哪些工序。",
+      "tags": [
+        "Video Generation",
+        "Industrial AI",
+        "Benchmarking"
+      ],
+      "id": 13,
+      "time": "2026-12-09",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "AutoResearch Arena 将研究智能体的结论与实验记录对应起来",
+      "url": "https://arxiv.org/abs/2612.10395",
+      "summary": "基准在五项计算研究任务中记录计划、实验轨迹、报告和执行日志，同时评价最终产物和研究过程。在七套框架、四种模型组合形成的 140 个测试条件中，125 个得到有效任务分数，领先框架随任务而变。",
+      "source": "arXiv:2612.10395，首版于 2026-12-07（UTC）提交，入选 2026-12-09 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-09 日报。",
+      "highlight": "审计时能追问结论对应哪次测量，例如修改最终估计方法后是否重新做过实验。",
+      "tags": [
+        "Research Agents",
+        "Evaluation",
+        "Experiment Tracking"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 14,
+      "time": "2026-12-09",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "DoZero 用两种向量表示服务葡萄牙语分类和检索",
+      "url": "https://arxiv.org/abs/2612.13444",
+      "summary": "同一编码器既能输出整段文本的单向量，也能输出逐词元向量，以细粒度匹配检索候选段落。在 MTEB-BR 上，150 万参数模型让搜索任务使用逐词元匹配后，宏平均得分由 46.0 升至 48.6。",
+      "source": "arXiv:2612.13444，首版于 2026-12-08（UTC）提交，入选 2026-12-09 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-09 日报。",
+      "highlight": "小语种检索可以分别测试整段向量和逐词元匹配，并把索引空间与吞吐量计入选择。",
+      "tags": [
+        "Portuguese",
+        "Text Embeddings",
+        "Late Interaction"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 15,
+      "time": "2026-12-09",
+      "stars": null
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "Ai2 开放 Molmo 3，让同一模型回答物体是什么、在哪里",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "summary": "Molmo 3 可以根据描述指出物体、生成分割掩码或三维框，也能估计距离，并判断从另一个视角能否看到同一点。Ai2 同时公开了模型权重、训练数据和代码。",
+      "source": "Ai2 团队在 Hugging Face 的作者文章，北京时间 2026-12-03 23:55 发布。2026-12-10 核验，归档至 2026-12-03 日报。",
+      "highlight": "用多视角图片测试模型时，可以分别检查它是否认出目标、定位准确以及知道目标已被遮挡。",
+      "tags": [
+        "Vision-language Models",
+        "3D Grounding",
+        "Open Weights"
+      ],
+      "id": 1,
+      "time": "2026-12-03",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "四个单卡 GRPO 示例从基线开始测小模型学到了什么",
+      "url": "https://huggingface.co/blog/cetusian/grpo-kits-one-gpu",
+      "summary": "作者用一张 48 GB 的 L40S，以 LoRA 和 GRPO 分别训练 Qwen3.5-0.8B 完成四项任务，每次都先在保留集上评估未训练模型。文档转 JSON 的一次实验中，500 份保留文档的正确率从 67.6% 升至 87.8%，校验规则和配置随示例提供。",
+      "source": "Madalin Tatarciuc在 Hugging Face 的作者文章，北京时间 2026-12-03 03:59 发布。2026-12-10 核验，归档至 2026-12-03 日报。",
+      "highlight": "奖励、保留集与训练前结果一并给出，适合检查自己的奖励是否真的衡量了目标能力。",
+      "tags": [
+        "GRPO",
+        "LoRA",
+        "Structured Output"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 2,
+      "time": "2026-12-03",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "在 A100 上提高并发后，推测解码何时还能提速？",
+      "url": "https://huggingface.co/blog/ZuhalSicim/speculative-decoding-under-load-a100",
+      "summary": "作者用 Qwen3-8B 在 SQL 和对话两类负载上比较了不同草稿方案，共进行 82 次闭环测试。单独的 0.6B 草稿模型虽然平均每步被接受的词元最多，在所测配置下却都比基线慢，说明生成草稿本身的计算成本不能忽略。",
+      "source": "Zuhal Karadavut在 Hugging Face 的作者文章，北京时间 2026-12-03 16:24 发布。2026-12-10 核验，归档至 2026-12-03 日报。",
+      "highlight": "部署时可以按真实并发量同时记录吞吐、单请求延迟和草稿接受率。",
+      "tags": [
+        "Speculative Decoding",
+        "Inference Benchmark",
+        "GPU Serving"
+      ],
+      "id": 3,
+      "time": "2026-12-03",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Wav2Nano 用 157 KB 的模型在端侧估计语音表达特征",
+      "url": "https://huggingface.co/blog/sabber/wav2nano-a-157-kb-distilled-speech-model-for-on-de",
+      "summary": "作者通过蒸馏训练小模型，输出声音听起来有多激动、强势或积极等分数。单个 Apple M3 CPU 线程处理十秒音频的中位耗时为 19.52 毫秒，作者还报告了初版难以区分高兴与愤怒语音的情况。",
+      "source": "Sabber Ahamed在 Hugging Face 的作者文章，北京时间 2026-12-03 23:59 发布。2026-12-10 核验，归档至 2026-12-03 日报。",
+      "highlight": "可对照公开实验检查端侧模型的延迟，以及不同语音特征的分数是否混在一起。",
+      "tags": [
+        "On-device AI",
+        "Speech Processing",
+        "Knowledge Distillation"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 4,
+      "time": "2026-12-03",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "用两个请求理解 vLLM 如何共享和回收 KV 缓存",
+      "url": "https://huggingface.co/blog/zhangchitc/how-pagedattention-works-paging-the-kv-cache-like",
+      "summary": "作者用请求从到达到结束的过程解释 PagedAttention 的工作方式，展示逻辑上连续的词元如何映射到不同物理块，以及共同前缀的缓存如何按块复用。示例还追踪请求结束时哪些块能回收，以及如何找到此前缓存过的前缀。",
+      "source": "Chi Zhang在 Hugging Face 的作者文章，北京时间 2026-12-03 13:54 发布。2026-12-10 核验，归档至 2026-12-03 日报。",
+      "highlight": "推理服务中相同提示开头能否省下计算，可以沿着块映射和前缀匹配这两个步骤检查。",
+      "tags": [
+        "PagedAttention",
+        "KV Cache",
+        "LLM Serving"
+      ],
+      "id": 5,
+      "time": "2026-12-03",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "为编程智能体使用开发工具的常见流程建立回归测试",
+      "url": "https://huggingface.co/blog/phranzia/catching-regressions-in-how-coding-agents-use-your",
+      "summary": "作者给出两种回归测试方法。一种固定产品、文档和任务做定期复测，另一种在修改前后运行相同任务，再比较结果。测试结果除了是否完成，也应记录人工介入次数和耗时，才能看出原本顺畅的流程有没有退步。",
+      "source": "Golda Manuel在 Hugging Face 的作者文章，北京时间 2026-12-03 01:15 发布。2026-12-10 核验，归档至 2026-12-03 日报。",
+      "highlight": "产品文档和依赖都会更新，保留一组可重复执行的核心任务有助于区分问题来自哪次改动。",
+      "tags": [
+        "Coding Agents",
+        "Regression Testing",
+        "Developer Tools"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 6,
+      "time": "2026-12-03",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "DiffusionPOND 用黑盒评分直接训练少步扩散生成器",
+      "url": "https://arxiv.org/abs/2612.03900v1",
+      "summary": "方法按外部奖励把当前生成器的样本分为较好和较差两组，再让后续采样更接近高分样本的分布。作者在四步文生图实验中报告，所测七项指标有六项超过其他少步基线。",
+      "source": "作者论文 arXiv:2612.03900，首版于 2026-12-02（UTC）提交，收录于 2026-12-03 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-03 日报。",
+      "highlight": "训练有固定步数预算的生成器时，可以直接检查奖励收益是否保留在实际使用的步数上。",
+      "tags": [
+        "Diffusion Models",
+        "Reinforcement Learning",
+        "Image Generation"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 7,
+      "time": "2026-12-03",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "MemRSI 根据对话记忆错误调整记忆管理策略和训练环境",
+      "url": "https://github.com/Litong-Liu/MemRSI",
+      "summary": "系统把历史交互与来源证据存入记忆库，训练管理器选择读写操作，再分析失败案例并提出训练流程修改。只有继续训练后能改善记忆效用的修改才会保留，作者在三个多模态对话记忆基准上与固定流程作了对照。",
+      "source": "作者项目仓库及论文 arXiv:2611.36706，首版于 2026-11-26（UTC）提交，收录于 2026-12-03 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-03 日报。",
+      "highlight": "适合检查个性化助手的问题究竟出在记忆读写策略，还是训练时给出的反馈。",
+      "tags": [
+        "Conversational Memory",
+        "Personalization",
+        "Policy Learning"
+      ],
+      "topic": [
+        "agent",
+        "memory",
+        "post-training"
+      ],
+      "id": 8,
+      "time": "2026-12-03",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "FantasticML 用专家参与设计的 48 项任务评测机器学习研究智能体",
+      "url": "https://github.com/imbernoulli/fantastic-ml",
+      "summary": "每项任务都由至少两名对应领域的专家参与设计，并复现竞争方法来建立比较基线。专家复核发现，部分智能体提出了新的机制，但许多改进仍来自组合已有技术。",
+      "source": "作者项目仓库及论文 arXiv:2612.03329，首版于 2026-12-02（UTC）提交，收录于 2026-12-03 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-03 日报。",
+      "highlight": "阅读研究智能体的跑分时，可以进一步查看被超越的方法如何复现、改进经过了哪些专家检查。",
+      "tags": [
+        "Research Agents",
+        "Benchmark",
+        "Expert Evaluation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 9,
+      "time": "2026-12-03",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Beers 把已有视觉语言模型扩展为直接生成像素的模型",
+      "url": "https://arxiv.org/abs/2612.03216v1",
+      "summary": "研究者保留原有的视觉编码器和语言骨干，让理解、生成和编辑共用这些计算。训练时加入遮挡图像重建并持续混合指令编辑样本，作者观察到模型能在保留理解能力的同时处理多轮编辑。",
+      "source": "作者论文 arXiv:2612.03216，首版于 2026-12-02（UTC）提交，收录于 2026-12-03 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-03 日报。",
+      "highlight": "评估这种统一模型时，可以比较加入生成训练前后的理解精度，也检查后续编辑是否保持前一轮修改。",
+      "tags": [
+        "Multimodal Models",
+        "Pixel-space Generation",
+        "Image Editing"
+      ],
+      "id": 10,
+      "time": "2026-12-03",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "RePin 测试模型是否记住刚用过的物体后来被放到哪里",
+      "url": "https://arxiv.org/abs/2612.01173v1",
+      "summary": "基准把过去一次使用事件与具体物体、最新位置和相对方向连成三个问题，后两项提问时目标已经离开视野。物体被移动后，九个参评模型中有八个的位置判断准确率下降了 13 至 34 个百分点。",
+      "source": "作者论文 arXiv:2612.01173，首版于 2026-12-01（UTC）提交，收录于 2026-12-03 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-03 日报。",
+      "highlight": "评测第一视角助手时，既要验证它记住过物体，也要验证它是否用新位置替换了旧位置。",
+      "tags": [
+        "Object Memory",
+        "Egocentric Video",
+        "Visual Question Answering"
+      ],
+      "topic": [
+        "memory"
+      ],
+      "id": 11,
+      "time": "2026-12-03",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Quartet4D 用提问者指定的视角描述三维运动轨迹",
+      "url": "https://arxiv.org/abs/2612.04349v1",
+      "summary": "研究者发现，把世界坐标中的轨迹直接交给模型，对四维问答的帮助有限。同一段运动改用问题涉及的物体或参照视角来表达后，模型更容易判断运动方向和相对位置。",
+      "source": "作者论文 arXiv:2612.04349，首版于 2026-12-02（UTC）提交，收录于 2026-12-03 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-03 日报。",
+      "highlight": "在视频里回答两物体如何相对运动时，可以先检查输入轨迹使用的参照系是否和问题一致。",
+      "tags": [
+        "Spatial Reasoning",
+        "Video Understanding",
+        "Coordinate Frames"
+      ],
+      "id": 12,
+      "time": "2026-12-03",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "VERVE 给视觉搜索题配上只改一点却无正确目标的反例",
+      "url": "https://arxiv.org/abs/2612.00589v1",
+      "summary": "研究者将可以找到目标的问题与细微改写的反例配对，分别检查模型能否找到目标、能否识别目标根本不存在。随后用带有否定样本的 GRPO 训练视觉语言模型，作者报告六个幻觉评测上的错误均有减少。",
+      "source": "作者论文 arXiv:2612.00589，首版于 2026-12-01（UTC）提交，收录于 2026-12-03 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-03 日报。",
+      "highlight": "货架或界面视觉搜索可以用这种成对题目，避免系统把每个问题都当成一定有答案。",
+      "tags": [
+        "Visual Search",
+        "Hallucination",
+        "GRPO"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 13,
+      "time": "2026-12-03",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "多智能体交接时，哪种做法能保住跨任务约束？",
+      "url": "https://arxiv.org/abs/2612.04274v1",
+      "summary": "研究者在超过八千个工作流中改变子智能体能看到的信息、返回格式，以及合并结果时是否重读原始请求。覆盖九个模型的预注册实验里，某些做法在个别题组有效，但跨题组没有出现始终占优的交接方式。",
+      "source": "作者论文 arXiv:2612.04274，首版于 2026-12-02（UTC）提交，收录于 2026-12-03 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-03 日报。",
+      "highlight": "任务拆分后仍有共同预算或互斥条件时，可以直接对合并后的方案检查约束是否满足。",
+      "tags": [
+        "Multi-agent Systems",
+        "Task Handoffs",
+        "Evaluation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 14,
+      "time": "2026-12-03",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "JeVLM 用同一个冻结模型决定何时多看一眼、何时直接作答",
+      "url": "https://arxiv.org/abs/2612.04177v1",
+      "summary": "系统用快速判断模式决定当前证据是否足够，按需向负责推理的模式补充图像信息，也能提前结束不必要的推理。作者在多个视觉模型和基准上对照了精度和耗时，整个流程无需另训控制模型。",
+      "source": "作者论文 arXiv:2612.04177，首版于 2026-12-02（UTC）提交，收录于 2026-12-03 Hugging Face Daily Papers。2026-12-10 核验，归档至 2026-12-03 日报。",
+      "highlight": "在简单视觉问题和需要局部细节的问题间分配计算时，可以检查哪些题真正受益于延长推理。",
+      "tags": [
+        "Visual Reasoning",
+        "Adaptive Inference",
+        "Multimodal Models"
+      ],
+      "id": 15,
+      "time": "2026-12-03",
+      "stars": null
+    }
+  ]
+}
