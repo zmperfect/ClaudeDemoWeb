@@ -1,0 +1,265 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "category": "tutorial",
+      "title": "Hugging Face 实测延后停止条件检查，Gemma 生成延迟降低 15.2%",
+      "url": "https://huggingface.co/blog/huggingface/is-your-gpu-hungry-finding-idle-time-in-transforme",
+      "summary": "团队在固定 A10G 上分析经过编译的 Gemma-3-1B，发现生成循环里的停止条件检查让 GPU 有 29% 的时间处于空闲状态。延后这项检查后，整个生成调用的延迟下降 15.2%，实验还通过交换两块 GPU 的任务来抵消芯片差异。",
+      "source": "Hugging Face 团队的性能分析文章，发布于北京时间 2026-12-13 18:55。2026-12-16 核验，归档至 2026-12-13 日报。",
+      "highlight": "优化逐词生成时，可以同时记录 GPU 空闲区间和端到端延迟，验证节省的时间是否传递到用户侧。",
+      "time": "2026-12-13",
+      "stars": null,
+      "tags": [
+        "Inference Optimization",
+        "GPU Profiling",
+        "Transformers"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "news",
+      "title": "智能建筑挑战让同一空调控制策略在陌生楼宇中接受测试",
+      "url": "https://smart-buildings-2026.github.io/competition/",
+      "summary": "参赛者先在一组建筑仿真器上开发控制策略，再到面积、布局、天气和暖通设备不同的保留建筑上评估。比赛同时衡量能耗、碳排放与使用者的舒适度。",
+      "source": "Smart Buildings 竞赛主页与 Google Research 巴黎议程，巴黎 2026-12-13 10:30 开始，对应北京时间 17:30。2026-12-16 核验，归档至 2026-12-13 日报。",
+      "highlight": "只有把迁移后的舒适度和节能量放在一起，才能看出策略是否只是通过少开空调得分。",
+      "time": "2026-12-13",
+      "stars": null,
+      "tags": [
+        "Building Control",
+        "Reinforcement Learning",
+        "Generalization"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "tutorial",
+      "title": "Partial Credit 用三档判定区分“来源支持整句话”与“只支持一部分”",
+      "url": "https://huggingface.co/blog/Rockerleo/partial-credit",
+      "summary": "团队用 LoRA 对 Qwen3 进行后训练，让模型读取按句子编号的网页，返回支持、部分支持或不支持，以及对应的证据句编号。在 WiCE 的 358 条测试陈述上，作者同时统计误判为完全支持的比例，以及对真正有依据陈述的召回率。",
+      "source": "Rockerleo 在 Hugging Face 发布的原文，发布记录为北京时间 2026-12-13 15:39。2026-12-16 核验，归档至 2026-12-13 日报。",
+      "highlight": "评估带引用的回答时，可以把年份、职务等局部缺证的情况单独计数，保留对其余事实的有效证据。",
+      "time": "2026-12-13",
+      "stars": null,
+      "tags": [
+        "Citation Verification",
+        "LoRA",
+        "Evidence Retrieval"
+      ],
+      "topic": [
+        "rag",
+        "post-training"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "news",
+      "title": "PALM 把记忆更新、删除和矛盾处理列入长期助手评测",
+      "url": "https://palm-neurips-2026.github.io/",
+      "summary": "巴黎的 PALM 专场讨论跨会话助手该写入、检索、合并或遗忘哪些信息。组织者列出的测试包括删除后能否停止引用旧信息、矛盾事实如何处理，以及模型能否在证据不足时暂缓回答。",
+      "source": "PALM 主办方议程与 Google Research 巴黎日程，巴黎 2026-12-13 08:30 开始，对应北京时间 15:30。2026-12-16 核验，归档至 2026-12-13 日报。",
+      "highlight": "这些问题可以直接改写为同一用户的连续测试，覆盖偏好变更和过时记忆。",
+      "time": "2026-12-13",
+      "stars": null,
+      "tags": [
+        "Long-Term Memory",
+        "Personalization",
+        "Memory Evaluation"
+      ],
+      "topic": [
+        "memory",
+        "agent"
+      ]
+    },
+    {
+      "id": 5,
+      "category": "tutorial",
+      "title": "从一个请求到 512 个提示，PocketServe 拆解 Qwen3 的推理开销",
+      "url": "https://huggingface.co/blog/anurag-deo/pocketserve-qwen3-inference",
+      "summary": "作者从 KV 缓存、预填充和逐词解码写起，再用同一组 512 个不同提示测试批处理与调度。测试记录整批吞吐量，同时区分单个请求要等多久，并说明一次性送入提示与线上流量到达模式的差别。",
+      "source": "anurag-deo 在 Hugging Face 发布的原文，发布记录为北京时间 2026-12-13 18:03。2026-12-16 核验，归档至 2026-12-13 日报。",
+      "highlight": "复现服务基准时，可以固定输入和输出长度，分别报告批吞吐与单流等待时间。",
+      "time": "2026-12-13",
+      "stars": null,
+      "tags": [
+        "Inference Serving",
+        "KV Cache",
+        "Continuous Batching"
+      ]
+    },
+    {
+      "id": 6,
+      "category": "tool",
+      "title": "Hermes Agent 1.0.3 会提前准备下一次会话压缩摘要",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
+      "summary": "Hermes 默认预先生成下一份上下文摘要，手工执行 /compress 时可复用。发布说明还记录了桌面与命令行的语音更新，包括选择麦克风和扬声器，以及在语音对话中确认操作。",
+      "source": "NousResearch/hermes-agent 维护者的 GitHub 发布说明，版本 v1.0.3 于北京时间 2026-12-13 04:35 发布。2026-12-16 核验，归档至 2026-12-13 日报。",
+      "highlight": "长期运行的助手既有压缩上下文的等待，也有等待用户确认的时间，这版提供了分别检查两处体验的入口。",
+      "time": "2026-12-13",
+      "stars": null,
+      "tags": [
+        "Context Compression",
+        "Voice Agents",
+        "Agent Runtime"
+      ],
+      "topic": [
+        "memory",
+        "agent"
+      ]
+    },
+    {
+      "id": 7,
+      "category": "tutorial",
+      "title": "用 Gradio 串联 DuckDB 投诉查询和模型摘要生成",
+      "url": "https://huggingface.co/blog/prpatel/duckdb-hf-6-wire-it-up",
+      "summary": "教程把商品排名、投诉查询、模型调用和结果存储封装成五个 Python 函数，映射到 Gradio 工作流的节点。读者可以修改 SQL 的命名参数，逐个运行节点，查看模型收到哪些评论。",
+      "source": "prpatel 在 Hugging Face 发布的原文，发布记录为北京时间 2026-12-13 08:32。2026-12-16 核验，归档至 2026-12-13 日报。",
+      "highlight": "摘要出错时，可以回到查询结果检查输入样本，定位问题出在筛选阶段还是总结阶段。",
+      "time": "2026-12-13",
+      "stars": null,
+      "tags": [
+        "DuckDB",
+        "Gradio Workflows",
+        "LLM Pipelines"
+      ]
+    },
+    {
+      "id": 8,
+      "category": "news",
+      "title": "SLM-Agents 讨论把智能体中的窄任务交给小模型",
+      "url": "https://slmw2026.github.io/",
+      "summary": "巴黎专场聚焦重复、边界清楚的子任务，议题覆盖端侧推理、模型路由和工具调用。组织者建议将任务成功率与延迟、内存和能耗一起报告，包括每瓦功耗对应的任务成功表现。",
+      "source": "SLM-Agents 主办方现场日程，巴黎 2026-12-13 08:30 开始，对应北京时间 15:30。2026-12-16 核验，归档至 2026-12-13 日报。",
+      "highlight": "为移动端挑模型时，可以用实际工具任务和设备预算复测，避免只比较通用问答得分。",
+      "time": "2026-12-13",
+      "stars": null,
+      "tags": [
+        "Small Language Models",
+        "On-Device Inference",
+        "Tool Use"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 9,
+      "category": "tutorial",
+      "title": "六帧挖掘机实拍对照揭示了分割参考标注本身的错误",
+      "url": "https://huggingface.co/blog/herooooooooo/when-the-scene-gets-hard-nano-banana-3-on-excavato",
+      "summary": "作者挑选了六帧有扬尘、遮挡或镜头水滴的画面，比较 Nano Banana 3 与人工复核过的 GPT-6 加 SAM 3 掩码。在 14 个参考目标中有 11 个的交并比达到 0.5，逐帧复查时，作者将其余三个差异归因于参考标注错误。",
+      "source": "herooooooooo 在 Hugging Face 发布的原文，发布记录为北京时间 2026-12-13 05:01。2026-12-16 核验，归档至 2026-12-13 日报。",
+      "highlight": "样本规模很小，但这一逐帧核对方法能帮助标注团队发现掩码越界、残留碎片和漏检。",
+      "time": "2026-12-13",
+      "stars": null,
+      "tags": [
+        "Image Segmentation",
+        "Annotation Quality",
+        "Visual Evaluation"
+      ]
+    },
+    {
+      "id": 10,
+      "category": "repo",
+      "title": "LiteLLM 修正 Bedrock 托管 OpenAI 聊天模型的提示缓存断点",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.31",
+      "summary": "长期支持版 1.108.31 修复了一个参数过滤问题。原先启用 drop_params 时会一并丢掉 prompt_cache_breakpoint，新版会保留给 Bedrock 所托管 OpenAI 模型使用的这些标记。",
+      "source": "BerriAI/litellm 维护者的 GitHub 发布说明，版本 v1.108.31 于北京时间 2026-12-13 10:52 发布。2026-12-16 核验，归档至 2026-12-13 日报。",
+      "highlight": "接入多个模型供应商时，可以用实际转发的请求验证缓存边界是否还在。",
+      "time": "2026-12-13",
+      "stars": null,
+      "tags": [
+        "LLM Gateway",
+        "Prompt Caching",
+        "AWS Bedrock"
+      ]
+    },
+    {
+      "id": 11,
+      "category": "news",
+      "title": "Michael I. Jordan 介绍如何为随机梯度下降选择有统计保证的停止时机",
+      "url": "https://e-values-workshop.github.io/",
+      "summary": "在巴黎的 E-values 专场，报告讨论强凸随机优化中如何沿训练轨迹构造随时间有效的上置信界。研究用这些界描述当前迭代点到最优点的距离，以及加权平均解与最优值的差距。",
+      "source": "E-values 主办方报告摘要与日程，巴黎 2026-12-13 08:40 开始，对应北京时间 15:40。2026-12-16 核验，归档至 2026-12-13 日报。",
+      "highlight": "这给反复检查训练曲线的场景提供了判断依据，让团队能在随时可能停止的条件下评估误差界。",
+      "time": "2026-12-13",
+      "stars": null,
+      "tags": [
+        "Sequential Inference",
+        "Stochastic Optimization",
+        "Stopping Rules"
+      ]
+    },
+    {
+      "id": 12,
+      "category": "tutorial",
+      "title": "一次按钮定位实测展示了视觉模型坐标系为何要单独核对",
+      "url": "https://huggingface.co/blog/yuhangzang/qwen4-vs-inkling2-image-processors",
+      "summary": "作者用页面 DOM 的按钮边界核对两款视觉模型对同一张 1920×1080 截图的定位。文章对照了 Qwen4 的按网格缩放和归一化坐标，以及 Inkling 2 在右侧和底部补边的做法，说明如何把结果对应回原始像素。",
+      "source": "yuhangzang 在 Hugging Face 发布的原文，发布记录为北京时间 2026-12-13 23:44。2026-12-16 核验，归档至 2026-12-13 日报。",
+      "highlight": "做界面智能体时，先用有真实边框的截图验证完整的坐标换算，比凭肉眼判断点击偏移更容易找出原因。",
+      "time": "2026-12-13",
+      "stars": null,
+      "tags": [
+        "GUI Grounding",
+        "Vision Language Models",
+        "Image Preprocessing"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 13,
+      "category": "news",
+      "title": "AI for Meta-Science 追问研究产出提速后如何验证可复现性",
+      "url": "https://ai4metascience.org/schedule.html",
+      "summary": "巴黎的两场报告分别讨论 AI 能否帮助复现实验，以及研究速度提高后，成果质量是否也有提升。议程还包括一项面向 AAAI 2026 的 AI 审稿实验演示。",
+      "source": "AI for Meta-Science 主办方议程，巴黎 2026-12-13 09:00 开始，对应北京时间 16:00。2026-12-16 核验，归档至 2026-12-13 日报。",
+      "highlight": "用 AI 辅助科研的团队可以把复现检查与审稿质量作为独立目标，一并衡量节省的时间。",
+      "time": "2026-12-13",
+      "stars": null,
+      "tags": [
+        "Research Evaluation",
+        "Reproducibility",
+        "AI Peer Review"
+      ]
+    },
+    {
+      "id": 14,
+      "category": "news",
+      "title": "实时对话助手如何结合用户视角、场景与手势？",
+      "url": "https://sites.google.com/view/remucai",
+      "summary": "组织者以协助组装家具为例，说明助手需要关联使用者看到的部件、房间中的物体以及说话者的手势，并及时回应。专场把感知、生成、低延迟交互以及基准数据纳入同一套研究议题。",
+      "source": "ReMuCAI 主办方议程与 Google Research 巴黎日程，巴黎 2026-12-13 08:30 开始，对应北京时间 15:30。2026-12-16 核验，归档至 2026-12-13 日报。",
+      "highlight": "给语音助手加摄像头后，可以用声画同时变化的操作任务，检查回复是否仍能对上当前动作。",
+      "time": "2026-12-13",
+      "stars": null,
+      "tags": [
+        "Real-Time Dialogue",
+        "Multimodal Interaction",
+        "Embodied Agents"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 15,
+      "category": "news",
+      "title": "AXIOM 最佳论文探讨如何从训练误差推测测试误差",
+      "url": "https://axiom-neurips2026.github.io/",
+      "summary": "Erfan Mirzaei 在巴黎 AXIOM 专场介绍了获奖研究，探讨当模型已能拟合训练样本时，训练误差还能提供哪些关于泛化能力的信息。同一口头报告时段还介绍了利用权重更新稀疏性来降低分布式强化学习通信开销的研究。",
+      "source": "AXIOM 主办方获奖名单和口头报告日程，巴黎 2026-12-13 09:25 场次，对应北京时间 16:25。2026-12-16 核验，归档至 2026-12-13 日报。",
+      "highlight": "训练损失同样很低的模型，泛化能力仍可能不同，这项研究提供了比较它们时可追问的具体问题。",
+      "time": "2026-12-13",
+      "stars": null,
+      "tags": [
+        "Generalization",
+        "Training Dynamics",
+        "Efficient Learning"
+      ]
+    }
+  ]
+}

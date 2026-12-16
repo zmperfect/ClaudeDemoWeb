@@ -1,0 +1,271 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "category": "news",
+      "title": "Google 发布 Gemini Transcribe 1 与实时流式版本",
+      "summary": "Gemini Transcribe 1 面向长录音的批量转写，Live 1 则可在说话过程中返回流式结果。两个模型都支持传入最多一千个自定义术语，可通过 Google AI Studio 和 Gemini API 试用。",
+      "highlight": "对会议或客服录音，可以用同一份术语表检查专有名词的识别结果，再按场景比较实时延迟与离线准确度。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "Google 官方产品公告，北京时间 2026-12-11 01:00 发布。2026-12-16 核验，归档至 2026-12-11 日报。",
+      "tags": [
+        "Speech Recognition",
+        "Streaming Audio",
+        "Transcription"
+      ],
+      "time": "2026-12-11",
+      "stars": null
+    },
+    {
+      "id": 2,
+      "category": "news",
+      "title": "Dify 1.21 可在工作流中编排外部智能体",
+      "summary": "启用实验功能后，工作流可接入符合 A2A 协议的外部智能体。新版还支持为 Chatflow 中的智能体控制会话和单个工具的调用次数，并可将应用或智能体运行日志导出为 CSV。",
+      "highlight": "接入外部智能体时，可以为耗时工具设调用上限，再用日志检查工作流是否按预期推进。",
+      "url": "https://github.com/langgenius/dify/releases/tag/1.21.0",
+      "source": "Dify 团队官方 GitHub Releases，北京时间 2026-12-11 15:49 发布。2026-12-16 核验，归档至 2026-12-11 日报。",
+      "tags": [
+        "Agent Orchestration",
+        "A2A",
+        "Workflow Automation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "time": "2026-12-11",
+      "stars": null
+    },
+    {
+      "id": 3,
+      "category": "tool",
+      "title": "hf-s3ream 把大型数据集从 Amazon S3 直接复制到 Hugging Face",
+      "summary": "工具让多个 Hugging Face Jobs 并行复制文件，数据直接在云端传输。用户可在终端或网页上预估时间和费用，关闭页面后作业仍会继续，稍后可以重新接入查看进度。",
+      "highlight": "搬运训练语料时，可以在启动前核对文件规模和成本，避免本地网络成为传输瓶颈。",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face 官方工具发布文章，北京时间 2026-12-11 08:00 发布。2026-12-16 核验，归档至 2026-12-11 日报。",
+      "tags": [
+        "Dataset Infrastructure",
+        "Cloud Storage",
+        "Data Transfer"
+      ],
+      "time": "2026-12-11",
+      "stars": null
+    },
+    {
+      "id": 4,
+      "category": "tool",
+      "title": "Transformers 5.27.1 修复流式数据训练时跨轮次残留梯度的问题",
+      "summary": "补丁修复了 Trainer 同时使用 IterableDataset 和梯度累积时，梯度可能被带入下一轮训练的问题。更新也将 Inkling 2 循环消息门控中的输出投影排除在量化之外，并为一组模型修正注意力掩码接收的位置索引。",
+      "highlight": "维护分批读取数据的训练任务时，可以重点检查一轮结束处的有效批大小与下一轮的首步更新。",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+      "source": "Hugging Face Transformers 官方 GitHub Releases，北京时间 2026-12-11 23:38 发布。2026-12-16 核验，归档至 2026-12-11 日报。",
+      "tags": [
+        "Model Training",
+        "Gradient Accumulation",
+        "Transformers"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "time": "2026-12-11",
+      "stars": null
+    },
+    {
+      "id": 5,
+      "category": "tutorial",
+      "title": "四个智能体共享留言板，在相同生成预算下能否超过独立投票？",
+      "summary": "Hugging Face 团队把同一批任务交给单个智能体、独立投票的四个智能体，以及可以交换事实的四个智能体。即便每个成员一开始就拥有全部线索，可读留言板的小组仍比独立投票多答对 11 题，这为比较通信收益提供了一个控制变量的例子。",
+      "highlight": "测试多智能体协作时，可以保持模型和总生成预算一致，再只改变队友之间能否看到消息。",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face 官方多智能体训练系列第二篇，北京时间 2026-12-11 08:00 发布。2026-12-16 核验，归档至 2026-12-11 日报。",
+      "tags": [
+        "Multi-agent Systems",
+        "Evaluation",
+        "Communication"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "time": "2026-12-11",
+      "stars": null
+    },
+    {
+      "id": 6,
+      "category": "tutorial",
+      "title": "NVIDIA 梳理 Nemotron 模型各训练阶段使用的数据",
+      "summary": "NVIDIA 说明了用于 Nemotron 预训练的网页、代码与合成语料，并列出后训练阶段的指令示范和可验证任务。文章提供数据集索引，可从各自的数据卡查看生成过程、许可和涉及的模型。",
+      "highlight": "复用公开语料时，可以沿着数据卡区分面向基础知识的语料与专门训练输出行为的样本。",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "NVIDIA 团队发表于 Hugging Face 的数据说明，北京时间 2026-12-11 03:15 发布。2026-12-16 核验，归档至 2026-12-11 日报。",
+      "tags": [
+        "Training Data",
+        "Dataset Documentation",
+        "Synthetic Data"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "time": "2026-12-11",
+      "stars": null
+    },
+    {
+      "id": 7,
+      "category": "tutorial",
+      "title": "Goldener 按嵌入邻域密度安排样本进入训练的顺序",
+      "summary": "作者以八条合成骑行路线为例，让采样器先选取邻域密集的常见路线，再按指定进度将稀疏区域的样本纳入训练。教程给出了 PyTorch 批采样器的设置方式，并展示如何查看每一轮有哪些路线可参与。",
+      "highlight": "处理稀有样本时，可以检查它们从哪一轮起进入训练，避免改动采样策略后仍只看到常见情形。",
+      "url": "https://huggingface.co/blog/Yann-CV/goldener-curriculum-batcher-from-embeddings",
+      "source": "Goldener 作者 Yann Chene 发表于 Hugging Face 的教程，北京时间 2026-12-11 05:29 发布。2026-12-16 核验，归档至 2026-12-11 日报。",
+      "tags": [
+        "Curriculum Learning",
+        "Embeddings",
+        "Data Sampling"
+      ],
+      "time": "2026-12-11",
+      "stars": null
+    },
+    {
+      "id": 8,
+      "category": "news",
+      "title": "一段 NeurIPS 现场录音中的语音识别盲测",
+      "summary": "作者用同一段嘈杂的会场录音对照多个转写系统，隐藏模型名称后人工校订了 15 个片段，约六分钟、947 词。在这份参考稿上，Cohere Transcribe 2 的错误数为 109 个，前一版为 150 个。结果只覆盖同一位讲者和同一次录音。",
+      "highlight": "这份小规模实测展示了怎样同时保留音频位置、模型候选和人工校订记录，便于追查一个错误。",
+      "url": "https://huggingface.co/blog/LeagueLabs/stress-testing-cohere-transcribe-2-neurips",
+      "source": "LeagueLabs 作者发布的独立实测记录，北京时间 2026-12-11 04:06 发布。2026-12-16 核验，归档至 2026-12-11 日报。",
+      "tags": [
+        "Speech Recognition",
+        "Blind Evaluation",
+        "Noisy Audio"
+      ],
+      "time": "2026-12-11",
+      "stars": null
+    },
+    {
+      "id": 9,
+      "category": "paper",
+      "title": "Qwen-SVG 探索用同一份可执行描述表达文字、画面和声音",
+      "summary": "研究团队为文字、图像、视频与音频分别设计了可由程序解释的表示，让生成模型统一输出代码。路径和渐变可描述图像，随时间变化的参数可控制动画，音频则用量化余弦系数等参数重建波形。",
+      "highlight": "这种表示可以逐项检查生成结果中的形状、运动与声音参数，适合研究需要继续编辑的多模态内容。",
+      "url": "https://arxiv.org/abs/2612.15631v1",
+      "source": "作者论文 arXiv:2612.15631，首版于 2026-12-09（UTC）提交，入选 2026-12-11 Hugging Face Daily Papers。2026-12-16 核验，归档至 2026-12-11 日报。",
+      "tags": [
+        "Multimodal Generation",
+        "Vector Graphics",
+        "Audio Representation"
+      ],
+      "time": "2026-12-11",
+      "stars": null
+    },
+    {
+      "id": 10,
+      "category": "repo",
+      "title": "Search-Engine Bench 用留出查询评测编程智能体构建搜索引擎的能力",
+      "summary": "作者整理了 47 项任务，覆盖检索流水线、基础模型训练与检索增强生成。智能体可在公开验证集上修改方案，最终得分来自隔离的私有查询，这让检索质量、延迟和资源开销之间的取舍更难被掩盖。",
+      "highlight": "可以区分代码成功运行、在开发集上调优，以及对新查询仍有用这三个评价层次。",
+      "url": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
+      "source": "作者项目仓库及论文 arXiv:2612.16984，首版于 2026-12-10（UTC）提交，入选 2026-12-11 Hugging Face Daily Papers。2026-12-16 核验，归档至 2026-12-11 日报。",
+      "tags": [
+        "Search Engines",
+        "RAG",
+        "Coding Agents"
+      ],
+      "topic": [
+        "rag",
+        "agent"
+      ],
+      "time": "2026-12-11",
+      "stars": null
+    },
+    {
+      "id": 11,
+      "category": "repo",
+      "title": "B-MEM 在调用旧技能之前先判断当前环境是否适用",
+      "summary": "B-MEM 根据已观察到的结果和此前动作，用自然语言更新对当前环境与任务进度的判断。系统以此筛选检索到的操作经验，并将仍有用的部分改写成当下的执行指导，作者在 ALFWorld 和 WebShop 上评估了成功率与操作步数。",
+      "highlight": "复用历史技能时，可以检查前置条件是否仍成立，减少照抄旧流程带来的无效操作。",
+      "url": "https://github.com/kms0805/B-Mem",
+      "source": "作者项目仓库及论文 arXiv:2612.16400，首版于 2026-12-10（UTC）提交，入选 2026-12-11 Hugging Face Daily Papers。2026-12-16 核验，归档至 2026-12-11 日报。",
+      "tags": [
+        "Procedural Memory",
+        "Skill Retrieval",
+        "Agent Planning"
+      ],
+      "topic": [
+        "agent",
+        "memory",
+        "rag"
+      ],
+      "time": "2026-12-11",
+      "stars": null
+    },
+    {
+      "id": 12,
+      "category": "paper",
+      "title": "视频正放还是倒放？压缩伪影会干扰对模型时间理解能力的评测",
+      "summary": "作者发现，编解码过程会留下具有方向性的信号，这些信号甚至会保留在视频嵌入中。研究用两个互补实验测量模型对编码信息的敏感度，以及缺少这类线索时的判断表现，从而区分对事件顺序的理解和对文件特征的依赖。",
+      "highlight": "构建时序理解基准时，可以先控制编码和压缩方式，再解释模型为什么判对。",
+      "url": "https://arxiv.org/abs/2612.17284v1",
+      "source": "作者论文 arXiv:2612.17284，首版于 2026-12-10（UTC）提交，入选 2026-12-11 Hugging Face Daily Papers。2026-12-16 核验，归档至 2026-12-11 日报。",
+      "tags": [
+        "Video Understanding",
+        "Benchmark Design",
+        "Compression Artifacts"
+      ],
+      "time": "2026-12-11",
+      "stars": null
+    },
+    {
+      "id": 13,
+      "category": "paper",
+      "title": "DONK 在生成四名玩家各自画面的同时更新共享世界状态",
+      "summary": "DONK 让同一网络一起生成实体状态和各玩家视角下的视频，用户修改共享状态后，不同镜头都能反映这次修改。作者在四人《火箭联盟》场景中测试一致性，并报告蒸馏后可用一步生成视频与状态。",
+      "highlight": "多人场景可以用同一物体的四个视角检查生成质量，特别是位置变化能否在每个画面中对应起来。",
+      "url": "https://arxiv.org/abs/2612.17162v1",
+      "source": "作者论文 arXiv:2612.17162，首版于 2026-12-10（UTC）提交，入选 2026-12-11 Hugging Face Daily Papers。2026-12-16 核验，归档至 2026-12-11 日报。",
+      "tags": [
+        "World Models",
+        "Multi-view Video",
+        "State Representation"
+      ],
+      "time": "2026-12-11",
+      "stars": null
+    },
+    {
+      "id": 14,
+      "category": "paper",
+      "title": "FlowRDM 让高奖励样本在特征空间中指导生成模型更新",
+      "summary": "方法在特征空间匹配原始样本分布与按奖励重新加权后的分布，因此还能利用样本之间的关系。作者在图像生成等任务中测试了无需对奖励求梯度的后训练，并额外用训练时未参与的奖励模型检查改进能否保留。",
+      "highlight": "按独立评分器复查训练效果，有助于判断模型提升的是生成质量还是对特定奖励的适应。",
+      "url": "https://arxiv.org/abs/2612.16508v1",
+      "source": "作者论文 arXiv:2612.16508，首版于 2026-12-10（UTC）提交，入选 2026-12-11 Hugging Face Daily Papers。2026-12-16 核验，归档至 2026-12-11 日报。",
+      "tags": [
+        "Flow Models",
+        "Post-training",
+        "Distribution Matching"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "time": "2026-12-11",
+      "stars": null
+    },
+    {
+      "id": 15,
+      "category": "paper",
+      "title": "EfficientStream 为手机上的流式视频助手缓存已经看过的片段",
+      "summary": "系统只编码每段视频一次，对混合架构模型可把旧片段的注意力键值移到磁盘，需要回看时再调回。作者把训练视频延长到应答事件之后，让模型学会回答一次后保持安静，并在手机上实测连续视频输入。",
+      "highlight": "用长视频考查移动助手时，可以分别测量回查旧事件的成本和同一事件被重复回答的次数。",
+      "url": "https://arxiv.org/abs/2612.17232v1",
+      "source": "作者论文 arXiv:2612.17232，首版于 2026-12-10（UTC）提交，入选 2026-12-11 Hugging Face Daily Papers。2026-12-16 核验，归档至 2026-12-11 日报。",
+      "tags": [
+        "Streaming Video",
+        "On-device AI",
+        "KV Cache"
+      ],
+      "topic": [
+        "memory"
+      ],
+      "time": "2026-12-11",
+      "stars": null
+    }
+  ]
+}

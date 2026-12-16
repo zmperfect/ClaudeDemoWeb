@@ -1,0 +1,268 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "category": "news",
+      "title": "OpenAI 发布 GPT-6.3 Astra，可结合原始声音与连续画面理解视频",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "summary": "Astra 能直接处理音频并联合编码视频帧，遇到容易遗漏的细节时还可以提高帧率，重看相关片段。OpenAI 还公布了从代码迁移到长视频问答的评测，其中模型在 Vals AI 代码迁移测试上取得 89.6%。",
+      "source": "OpenAI 官方发布文章及新闻 RSS，订阅源时间 2026-12-11 19:00 UTC，对应北京时间 2026-12-12 03:00。2026-12-16 核验，归档至 2026-12-12 日报。",
+      "highlight": "带声录像可以测试模型能否把一句话、一个动作和环境音对到同一时刻，代码迁移则有独立的功能保持指标可对照。",
+      "time": "2026-12-12",
+      "stars": null,
+      "tags": [
+        "Multimodal Models",
+        "Video Understanding",
+        "Code Migration"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "news",
+      "title": "QuantiPhy 公布视频物理量估计挑战的两组优胜队伍",
+      "url": "https://quantiphy.stanford.edu/competition/",
+      "summary": "参赛视觉语言模型要根据视频估计大小、速度和加速度，场景横跨微观、日常和天文尺度。主赛道由 Perch AI 夺冠，开放权重赛道第一是 JX intelligence，两组优胜队伍在悉尼的活动中分享方法。",
+      "source": "QuantiPhy 主办方赛果和现场议程，悉尼 2026-12-12 13:00 开始，对应北京时间 10:00。2026-12-16 核验，归档至 2026-12-12 日报。",
+      "highlight": "主办方按四类任务分别计分再取平均，便于检查模型在哪些空间与运动条件下读错了量级。",
+      "time": "2026-12-12",
+      "stars": null,
+      "tags": [
+        "Vision Language Models",
+        "Physical Reasoning",
+        "Video Benchmark"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "repo",
+      "title": "Pydantic AI 让会话搜索直接查询应用已有的历史索引",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0",
+      "summary": "ConversationSearch 可以调用实现 SearchableHistorySource 的历史数据源，由应用自己的索引完成搜索。Pax 还公开了完整的空闲状态检查，外部进程可以据此决定何时重启会话。",
+      "source": "pydantic/pydantic-ai 维护者的 GitHub 发布说明，版本 v2.81.0 于北京时间 2026-12-12 02:51 发布。2026-12-16 核验，归档至 2026-12-12 日报。",
+      "highlight": "维护长期对话的团队可以沿用现有索引，并把重启时机与会话状态关联起来。",
+      "time": "2026-12-12",
+      "stars": null,
+      "tags": [
+        "Conversation Search",
+        "History Index",
+        "Agent Framework"
+      ],
+      "topic": [
+        "memory",
+        "agent"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "tutorial",
+      "title": "只微调 Phi-3-mini 一层，整数训练和浮点训练会差在哪里？",
+      "url": "https://huggingface.co/blog/nmicic/int-llm-finetune",
+      "summary": "作者把 Phi-3-mini 第 25 层前馈网络的权重限制在同一套 16 位网格上，再分别用定点、float32 和 float64 计算更新。20 步后，三组在 60 个提示上的回答一致，但定点组与 float64 组仍有 7 个权重落在不同格点。",
+      "source": "nmicic 在 Hugging Face 发布的原文，发布记录为北京时间 2026-12-12 02:48。2026-12-16 核验，归档至 2026-12-12 日报。",
+      "highlight": "教程同时保存输出和权重差异，方便区分回答相同与数值完全复现。",
+      "time": "2026-12-12",
+      "stars": null,
+      "tags": [
+        "Integer Arithmetic",
+        "Fine-Tuning",
+        "Reproducibility"
+      ],
+      "topic": [
+        "post-training"
+      ]
+    },
+    {
+      "id": 5,
+      "category": "news",
+      "title": "RoCo-Spring 用噪声、模糊和光照变化检验像素对应关系",
+      "url": "https://roco-spring.github.io/",
+      "summary": "悉尼专场展示了光流、立体匹配与场景流三项挑战的结果。排行榜将干净画面上的精度与受扰动后的表现一起计入，页面也公开了获奖队伍的方法说明。",
+      "source": "RoCo-Spring 主办方现场议程和最终榜单，悉尼 2026-12-12 14:45 开始，对应北京时间 11:45。2026-12-16 核验，归档至 2026-12-12 日报。",
+      "highlight": "同一套扰动可以暴露匹配算法在不同任务中的弱点，适合给视觉系统设计回归测试。",
+      "time": "2026-12-12",
+      "stars": null,
+      "tags": [
+        "Optical Flow",
+        "Stereo Matching",
+        "Robustness"
+      ]
+    },
+    {
+      "id": 6,
+      "category": "repo",
+      "title": "LangGraph 1.3.3 修复同一条对话上两个任务并行运行的问题",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3",
+      "summary": "两个运行实例共享同一 TranscriptChannel 会话时，现在可以各自完成。异步运行碰到保存失败会停止，运行结果中的消息列表也只纳入已定稿的 AI 消息。",
+      "source": "langchain-ai/langgraph 维护者的 GitHub 发布说明，版本 1.3.3 于北京时间 2026-12-12 08:30 发布。2026-12-16 核验，归档至 2026-12-12 日报。",
+      "highlight": "这三个边界分别涉及并发、持久化和流式输出，适合写进有状态智能体的回归测试。",
+      "time": "2026-12-12",
+      "stars": null,
+      "tags": [
+        "Stateful Agents",
+        "Concurrency",
+        "Message History"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ]
+    },
+    {
+      "id": 7,
+      "category": "tutorial",
+      "title": "用 FiftyOne 检查 Crops3D 的 1,180 个三维作物点云",
+      "url": "https://huggingface.co/blog/harpreetsahota/crops3d-fiftyone-analysis",
+      "summary": "作者演示了如何修正场景文件中引用的网格路径，按作物筛选样本，查看不同视角与扫描密度。八类作物的样本数明显不均，其中玉米有 225 份，番茄有 83 份。",
+      "source": "harpreetsahota 在 Hugging Face 发布的原文，发布记录为北京时间 2026-12-12 01:34。2026-12-16 核验，归档至 2026-12-12 日报。",
+      "highlight": "分作物报告指标，能看出总体准确率是否主要由样本最多的品类贡献。",
+      "time": "2026-12-12",
+      "stars": null,
+      "tags": [
+        "Point Clouds",
+        "Computer Vision",
+        "Dataset Curation"
+      ]
+    },
+    {
+      "id": 8,
+      "category": "tool",
+      "title": "Qwen Code 支持桌面与手机共用常用提示词",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+      "summary": "Web Shell 根据使用频次排列提示历史，还能置顶最多 30 条。连接同一个后台服务的桌面和手机会同步这些提示，工作区扩展也能提供非敏感的默认配置，用户设置优先。",
+      "source": "QwenLM/qwen-code 维护者的 GitHub 发布说明，版本 v0.29.10 于北京时间 2026-12-12 13:17 发布。2026-12-16 核验，归档至 2026-12-12 日报。",
+      "highlight": "团队可把项目默认值随扩展分发，个人仍可跨设备保存自己的常用操作。",
+      "time": "2026-12-12",
+      "stars": null,
+      "tags": [
+        "Coding Agents",
+        "Prompt History",
+        "Developer Tools"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 9,
+      "category": "news",
+      "title": "UserSim 讨论怎样用真实用户行为校验模拟用户",
+      "url": "https://usersim-workshop.github.io/",
+      "summary": "巴黎专场把评估焦点放在多轮交互中，讨论模拟用户的行为如何逐轮偏离真实用户。上午议程包括 Dirk Hovy 对大模型模拟真实人群的分析，以及用 Persimmon 建模人类行为的报告。",
+      "source": "UserSim 主办方会议日程，巴黎 2026-12-12 08:30 开始，对应北京时间 15:30。2026-12-16 核验，归档至 2026-12-12 日报。",
+      "highlight": "如果用模拟用户给搜索或客服智能体打分，可以对照真实轨迹，先检查偏差从哪一轮开始。",
+      "time": "2026-12-12",
+      "stars": null,
+      "tags": [
+        "User Simulation",
+        "Multi-Turn Evaluation",
+        "Behavior Modeling"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 10,
+      "category": "tool",
+      "title": "Phonon 1.6 为 Linux 会议笔记增加麦克风与系统音频双路采集",
+      "url": "https://github.com/Infatoshi/phonon/releases/tag/v1.6.0",
+      "summary": "Linux 版可以识别通话、弹出会议笔记界面，并分别采集麦克风与系统回放的声音。五个平台也统一了转写后的文本修订模型，结合语音识别的不确定性处理听写结果。",
+      "source": "Infatoshi/phonon 维护者的 GitHub 发布说明，版本 v1.6.0 于北京时间 2026-12-12 01:17 发布。2026-12-16 核验，归档至 2026-12-12 日报。",
+      "highlight": "双路输入能帮助会议记录应用区分远端声音与本机输入，尤其适合排查一方声音缺失的问题。",
+      "time": "2026-12-12",
+      "stars": null,
+      "tags": [
+        "Speech Recognition",
+        "Meeting Notes",
+        "Audio Capture"
+      ]
+    },
+    {
+      "id": 11,
+      "category": "tool",
+      "title": "Claude Code 把失败类型和工具名写入 OpenTelemetry 追踪",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "summary": "新版记录请求设置、工具名称和错误类型，并将失败轮次标为错误状态。终端和 SDK 也能选择记录自定义系统提示，这项开关默认关闭。",
+      "source": "anthropics/claude-code 维护者的 GitHub 发布说明，版本 v2.1.346 于北京时间 2026-12-12 03:54 发布。2026-12-16 核验，归档至 2026-12-12 日报。",
+      "highlight": "维护监控面板时，可以按工具分组查看失败轮次，并检查旧告警如何计算新增的错误状态。",
+      "time": "2026-12-12",
+      "stars": null,
+      "tags": [
+        "Coding Agents",
+        "OpenTelemetry",
+        "Observability"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 12,
+      "category": "news",
+      "title": "RoboPAD 把机器人基础模型部署后的适应能力列为独立评测问题",
+      "url": "https://robotpad2026.github.io/",
+      "summary": "巴黎专场讨论预训练机器人如何适应新任务、环境和机体。议程把人类动作与物理交互、空间记忆、实际操作和协作放在一起，比较这些经验如何帮助系统纠正动作。",
+      "source": "RoboPAD 主办方议程，巴黎 2026-12-12 08:40 开场，对应北京时间 15:40。2026-12-16 核验，归档至 2026-12-12 日报。",
+      "highlight": "做跨环境部署时，可按任务变化、机体变化和失败后的恢复分别建立测试集。",
+      "time": "2026-12-12",
+      "stars": null,
+      "tags": [
+        "Robot Learning",
+        "Post-Training",
+        "Embodied AI"
+      ],
+      "topic": [
+        "post-training",
+        "agent"
+      ]
+    },
+    {
+      "id": 13,
+      "category": "repo",
+      "title": "PolyStrata 在 8 GB 笔记本显卡上实测 Qwen4 的推测解码",
+      "url": "https://github.com/simplexai-labs/PolyStrata/releases/tag/v0.2.20-poly.14",
+      "summary": "维护者用 Windows CUDA 和 RTX 5060 Laptop 运行量化的 Qwen4-35B-A3B。在单请求代码测试中，同一配置从上一版本约 105 提升到 189.8 token/s，报告同时核对了温度为零时的贪心解码结果。",
+      "source": "simplexai-labs/PolyStrata 维护者的 GitHub 发布说明，版本 v0.2.20-poly.14 于北京时间 2026-12-12 22:02 发布。2026-12-16 核验，归档至 2026-12-12 日报。",
+      "highlight": "发布表逐项列出量化格式、缓存精度和负载，复测时可以选择与自己硬件一致的一行。",
+      "time": "2026-12-12",
+      "stars": null,
+      "tags": [
+        "Speculative Decoding",
+        "Local Inference",
+        "Quantization"
+      ]
+    },
+    {
+      "id": 14,
+      "category": "tutorial",
+      "title": "CellOS 教学挑战用固定课时测试“答错后要不要重做”",
+      "url": "https://huggingface.co/blog/FINAL-Bench/the-brain-teaching-challenge-how-would-you-teach-1",
+      "summary": "参赛者为同一个模拟电路设计教学策略，让它对八种信号学会左右选择。作者建议只改变出错后是否重试，再在规则反转程度不同的两条赛道上对照，重试同样计入课时预算。",
+      "source": "FINAL-Bench 在 Hugging Face 发布的原文，发布记录为北京时间 2026-12-12 21:48。2026-12-16 核验，归档至 2026-12-12 日报。",
+      "highlight": "固定训练预算后，可以直接观察重复困难样本和覆盖更多样本之间的取舍。",
+      "time": "2026-12-12",
+      "stars": null,
+      "tags": [
+        "Curriculum Learning",
+        "Simulation",
+        "Reward Signals"
+      ]
+    },
+    {
+      "id": 15,
+      "category": "tool",
+      "title": "Langfuse 的比例图同时显示计数，便于识别小样本波动",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.98.0",
+      "summary": "Langfuse 更新了仪表盘的绘图与分组提示，让比例指标也能显示对应计数。新版还修复了历史媒体被替换后会话记录失去连续性的问题，并允许关闭告警恢复通知。",
+      "source": "Langfuse/langfuse 维护者的 GitHub 发布说明，版本 v4.98.0 于北京时间 2026-12-12 05:49 发布。2026-12-16 核验，归档至 2026-12-12 日报。",
+      "highlight": "查看调用失败率时，把实际请求量一起读出来，才能判断一次百分比跳升涉及多少次失败。",
+      "time": "2026-12-12",
+      "stars": null,
+      "tags": [
+        "LLM Observability",
+        "Dashboards",
+        "Tracing"
+      ]
+    }
+  ]
+}

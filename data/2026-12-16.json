@@ -1,0 +1,281 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "Google 发布 Gemini Decision 2，一次为多道问题返回选项概率",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "summary": "给模型一份 PDF、一段视频或一组文本，再列出需要判断的问题，它会直接给每个选项打分。新版支持最长 256K 词元的输入，能在一次请求中对同一份材料进行数百项判断，也能为检索结果重新排序。",
+      "source": "Google 官方模型公告，北京时间 2026-12-16 05:00。2026-12-16 核验并归档。",
+      "highlight": "做文档检索时，可以让同一批候选段落回答相同的相关性问题，再按概率排序，观察前几条结果是否更有用。",
+      "tags": [
+        "Multimodal Models",
+        "Reranking",
+        "Decision Models"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 1,
+      "time": "2026-12-16",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "NVIDIA 开放 Kumo-Labs TLP，让表格预测用上列名背后的业务知识",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "summary": "表格编码器读取已标注行和待预测行，再把提取的特征交给 Nemotron 3 Nano，配合列含义和任务说明进行预测。在团队的二分类实验中，加入相关说明的模型只看两行示例，就达到了单独的表格模型需看 64 至 256 行才能取得的 AUROC 水平。",
+      "source": "NVIDIA 团队在 Hugging Face 发布的研究介绍，北京时间 2026-12-16 02:00。2026-12-16 核验并归档。",
+      "highlight": "标注行不足时，可以先补齐单位、字段定义和业务规则，再用留出的样本衡量这些说明带来的增益。",
+      "tags": [
+        "Tabular Learning",
+        "In-Context Learning",
+        "Open Weights"
+      ],
+      "id": 2,
+      "time": "2026-12-16",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Kimi K3.1 Pro 正式接入 GitHub Copilot",
+      "url": "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+      "summary": "GitHub 正向采用按用量计费的多种 Copilot 套餐开放月之暗面的这款多步编程模型，仍按高级请求计量的年订阅暂未包含。Business 和 Enterprise 组织默认关闭该模型，管理员可在策略设置中启用。",
+      "source": "GitHub Copilot 官方更新日志，北京时间 2026-12-16 05:31。2026-12-16 核验并归档。",
+      "highlight": "团队评估新模型时，可用同一批跨文件修改任务记录验收结果和消耗的 AI 积分。",
+      "tags": [
+        "Coding Agents",
+        "GitHub Copilot",
+        "Model Access"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 3,
+      "time": "2026-12-16",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Lyria 4 支持在自己的录音上续写并单独替换乐器声部",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "summary": "Lyria 4 会先把歌曲拆成带时间标记的段落，标出速度、乐器和歌词，再按结构生成或修改音乐。创作者可以围绕一段录音补齐编曲，也可以只改某一段副歌或一个声部，保留其余部分。",
+      "source": "Google DeepMind 音乐模型公告，北京时间 2026-12-16 02:00。2026-12-16 核验并归档。",
+      "highlight": "测试局部编辑时，听一听修改段落两端的节拍和过渡，能判断原有编排保留得怎样。",
+      "tags": [
+        "Music Generation",
+        "Audio Editing",
+        "Creative Tools"
+      ],
+      "id": 4,
+      "time": "2026-12-16",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "LiteRT-LM 为 Qwen4-35B-A3B 增加适配 16 GB 和 24 GB 设备的量化版",
+      "url": "https://huggingface.co/blog/litert-community/qwen4-16gb-24gb-litertlm",
+      "summary": "继首个单文件版本后，团队又提供了更小的 Q2 和 Q3 两种版本。测试中，Q2 在 16 GB Mac mini 上跑满 128K 上下文，Q3 在 24 GB 内存预算下容纳了 256K 上下文。",
+      "source": "LiteRT 社区团队在 Hugging Face 发布的实测，北京时间 2026-12-16 00:36。2026-12-16 核验并归档。",
+      "highlight": "评估本地硬件时，可以分别记录长提示的读取速度、逐词生成速度和缓存占用，区分等待发生在哪一步。",
+      "tags": [
+        "Local Inference",
+        "Quantization",
+        "Long Context"
+      ],
+      "topic": [
+        "memory"
+      ],
+      "id": 5,
+      "time": "2026-12-16",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Terminal-Bench 团队推出 Harbor Hub，集中管理智能体评测任务与实验",
+      "url": "https://huggingface.co/blog/kobe0938/introducing-manifest",
+      "summary": "团队宣布成立 Manifest，并开放首款产品 Harbor Hub。它把任务和数据集注册、批量执行与实验记录放进同一个系统，开发者可以共享可反复执行、能自动检查结果的任务。",
+      "source": "Manifest 团队在 Hugging Face 发布的产品公告，北京时间 2026-12-16 03:00。2026-12-16 核验并归档。",
+      "highlight": "把一次真实失败写成能重跑的任务，换模型或修改工具后就可以检查同一问题是否再次出现。",
+      "tags": [
+        "Agent Evaluation",
+        "Reinforcement Learning",
+        "Benchmarking"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 6,
+      "time": "2026-12-16",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "编程智能体每尝试一次任务耗多少电？GitHub 对比两种配置",
+      "url": "https://github.blog/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "summary": "研究团队让每种配置完成 66 道 Terminal-Bench 4.1 任务，每题尝试五次，并把失败尝试计入平均值。按团队的估算方法，Copilot Fusion Max 每次约耗电 471 瓦时，使用 Opus 5.5 Max 的 Claude Code 约为 800 瓦时，两者分别通过了 235 和 217 次。",
+      "source": "GitHub 与微软 AI for Good Lab 的联合分析，北京时间 2026-12-16 00:00。2026-12-16 核验并归档。",
+      "highlight": "能耗来自模型估算，比较不同路由策略时还要把复核、升级调用和失败重试的开销算进去。",
+      "tags": [
+        "Energy Estimation",
+        "Coding Agents",
+        "Model Routing"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 7,
+      "time": "2026-12-16",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Codex CLI 0.178.0 补全脚本可读的工具调用和子智能体记录",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "summary": "codex exec --json 现在会报告过去漏掉的部分工具调用、钩子提示和子智能体活动，并为警告添加单独标识。切换、恢复或从已有对话分支时，新版也能正确保留各会话的权限和工作目录。",
+      "source": "openai/codex 在 GitHub 发布 rust-v0.178.0，北京时间 2026-12-16 06:13。2026-12-16 核验并归档。",
+      "highlight": "采集自动化任务日志时，可以区分需要终止流程的错误和只需记录的警告，再追查具体调用。",
+      "tags": [
+        "Coding Agents",
+        "JSON Events",
+        "Observability"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 8,
+      "time": "2026-12-16",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "用 4,000 张合成工单训练 LoRA，再用新措辞测试分流规则",
+      "url": "https://huggingface.co/blog/ecohash-ai/custom-training-job-step-by-step",
+      "summary": "作者用虚构公司的规则生成训练数据，要求队列、优先级和回复时限三项全部正确才算通过。微调后模型在 500 张留出工单中答对 491 张，其中 132 张采用训练中没出现过的措辞，这一子集的正确率为 95.5%。",
+      "source": "EcoHash 团队在 Hugging Face 发布的微调教程，北京时间 2026-12-16 10:04。2026-12-16 核验并归档。",
+      "highlight": "为相同意图单独留出几种说法，比随机拆分句式雷同的工单更容易看出模型能否迁移规则。",
+      "tags": [
+        "LoRA",
+        "Supervised Fine-Tuning",
+        "Evaluation"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 9,
+      "time": "2026-12-16",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Microsoft Agent Framework 1.28.0 支持回放文件和网页搜索历史",
+      "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.28.0",
+      "summary": "Python 版的 OpenAI 集成可以保留 Responses API 原生的文件搜索和网页搜索记录。无状态回放若缺少关联的加密推理数据，框架会明确报错，方便开发者发现会话历史在存储或恢复时丢失的内容。",
+      "source": "microsoft/agent-framework 在 GitHub 发布 python-1.28.0，北京时间 2026-12-16 03:38。2026-12-16 核验并归档。",
+      "highlight": "验证断点续跑时，可先对比恢复前后的搜索调用和返回结果，防止智能体重复检索或丢失依据。",
+      "tags": [
+        "Session Replay",
+        "File Search",
+        "Agent Frameworks"
+      ],
+      "topic": [
+        "memory",
+        "rag",
+        "agent"
+      ],
+      "id": 10,
+      "time": "2026-12-16",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "CultureSEEDS 将由本地专家设计跨语言文化评测",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/",
+      "summary": "Google.org 宣布投入 100 万美元支持 CultureSEEDS，各地研究团队将记录容易在翻译中丢失的手势含义、社交惯例和价值判断。项目计划开放至少 500 个经专家验证的文化样例，并由熟悉相应语言的研究者复核据此生成的测试题。",
+      "source": "Google.org 发布的项目介绍，北京时间 2026-12-16 01:00。2026-12-16 核验并归档。",
+      "highlight": "同一个手势在不同地区可能表达截然不同的意思，这类题目能检验模型是否理解场景里的社会含义。",
+      "tags": [
+        "Multilingual Evaluation",
+        "Cultural Context",
+        "Benchmark Design"
+      ],
+      "id": 11,
+      "time": "2026-12-16",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Qwen Code 0.30.3 在工具调用重复遭拒时自动压缩会话",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3",
+      "summary": "当模型服务因工具调用重复而拒绝请求时，即使还没到通常的词元阈值，Qwen Code 也会压缩一次会话并重试待处理请求。新版还把钩子的系统提示作为独立通知发送，减少诊断内容混进语音或聊天答复的情况。",
+      "source": "QwenLM/qwen-code 在 GitHub 发布 v0.30.3，北京时间 2026-12-16 03:20。2026-12-16 核验并归档。",
+      "highlight": "排查循环调用时，可以记录首次拒绝、压缩和重试的时间，检查重试后是否真正推进任务。",
+      "tags": [
+        "Coding Agents",
+        "Context Compression",
+        "Tool Calling"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 12,
+      "time": "2026-12-16",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "单台 DGX Spark 扩模实录，从 8.16 亿参数起步到约 300 亿参数",
+      "url": "https://huggingface.co/blog/wassemgtk/building-a-30b-language-model-from-scratch-on-one",
+      "summary": "作者先从随机权重训练小型混合专家模型，再复制并堆叠已有网络层，让新增层在初始时对输出的贡献为零。扩展后的文件包含约 300 亿个参数，但很多权重沿用相同副本，作者估计其中约 69 亿个权重彼此不同。",
+      "source": "wassemgtk 在 Hugging Face 发表的工程复盘，北京时间 2026-12-16 02:30。2026-12-16 核验并归档。",
+      "highlight": "复盘给出了扩模后继续训练前的检查方法，先用相同输入确认新旧模型得分一致，再观察追加训练的效果。",
+      "tags": [
+        "Mixture of Experts",
+        "Model Scaling",
+        "Training Experiments"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 13,
+      "time": "2026-12-16",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "把 DuckDB 评论分析流程部署成可调用的 Hugging Face Space",
+      "url": "https://huggingface.co/blog/prpatel/duckdb-hf-7-ship-it",
+      "summary": "教程沿用此前处理的 210 万条评论，把保存数据的存储桶挂载到 Gradio 应用，用同一套代码运行本地样本和云端全量数据。两个输出节点分别提供产品排名与投诉主题报告，外部程序可以通过 Python 客户端调用。",
+      "source": "Pratik Patel 在 Hugging Face 发布的系列教程第七篇，北京时间 2026-12-16 03:19。2026-12-16 核验并归档。",
+      "highlight": "把数据路径和分析逻辑分开后，开发者可以先用小样本验证结果，再切换到全量评论生成报告。",
+      "tags": [
+        "Data Pipelines",
+        "DuckDB",
+        "Gradio"
+      ],
+      "id": 14,
+      "time": "2026-12-16",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Cloudflare Agents 0.37.0 可串联查看模型请求和工具调用",
+      "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.37.0",
+      "summary": "使用 OTLP 导出跟踪信息后，开发者可以在面板上展开一次智能体运行，逐个查看模型请求和工具调用。此版本也调整了 PiHarness 和 piTracing 的记录范围，启用这两种跟踪方式时默认会记录提示和工具载荷。",
+      "source": "Cloudflare/agents 在 GitHub 发布 agents@0.37.0，北京时间 2026-12-16 05:09。2026-12-16 核验并归档。",
+      "highlight": "定位一轮对话的等待时间时，可以沿调用顺序查看最耗时的环节，同时核对跟踪系统具体保存了哪些内容。",
+      "tags": [
+        "OpenTelemetry",
+        "Agent Tracing",
+        "Performance"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 15,
+      "time": "2026-12-16",
+      "stars": null
+    }
+  ]
+}

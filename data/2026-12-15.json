@@ -1,0 +1,271 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "OpenAI 推出 Skydive，能在 Mac 桌面上一边听指令一边操作",
+      "url": "https://openai.com/index/meet-skydive/",
+      "summary": "Skydive 把桌面画面和语音连续送入模型，用户可以看到点击、输入和应用切换，随时插话修正方向。OpenAI 开始向符合条件的 macOS 版 ChatGPT Pro 和 Business Premium 用户推送，首发时 Pro 的开放范围有地区限制。",
+      "source": "OpenAI 产品公告，官方 RSS 记录北京时间 2026-12-15 02:00 发布。2026-12-16 核验，归档至 2026-12-15 日报。",
+      "highlight": "在图像编辑等需要不断调整的工作中，用户可以根据屏幕上的实际变化即时纠正操作。",
+      "tags": [
+        "Computer Use",
+        "Voice Interfaces",
+        "Multimodal Agents"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 1,
+      "time": "2026-12-15",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Gemini 个人智能体在同一段对话里跟进日程、邮件和后台任务",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "summary": "Google 在美国、加拿大、澳大利亚及韩国推出新版 Gemini 个人智能体，入口位于 Gemini 应用的 Agent 标签页。用户可以在同一段对话中查询日历、起草邮件或交办网页事务。发送消息、完成购买等重要操作需要用户确认。",
+      "source": "Google Gemini 官方公告，原文和订阅源时间折合北京时间 2026-12-15 01:00。2026-12-16 核验，归档至 2026-12-15 日报。",
+      "highlight": "可以观察同一项日常事务怎样从邮件进入日历、转为待确认动作，以及用户在哪一步可以接管。",
+      "tags": [
+        "Personal Assistants",
+        "Tool Use",
+        "Context Management"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 2,
+      "time": "2026-12-15",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "Hugging Face 演示用 Transformers 运行 WeatherNext 2 集合天气预报",
+      "url": "https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers",
+      "summary": "社区将 Google DeepMind 的 WeatherNext 2 权重从 JAX 转为 PyTorch，使其能在 Transformers 中运行。教程从单次预测讲到生成多组可能的天气演变，还给出利用 PEFT 和 LoRA 在自有数据上微调的示例。",
+      "source": "Hugging Face 团队教程，北京时间 2026-12-15 00:13 发布。2026-12-16 核验，归档至 2026-12-15 日报。",
+      "highlight": "同一组初始条件可产生多条预报轨迹，读者可以从它们的分布认识预报的不确定性。",
+      "tags": [
+        "Weather Forecasting",
+        "Transformers",
+        "LoRA"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 3,
+      "time": "2026-12-15",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "IBM ProgInf 把用户要求编成可运行的检查程序",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "summary": "IBM 用 LoRA 训练 Granite 4.1 编写包含检查规则的 Python 程序，由基础模型执行其中的语言任务，局部失败时仅重试相关调用。在七项指令遵循评测中，30 亿和 80 亿参数版本的平均得分分别比直接回答高 4.7 和 5.3 分。",
+      "source": "IBM Research 团队技术文章和演示，北京时间 2026-12-15 05:49 发布。2026-12-16 核验，归档至 2026-12-15 日报。",
+      "highlight": "程序和执行记录能显示哪些规则确实检查过，也方便发现模型遗漏的约束。",
+      "tags": [
+        "Programmatic Inference",
+        "LoRA",
+        "Instruction Following"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 4,
+      "time": "2026-12-15",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Google 分析 6000 万次交互，观察 AI 在工作中被用于哪些任务",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "summary": "ATLAS 2.0 取样自 151 个国家的 Gemini 应用、Google 搜索 AI 模式及 Gemini API，使用去标识化的交互数据。报告将工作对话映射到两千多种活动，发现写作、制作视觉材料、分析数据等约 12% 的活动占去近四分之三的工作场景使用量。",
+      "source": "Google AI & Economy ATLAS 2.0 研究公告，官方 RSS 记录北京时间 2026-12-15 22:00 发布。2026-12-16 核验，归档至 2026-12-15 日报。",
+      "highlight": "样本覆盖多种职业，使用量却集中在一小部分任务上，读数据时应区分职业覆盖和任务覆盖。",
+      "tags": [
+        "AI Adoption",
+        "Usage Data",
+        "Future of Work"
+      ],
+      "id": 5,
+      "time": "2026-12-15",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "用 Kimodo 制作能顺畅起跑、停步和转身的游戏角色动画",
+      "url": "https://huggingface.co/blog/OzzyGT/making-game-animations-with-kimodo",
+      "summary": "作者用 Kimodo 从文字生成带关节姿态的骨骼动画，再用 Modular Diffusers 分段制作奔跑、起步、停止和转向动作。示例输出为每秒 30 帧的 SOMA 骨架数据，文章展示了如何连接动作并检查过渡。",
+      "source": "作者 OzzyGT 的 Hugging Face 实作教程，北京时间 2026-12-15 03:11 发布。2026-12-16 核验，归档至 2026-12-15 日报。",
+      "highlight": "制作可操作角色时，可以先验证起止姿势和循环衔接，再把动作导入引擎。",
+      "tags": [
+        "Text to Motion",
+        "Game Animation",
+        "Diffusers"
+      ],
+      "id": 6,
+      "time": "2026-12-15",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "FLEx 从失败答案中提取线索，改进下一次推理采样",
+      "url": "https://github.com/facebookresearch/flex",
+      "summary": "FLEx 同时看独立生成和参考失败历史生成时的词元分数，用两者的差异调整下一次采样，无需重新训练。在八个模型、六项数学、编程与指令任务上，八次尝试内解出问题的比例平均比独立采样高 3.3 个百分点，比顺次修改高 11.5 个百分点。",
+      "source": "作者项目及论文 arXiv:2612.21487，arXiv 标注初次提交于 2026-12-14，Hugging Face 2026-12-15 论文日榜收录。2026-12-16 核验，归档至 2026-12-15 日报。",
+      "highlight": "有多次尝试预算时，可以用同一批题目比较策略，看看先前错误究竟提供了线索，还是限制了下一次探索。",
+      "tags": [
+        "Test-Time Scaling",
+        "Search",
+        "Decoding"
+      ],
+      "id": 7,
+      "time": "2026-12-15",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "SENS 让小模型按当前薄弱环节生成下一轮数学训练题",
+      "url": "https://arxiv.org/abs/2612.20551",
+      "summary": "SENS 比较学生和强化学习后的教师对词元的预测，围绕分歧大的能力生成题目，并用可验证答案筛选下一轮任务。在用 1024 道外部数学题启动后，Qwen3-4B 完成九轮自生成训练，六项数学评测的平均成绩比冷启动教师高 24.28 个百分点。",
+      "source": "作者论文 arXiv:2612.20551，arXiv 标注初次提交于 2026-12-13，Hugging Face 2026-12-15 论文日榜收录。2026-12-16 核验，归档至 2026-12-15 日报。",
+      "highlight": "模型强弱会随训练改变，这项工作给出了动态选题的方法和可核对的冷启动成本。",
+      "tags": [
+        "Synthetic Data",
+        "On-Policy Distillation",
+        "Reinforcement Learning"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 8,
+      "time": "2026-12-15",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "OpenOCRv2 用轻量模型同时定位和识别图片文字",
+      "url": "https://github.com/YesianRohn/OpenOCRv2",
+      "summary": "团队对齐三种标注模型的预测，在同一段文字上筛选一致的转写结果，同时保留有效的文字区域。系统把 900 万参数检测器与自回归或 CTC 识别器组合，每套方案少于 5000 万参数。其中自回归方案在 35 项任务中的 29 项进入专用 OCR 系统前三。",
+      "source": "作者项目及论文 arXiv:2612.19433，arXiv 标注初次提交于 2026-12-11，Hugging Face 2026-12-15 论文日榜收录。2026-12-16 核验，归档至 2026-12-15 日报。",
+      "highlight": "选择 OCR 时可以分别验证文字框定位、多语识别和整页读取，避免一个总分掩盖具体短板。",
+      "tags": [
+        "Optical Character Recognition",
+        "Document AI",
+        "Efficient Models"
+      ],
+      "id": 9,
+      "time": "2026-12-15",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "LiveSpace 为流式视频建立可按需查询的空间记忆",
+      "url": "https://github.com/YoungbeomYoo/LiveSpace",
+      "summary": "LiveSpace 随视频更新物体的三维位置、移动历史和相机轨迹，并为观察片段建立时间索引。回答时，系统先规划要找的证据，再取相关时间窗口和空间记录。在两项流式空间测试中，这种做法优于用同一冻结模型均匀抽帧。",
+      "source": "作者项目及论文 arXiv:2612.18693，arXiv 标注初次提交于 2026-12-11，Hugging Face 2026-12-15 论文日榜收录。2026-12-16 核验，归档至 2026-12-15 日报。",
+      "highlight": "当物体已离开镜头时，可以检查作答依据来自哪段历史画面，以及空间记忆是否仍然有效。",
+      "tags": [
+        "Spatial Memory",
+        "Streaming Video",
+        "Retrieval"
+      ],
+      "topic": [
+        "memory",
+        "rag"
+      ],
+      "id": 10,
+      "time": "2026-12-15",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "ArtRL 在智能体训练时重写过难或过易的任务",
+      "url": "https://arxiv.org/abs/2612.21970",
+      "summary": "当一个任务的尝试全部失败或全都通过时，另一个智能体读取执行记录，调整任务难度。独立的验证智能体负责编写判分规则。在 1235 个种子任务上，Qwen3.5-9B 的 Terminal-Bench 2.1 成绩从 22.2% 提高到 40.2%，固定任务强化学习则达到 31.0%。",
+      "source": "作者论文 arXiv:2612.21970，arXiv 标注初次提交于 2026-12-14，Hugging Face 2026-12-15 论文日榜收录。2026-12-16 核验，归档至 2026-12-15 日报。",
+      "highlight": "把出题和写判分器交给不同角色，便于检查训练究竟奖励了任务目标，还是参考答案的写法。",
+      "tags": [
+        "Agent Training",
+        "Curriculum Learning",
+        "Task Verification"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 11,
+      "time": "2026-12-15",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "LoopServe 把循环语言模型的调度细化到单个词元内部",
+      "url": "https://arxiv.org/abs/2612.20507",
+      "summary": "循环语言模型可以为每个词元多次执行同一组网络层。LoopServe 在服务端按循环步骤调度请求，并管理不同深度的缓存。在论文测试的相同自适应计算策略和匹配延迟下，它能承受的请求速率几何平均为 loop-sglang 的 2.0 倍。",
+      "source": "作者论文 arXiv:2612.20507，arXiv 标注初次提交于 2026-12-13，Hugging Face 2026-12-15 论文日榜收录。2026-12-16 核验，归档至 2026-12-15 日报。",
+      "highlight": "评估可变深度模型时，即使模型权重和退出条件一致，调度粒度也会影响能承载的并发量。",
+      "tags": [
+        "LLM Serving",
+        "Adaptive Computation",
+        "Inference"
+      ],
+      "id": 12,
+      "time": "2026-12-15",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "MTVEdit-Bench 检查视频连续编辑后的画质和音轨漂移",
+      "url": "https://arxiv.org/abs/2612.20174",
+      "summary": "基准设计了 350 条五轮或十轮的编辑链，共有 2375 次带标注的修改，每轮以前一轮的成片为输入。作者分别测量编辑要求的完成度、画面退化与声音变化，发现即使要求保持原样，反复生成也可能改变亮度和音频。",
+      "source": "作者论文 arXiv:2612.20174，arXiv 标注初次提交于 2026-12-12，Hugging Face 2026-12-15 论文日榜收录。2026-12-16 核验，归档至 2026-12-15 日报。",
+      "highlight": "比较视频编辑工具时，可让它们反复修改同一片段，同时检查被要求保留的区域和声音。",
+      "tags": [
+        "Video Editing",
+        "Multiturn Evaluation",
+        "Audio Quality"
+      ],
+      "id": 13,
+      "time": "2026-12-15",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Irodori-TTS v5 用文本描述和行内标记控制日语朗读",
+      "url": "https://github.com/Aratako/Irodori-TTS",
+      "summary": "Irodori-TTS v5 可用文字描述说话风格，还能在原文中插入标记，局部调整表达。作者公布代码、权重及四步蒸馏版本。完整模型在其日语常用汉字读音测试中，无参考音频时的正确率为 95.1%。",
+      "source": "作者项目及论文 arXiv:2612.20156，arXiv 标注初次提交于 2026-12-12，Hugging Face 2026-12-15 论文日榜收录。2026-12-16 核验，归档至 2026-12-15 日报。",
+      "highlight": "日语文本里同一汉字常有多种读音，作者的读音评测与快速蒸馏模型可用于比较不同部署方案。",
+      "tags": [
+        "Japanese TTS",
+        "Speech Synthesis",
+        "Distillation"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 14,
+      "time": "2026-12-15",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "双路视觉编码分开捕捉视频中的语义与快速动作",
+      "url": "https://arxiv.org/abs/2612.21727",
+      "summary": "研究者用低帧率分支识别人物和场景，用高帧率分支追踪快速动作和唇部变化，再沿时间轴交错提供两路特征。论文在通用视频理解、细粒度动作识别和唇读任务上检验了这种互补。",
+      "source": "作者论文 arXiv:2612.21727，arXiv 标注初次提交于 2026-12-14，Hugging Face 2026-12-15 论文日榜收录。2026-12-16 核验，归档至 2026-12-15 日报。",
+      "highlight": "对动作细节敏感的视频应用，可以分别测语义识别和时间分辨率，分析多取视频帧是否真的改善结果。",
+      "tags": [
+        "Video Understanding",
+        "Motion Perception",
+        "Multimodal Models"
+      ],
+      "id": 15,
+      "time": "2026-12-15",
+      "stars": null
+    }
+  ]
+}

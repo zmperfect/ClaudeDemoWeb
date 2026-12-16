@@ -1,0 +1,277 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "DeepSeek-V4.1-Flash-1214 通过并行调用工具缩短复杂任务的等待时间",
+      "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+      "summary": "DeepSeek 将网页、App 和 API 切换到新版 Flash，现有应用仍可通过 deepseek-flash 调用。团队报告，在输出长度相近时，新版能并行安排更多工具调用，减少长任务中等待工具返回的轮次。",
+      "source": "DeepSeek 官方 API 公告，2026-12-14 发布。2026-12-16 核验，归档至 2026-12-14 日报。",
+      "highlight": "评估升级效果时，可以给相同任务同时记录完成率、用时和等待工具的轮数。",
+      "tags": [
+        "DeepSeek",
+        "Tool Calling",
+        "Computer Use"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 1,
+      "time": "2026-12-14",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Aizip 展示 Noa 端侧流式语音识别，覆盖中、英、日语",
+      "url": "https://huggingface.co/blog/aizip/noa-asr-frontier-level-streaming-speech-recognitio",
+      "summary": "Noa 系列包含 3000 万至 1.7 亿参数的实时语音识别模型，提供中、英、日语及中英双语版本。Aizip 报告，5800 万参数的日语版在五个日语测试集上的平均字错率为 6.93%，并提供可直接试用的浏览器演示。",
+      "source": "Aizip 团队的 Hugging Face 技术文章，北京时间 2026-12-14 20:16 发布。2026-12-16 核验，归档至 2026-12-14 日报。",
+      "highlight": "中文转写重点看字错率，英文则看词错率。文章分别列出了两种指标和涉及的数据集。",
+      "tags": [
+        "Streaming ASR",
+        "Edge AI",
+        "Speech Recognition"
+      ],
+      "id": 2,
+      "time": "2026-12-14",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "CodeRabbit 设计师用 Codex 将 Figma 稿做成可上线的 GitHub 动画",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "summary": "设计师 Isabella Wang 将 Figma 设计交给 Codex 制作交互预览，直接标注修改，再把成品提交为代码变更。她为审查评论探索了约 30 种动画方向，最终选用 ASCII 兔子并导出 GIF，逐项检查它在 GitHub Markdown 和小屏幕中的播放效果。",
+      "source": "OpenAI 对 CodeRabbit 设计师的案例采访，官方 RSS 记录北京时间 2026-12-14 08:00 发布。2026-12-16 核验，归档至 2026-12-14 日报。",
+      "highlight": "案例展示了设计师如何在真实载体上验收动效，尤其是字体、颜色和小屏尺寸对交付的影响。",
+      "tags": [
+        "Coding Agents",
+        "Product Design",
+        "Animation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 3,
+      "time": "2026-12-14",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "llama.cpp 新增量化键值缓存的分块注意力计算路径",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13267",
+      "summary": "b13267 为分块注意力内核加入 q4_0、q8_0 键值缓存组合，在载入时将数据块解量化到共享内存。发布记录列出了适用于部分 RDNA 3 和 RDNA 4 硬件的查询头配置，并增加了七个量化缓存测试用例。",
+      "source": "ggml-org/llama.cpp 官方 GitHub Releases，北京时间 2026-12-14 23:03 发布 b13267。2026-12-16 核验，归档至 2026-12-14 日报。",
+      "highlight": "在支持的显卡上比较低比特缓存时，可以沿发布记录核对头维度、量化组合以及实际走到的内核。",
+      "tags": [
+        "Inference",
+        "KV Cache",
+        "Quantization"
+      ],
+      "id": 4,
+      "time": "2026-12-14",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "SLM4ALL 作者演示如何在本地运行约 1.35 亿参数的语言模型",
+      "url": "https://huggingface.co/blog/TMK-AI/introducing-slm4all-v1-a-135m-parameter-open-weigh",
+      "summary": "SLM4ALL-v1 采用标准 Llama 解码器和 8192 token 上下文，权重文件约 257 MB。作者给出三种启动方式，包括 Transformers 本地加载、用 vLLM 提供兼容接口，以及通过 Docker Model Runner 运行。",
+      "source": "SLM4ALL 与 Xa-AI 作者的 Hugging Face 教程，北京时间 2026-12-14 13:38 发布。2026-12-16 核验，归档至 2026-12-14 日报。",
+      "highlight": "可以拿同一组简短的指令测试三种环境，对比加载开销、响应速度和小模型能完成的任务。",
+      "tags": [
+        "Small Language Models",
+        "Local Inference",
+        "Deployment"
+      ],
+      "id": 5,
+      "time": "2026-12-14",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "OpenSauce 把机器人调试经验写成可跨平台复用的技能",
+      "url": "https://arxiv.org/abs/2612.17072",
+      "summary": "OpenSauce 将拿取、移动等任务的经验写成技能描述，各平台另行提供机器人控制接口。研究者在八个仿真平台和两种实体机器人上试验。在实体到实体的迁移测试中，平均成功率由从头开发时的 30.0% 上升到复用技能时的 94.4%。",
+      "source": "作者论文 arXiv:2612.17072，arXiv 标注初次提交于 2026-12-10，Hugging Face 2026-12-14 论文日榜收录。2026-12-16 核验，归档至 2026-12-14 日报。",
+      "highlight": "将任务步骤和设备接口分开后，可以逐项检查换机器人时哪些知识还能继续使用。",
+      "tags": [
+        "Robotics",
+        "Agent Skills",
+        "Transfer Learning"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 6,
+      "time": "2026-12-14",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "EvidenceQuest 用冻结的网页快照复测搜索智能体",
+      "url": "https://github.com/Polygl0t/EvidenceQuest",
+      "summary": "作者以巴西葡萄牙语构建 120 项网页检索任务，让答案依赖多份公开资料，再用固定网页快照重放检索过程。在 300 个答案上，自动评分与人工复核的一致率为 99%。换回实时搜索后，个别模型的成绩可因检索服务波动下降最多 15 分。",
+      "source": "作者项目及论文 arXiv:2612.16826，arXiv 标注初次提交于 2026-12-10，Hugging Face 2026-12-14 论文日榜收录。2026-12-16 核验，归档至 2026-12-14 日报。",
+      "highlight": "同一任务可以分别在离线快照和在线环境运行，帮助区分模型差异与搜索引擎波动。",
+      "tags": [
+        "Web Agents",
+        "Retrieval",
+        "Evaluation"
+      ],
+      "topic": [
+        "agent",
+        "rag"
+      ],
+      "id": 7,
+      "time": "2026-12-14",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "WaveRL 借助波形向音频语言模型传授更有表现力的语音",
+      "url": "https://arxiv.org/abs/2612.18324",
+      "summary": "WaveRL 先把学生模型输出还原为声音，再交给专用语音合成教师评分，用声学、语义和音质奖励训练学生。两种模型无需共用语音词表。在两种学生模型上，作者测得 VStyle 综合指标分别相对提高 8.4% 和 9.1%。",
+      "source": "作者论文 arXiv:2612.18324，arXiv 标注初次提交于 2026-12-11，Hugging Face 2026-12-14 论文日榜收录。2026-12-16 核验，归档至 2026-12-14 日报。",
+      "highlight": "当教师和学生的音频编码方式不兼容时，波形提供了双方都能使用的反馈信号。",
+      "tags": [
+        "Speech Generation",
+        "Distillation",
+        "GRPO"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 8,
+      "time": "2026-12-14",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "AnyTool-Agent 从 API 说明生成训练任务，并在沙箱里核对调用",
+      "url": "https://github.com/Siaaaaaa1/anytool-agent",
+      "summary": "系统按目标 API 组合设计任务，重放通过检查的操作序列，再将执行反馈用于给每次调用分配训练信号。在 AppWorld 上，同样保留 800 个任务时，这种做法覆盖的不同 API 数量为随机探索的 2.4 倍。",
+      "source": "作者项目及论文 arXiv:2612.12533，arXiv 标注初次提交于 2026-12-08，Hugging Face 2026-12-14 论文日榜收录。2026-12-16 核验，归档至 2026-12-14 日报。",
+      "highlight": "对于演示数据少的新接口，覆盖了哪些 API、参考调用能否重放，是两个可以直接检查的数据质量指标。",
+      "tags": [
+        "Tool Use",
+        "Synthetic Data",
+        "Policy Optimization"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 9,
+      "time": "2026-12-14",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "ResiSight 让视觉模型只从保留下来的图像证据中学习",
+      "url": "https://arxiv.org/abs/2612.16368",
+      "summary": "教师分别查看完整图像 token 和压缩后保留的 token。若两次预测分歧较大，训练就降低完整视图对该位置的监督权重。在仅保留 1% 视觉 token 的试验里，这一方法在三个幻觉评测上优于普通在线自蒸馏，更少声称图中存在实际缺失的物体。",
+      "source": "作者论文 arXiv:2612.16368，arXiv 标注初次提交于 2026-12-10，Hugging Face 2026-12-14 论文日榜收录。2026-12-16 核验，归档至 2026-12-14 日报。",
+      "highlight": "极端压缩时，教师能看到的细节可能已被学生丢弃。两份输入之间的分歧能标出这类训练样本。",
+      "tags": [
+        "Vision Language Models",
+        "Token Compression",
+        "Self-Distillation"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 10,
+      "time": "2026-12-14",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "MAGE 借助画面里尺寸已知的物体估算真实距离",
+      "url": "https://arxiv.org/abs/2612.17342",
+      "summary": "系统从照片或视频中找出可作参照的物体，检索其实际尺寸范围，再将相对深度换算成有单位的距离。作者从 230 万段视频中整理出 10 万帧训练数据。在所测多个室内外数据集上，平均绝对相对误差比对比方法低 24.2%。",
+      "source": "作者论文 arXiv:2612.17342，arXiv 标注初次提交于 2026-12-10，Hugging Face 2026-12-14 论文日榜收录。2026-12-16 核验，归档至 2026-12-14 日报。",
+      "highlight": "看单目深度结果时，可以单独检查比例尺的来源，以及物体尺寸本身有多大不确定性。",
+      "tags": [
+        "Metric Depth",
+        "Data Curation",
+        "Retrieval"
+      ],
+      "topic": [
+        "agent",
+        "rag"
+      ],
+      "id": 11,
+      "time": "2026-12-14",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Vibrics 追踪视频生成需求在哪个环节丢失",
+      "url": "https://github.com/Siaaaaaa1/vibrics-project",
+      "summary": "Vibrics 在观看候选视频前，先依用户原始要求和参考素材制定评分细则。评估智能体逐项查看改写提示词、过程记录和成片，从而区分改写时丢掉的要求与已写入提示词却未生成的细节。",
+      "source": "作者项目及论文 arXiv:2612.12662，arXiv 标注初次提交于 2026-12-08，Hugging Face 2026-12-14 论文日榜收录。2026-12-16 核验，归档至 2026-12-14 日报。",
+      "highlight": "排查生成失败时，能据此决定是修改提示词，还是重做某个镜头。",
+      "tags": [
+        "Video Generation",
+        "Evaluation",
+        "Rubrics"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 12,
+      "time": "2026-12-14",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "DecisionScore 用一次前向计算检查摘要忠实度与覆盖率",
+      "url": "https://arxiv.org/abs/2612.15773",
+      "summary": "DecisionScore 将摘要评价改写为决策任务，模型直接输出判断概率。微调后的本地 20 亿参数版本只需一次前向计算即可给整段摘要评分，在作者测试的覆盖率数据集和总体忠实度指标上超过参与比较的本地评估器。",
+      "source": "作者论文 arXiv:2612.15773，arXiv 标注初次提交于 2026-12-09，Hugging Face 2026-12-14 论文日榜收录。2026-12-16 核验，归档至 2026-12-14 日报。",
+      "highlight": "批量审阅摘要时可以把忠实度与覆盖率分开，分别定位凭空添加和遗漏信息的问题。",
+      "tags": [
+        "Summarization",
+        "Evaluation",
+        "Decision Models"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 13,
+      "time": "2026-12-14",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "用无标注视频学习可组合的相机运动",
+      "url": "https://arxiv.org/abs/2612.15909",
+      "summary": "作者把视角间的潜在动作表示为正交矩阵，并让注意力机制用矩阵的组合来重建新视角。学到的动作表示可以迁移给视频扩散模型。在论文的对比试验中，越是超出训练长度的镜头，这种做法的相机控制优势越明显。",
+      "source": "作者论文 arXiv:2612.15909，arXiv 标注初次提交于 2026-12-09，Hugging Face 2026-12-14 论文日榜收录。2026-12-16 核验，归档至 2026-12-14 日报。",
+      "highlight": "适合研究镜头轨迹控制，尤其是如何检验相邻两帧都合理、整段运动却不连贯的情况。",
+      "tags": [
+        "World Models",
+        "Camera Control",
+        "Video Diffusion"
+      ],
+      "id": 14,
+      "time": "2026-12-14",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "StreamJIT 在持续观察视频时提前准备提醒内容",
+      "url": "https://arxiv.org/abs/2612.15490",
+      "summary": "StreamJIT 一边观察视频，一边根据共享的视觉特征准备候选回答，再由单独的模块决定何时提醒。在覆盖单次事件、重复事件和没有事件三类任务的 JIT-Respond 测试上，完整满足提醒要求的比例从其基础模型的 15.58% 提高到 38.96%。",
+      "source": "作者论文 arXiv:2612.15490，arXiv 标注初次提交于 2026-12-09，Hugging Face 2026-12-14 论文日榜收录。2026-12-16 核验，归档至 2026-12-14 日报。",
+      "highlight": "监控型视频助手除了认出事件，还要在正确时刻报告，并控制重复提醒的次数。",
+      "tags": [
+        "Streaming Video",
+        "Multimodal Models",
+        "Latency"
+      ],
+      "id": 15,
+      "time": "2026-12-14",
+      "stars": null
+    }
+  ]
+}
