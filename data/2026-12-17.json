@@ -1,0 +1,283 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "Google 发布 Gemini Live Duplex 1，语音助手能边说边听、同步看画面",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "summary": "Gemini Live Duplex 1 可以在说话时继续听用户补充信息，同时跟踪摄像头画面的变化，目前主要针对英语优化。同期发布的 Gemini Live 1 支持 70 多种语言，并改进了执行多步工具调用时的语音反馈。两款模型都可在 Google AI Studio 试用。",
+      "source": "Google 官方模型公告，北京时间 2026-12-17 04:00 发布。2026-12-17 核验并归档。",
+      "highlight": "测试打断能力时，可以在助手说话时换一个物品并改口提问，检查它能否同时跟上画面和指令。",
+      "tags": [
+        "Full-Duplex Speech",
+        "Multimodal AI",
+        "Voice Agents"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 1,
+      "time": "2026-12-17",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "AuraWorld 从一张参考图构建可运行的场景，用渲染错误指导下一轮训练",
+      "url": "https://github.com/NoizAI/AuraWorld",
+      "summary": "智能体先用代码搭建场景，生成演示动作和镜头路线的粗略视频，再检查视频模型渲染出的细节。它会根据上一轮暴露的问题设计新任务、筛选训练样本，为每个场景单独训练 LoRA。团队公开了代码和四份场景专用权重。",
+      "source": "香港科技大学、Noiz AI 与上海大学团队于 2026-12-17 在项目仓库发布代码和权重，配套论文 arXiv:2612.26709 首版于 2026-12-16（UTC）提交。2026-12-17 核验并归档。",
+      "highlight": "固定相机路线，比较不同轮次里出错的画面，可以看出新增样本是否修复了同一种渲染问题。",
+      "tags": [
+        "World Models",
+        "Video Generation",
+        "LoRA"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 2,
+      "time": "2026-12-17",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "飞桨公布 PaddleOCR-VL-1.8 在 17 种语言上的文档解析成绩",
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8#4-mdpbench",
+      "summary": "团队按 MDPBench 的统一流程测试了 17 种语言的 2,810 张文档图像，报告总分为 91.02。非拉丁文字子集的得分从 1.6 版的 77.72 升至 1.8 版的 91.80，其中简体中文从 87.59 升至 95.03。",
+      "source": "飞桨团队于北京时间 2026-12-17 11:19 在已发布的 PaddleOCR-VL-1.8 模型卡中补充 MDPBench 评测。2026-12-17 核验并归档。",
+      "highlight": "建多语言知识库时，先按文字系统和拍摄方式抽查文档解析质量，方便定位检索漏掉原文的原因。",
+      "tags": [
+        "Document Parsing",
+        "Multilingual OCR",
+        "Benchmarking"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 3,
+      "time": "2026-12-17",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Tucano 3 开放四种规模的葡萄牙语模型及训练记录",
+      "url": "https://huggingface.co/blog/Polygl0t/tucano3",
+      "summary": "团队公开了 12 个模型，以及配套的数据集、训练代码、逐步日志和评测文件。每种规模都从同一个基础检查点分别训练直接作答和葡萄牙语推理两个版本，便于比较两种后训练方式。",
+      "source": "Tucano 项目团队在 Hugging Face 发布的技术报告，北京时间 2026-12-17 00:06 发布。2026-12-17 核验并归档。",
+      "highlight": "在同一规模下对照基础版、指令版和推理版，可以检查本地语言任务的收益来自哪个训练阶段。",
+      "tags": [
+        "Portuguese",
+        "Open Weights",
+        "Instruction Tuning"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 4,
+      "time": "2026-12-17",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "GitHub Copilot 正式接入 Xcode 27.3 内置编程助手",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "summary": "开发者可以在 Xcode 的 Intelligence 设置中配置 Copilot，直接让它查找项目代码、编写实现或修改多个文件。所有 Copilot 套餐均支持这一集成，原有的独立扩展也可继续使用。",
+      "source": "GitHub 官方更新日志，北京时间 2026-12-17 09:09 发布。2026-12-17 核验并归档。",
+      "highlight": "可以选一项同时涉及界面、数据模型和测试的修改，检验助手能否在多个文件中一致地更新调用关系。",
+      "tags": [
+        "Xcode",
+        "Coding Agents",
+        "Developer Tools"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 5,
+      "time": "2026-12-17",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Qwen Code 0.30.5 可在任务范围不清时主动进入只读计划模式",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5",
+      "summary": "智能体遇到目标或实现方式不明确的任务时，可以先切换到只读模式梳理方案，计划获批后再恢复原有权限。新版还修复了 MCP 提示和资源列表的翻页问题，后续页面中的条目也能用斜杠命令或 @ 引用。",
+      "source": "QwenLM/qwen-code 官方 GitHub Releases，北京时间 2026-12-17 09:19 发布 v0.30.5。2026-12-17 核验并归档。",
+      "highlight": "接入资源较多的 MCP 服务时，可以选一条排在第二页的资源，验证它能否被搜索和引用。",
+      "tags": [
+        "Coding Agents",
+        "Planning",
+        "Model Context Protocol"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 6,
+      "time": "2026-12-17",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "GitHub Copilot 应用开始公测可交互的 MCP 图表和表单",
+      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "summary": "连接的 MCP 服务如果能返回交互式应用，用户就可以直接在对话里查看仪表盘、操作图表或填写表单。部分视图还能固定在会话侧栏，方便一边观察数据一边追问。",
+      "source": "GitHub 官方更新日志，北京时间 2026-12-17 00:50 发布。2026-12-17 核验并归档。",
+      "highlight": "排查服务延迟时，可以把时间序列图留在侧栏，再让助手围绕同一段异常时间分析原因。",
+      "tags": [
+        "MCP Apps",
+        "Interactive Tools",
+        "GitHub Copilot"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 7,
+      "time": "2026-12-17",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "KoshaDB 整数向量检索实测，如何复现前十名的排序",
+      "url": "https://huggingface.co/blog/prabhatkr/integer-vector-search",
+      "summary": "作者用 16 位整数存储向量，用整数运算计算相似度，同分时按记录 ID 排序。在 200 次合成查询中，使用完整量化范围后，前十名成员与双精度对照一致，但有 10 次查询的内部顺序略有变化。",
+      "source": "prabhatkr 在 Hugging Face 发表的实验教程，北京时间 2026-12-17 12:44 发布。2026-12-17 核验并归档。",
+      "highlight": "验证检索系统时，可以把候选集合是否相同和排序是否相同拆成两个指标，尤其要检查截断位置附近的并列结果。",
+      "tags": [
+        "Vector Search",
+        "Quantization",
+        "Reproducibility"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 8,
+      "time": "2026-12-17",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "Adaption 用智能体生成检查清单，筛选后训练样本",
+      "url": "https://huggingface.co/blog/adaptionlabs/automated-data-quality-control-agentic-checklist",
+      "summary": "团队从过去的训练记录中提取各领域的质量要求，再让智能体把要求写成逐项可答“是”或“否”的检查题。四组测试中，每组都用一万条样本训练，以原始模型为对手，清单筛选组的胜率比随机取样组相对提高了 9.4% 至 13.2%。",
+      "source": "Adaption 团队在 Hugging Face 发表的实验报告，北京时间 2026-12-17 05:08 发布。2026-12-17 核验并归档。",
+      "highlight": "复现实验时可以固定样本量和评测对手，抽查被剔除的难例，看看清单是否误删了有效数据。",
+      "tags": [
+        "Data Quality",
+        "Post-Training",
+        "Evaluation"
+      ],
+      "topic": [
+        "post-training",
+        "agent"
+      ],
+      "id": 9,
+      "time": "2026-12-17",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "ANEMLL 实测 iPhone 长文本生成，切换计算单元能快多少？",
+      "url": "https://huggingface.co/blog/anemll/why-iphone-llms-need-the-neural-engine",
+      "summary": "团队在搭载 A20 Pro 的 iPhone 上运行 Qwen4-35B-A3B，短回答先由 GPU 处理共享专家，长回答再把这部分计算转给神经网络引擎。在一次生成 2,000 个词元的测试中，耗时从共享专家始终留在 GPU 上的约 134 秒降到约 74 秒。",
+      "source": "ANEMLL 团队在 Hugging Face 发表的设备实测，北京时间 2026-12-17 06:02 发布。2026-12-17 核验并归档。",
+      "highlight": "短回复的速度很难代表持续生成的体验。按时间记录每秒生成量，可以看出性能从第几秒开始变化。",
+      "tags": [
+        "On-Device AI",
+        "Mixture of Experts",
+        "Inference Performance"
+      ],
+      "id": 10,
+      "time": "2026-12-17",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "StreamDuo 让视频助手既能回忆过去，也能看清眼前细节",
+      "url": "https://arxiv.org/abs/2612.26075",
+      "summary": "研究者发现，保留更多历史画面有利于回忆，却可能干扰模型辨认当前帧。StreamDuo 让两个教师模型分别依据历史片段的文字摘要和近期原始画面作答，再把两者的反馈蒸馏给同一个学生模型。在 OVO-Bench 和 StreamingBench 上，学生模型的得分超过了论文中仅看近期画面或使用历史记忆的对照模型。",
+      "source": "作者论文 arXiv:2612.26075，首版提交于 2026-12-16（UTC），Hugging Face 2026-12-17 论文日榜收录。2026-12-17 核验并归档。",
+      "highlight": "评估长视频助手时，可把上一场景的回忆题和当前画面的细节题分开测，看扩大历史窗口是否顾此失彼。",
+      "tags": [
+        "Video Understanding",
+        "Streaming Memory",
+        "Self-Distillation"
+      ],
+      "topic": [
+        "post-training",
+        "memory"
+      ],
+      "id": 11,
+      "time": "2026-12-17",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "分析四万多轮对话，模型能预判用户接下来会追问哪一句吗？",
+      "url": "https://arxiv.org/abs/2612.11568",
+      "summary": "研究者用 40,375 轮真实对话中的后续回复，判断用户追问了上条回答的哪部分。近半数轮次里，用户追问的是回答中较早出现的内容，所有受测模型在这些轮次中一次猜中关注点的比例都低于 46%。在限制每轮可读内容的实验中，把准确预测的关注点提前，可以减少完成任务所需的对话轮次。",
+      "source": "作者论文 arXiv:2612.11568，首版提交于 2026-12-07（UTC），Hugging Face 2026-12-17 论文日榜收录。2026-12-17 核验并归档。",
+      "highlight": "用户接着追问哪句话，提供了比回答长短更具体的线索，可用来检验个性化助手如何安排信息顺序。",
+      "tags": [
+        "Human-AI Interaction",
+        "Personalization",
+        "Dialogue Evaluation"
+      ],
+      "topic": [
+        "memory"
+      ],
+      "id": 12,
+      "time": "2026-12-17",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Toy Challenge 用 107 道玩具互动题区分视觉识别与主动探索",
+      "url": "https://arxiv.org/abs/2612.26079",
+      "summary": "模型只能看画面和操作结果，题目依次考查感知、动作控制、探索隐藏状态和归纳规则。十个受测模型中有六个在规则归纳任务上的得分低于 15%，增加推理预算对识别和控制的帮助大于对主动探索的帮助。",
+      "source": "作者论文 arXiv:2612.26079，首版提交于 2026-12-16（UTC），Hugging Face 2026-12-17 论文日榜收录。2026-12-17 核验并归档。",
+      "highlight": "对游戏或界面智能体，可以给它一个只有动手后才会显现的规则，再测它能否通过反馈学会操作。",
+      "tags": [
+        "Visual Agents",
+        "Interactive Evaluation",
+        "Exploration"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 13,
+      "time": "2026-12-17",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "PPVQ 用图像重建误差训练整个视觉码本",
+      "url": "https://arxiv.org/abs/2612.21769",
+      "summary": "视觉分词器会把图像特征映射到一组离散编码。PPVQ 按特征距离给每个编码分配重建梯度，让能减少误差的编码靠近该特征。在 ImageNet 的 256×256 图像上，与生成器联合训练时，该方法的生成质量指标 gFID 比 IBQ 低 18% 至 30%。",
+      "source": "作者论文 arXiv:2612.21769，首版提交于 2026-12-14（UTC），Hugging Face 2026-12-17 论文日榜收录。2026-12-17 核验并归档。",
+      "highlight": "论文分别检验了原图重建和新图生成，便于判断更换分词器后两种质量是否一起改善。",
+      "tags": [
+        "Vector Quantization",
+        "Image Generation",
+        "Visual Tokenizers"
+      ],
+      "id": 14,
+      "time": "2026-12-17",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "循环语言模型多算一轮，会改变下一个词元的选择吗？",
+      "url": "https://arxiv.org/abs/2612.25599",
+      "summary": "研究者逐轮读取开放权重模型的预测，发现受测模型在 42% 至 68% 的生成词元上保留原有首选并提高其概率，只有 3% 至 22% 更换首选。在计算预算相同的推理实验中，延长外显推理过程带来的准确率提升大于增加内部循环次数。",
+      "source": "作者论文 arXiv:2612.25599，首版提交于 2026-12-15（UTC），Hugging Face 2026-12-17 论文日榜收录。2026-12-17 核验并归档。",
+      "highlight": "这项实验给出了可分别测量的两个量，即模型改选答案的频率，以及它对原先选择增加了多少信心。",
+      "tags": [
+        "Looped Language Models",
+        "Test-Time Compute",
+        "Interpretability"
+      ],
+      "id": 15,
+      "time": "2026-12-17",
+      "stars": null
+    }
+  ]
+}
