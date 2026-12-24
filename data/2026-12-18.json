@@ -1,0 +1,270 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "GPT-Live-1.2 可以在说话时持续看视频，跟随镜头中的变化",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "summary": "新模型把全双工语音扩展到实时视频。用户可打开手机摄像头或共享屏幕，在组装家具等任务中一边操作一边追问，开发者也可通过 API 构建音视频助手。",
+      "source": "OpenAI 官方公告订阅源，北京时间 2026-12-18 16:00 发布。2026-12-24 核验，归档至 2026-12-18 日报。",
+      "highlight": "测试实时助手时，可以在它讲解到一半改变物品位置，观察下一句是否跟得上现场。",
+      "tags": [
+        "Live Video",
+        "Full-Duplex Audio",
+        "Multimodal Assistants"
+      ],
+      "time": "2026-12-18",
+      "stars": null,
+      "id": 1
+    },
+    {
+      "category": "news",
+      "title": "Google 公开 Green Light 如何利用路口停车规律调整红绿灯",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+      "summary": "项目用 Google 地图中的行驶趋势估算车流和停车模式，再把配时建议交给城市交通工程师。Google 表示，参与项目的路口调整后，停车次数最多可减少 30%，路口排放量最多可降低 10%。",
+      "source": "Google Research 工程师访谈，北京时间 2026-12-18 01:00 发布。2026-12-24 核验，归档至 2026-12-18 日报。",
+      "highlight": "效果有明确的地点和指标范围，适合了解如何把模型建议与路口实际运行数据相互校验。",
+      "tags": [
+        "Traffic Optimization",
+        "Urban Mobility",
+        "Applied AI"
+      ],
+      "time": "2026-12-18",
+      "stars": null,
+      "id": 2
+    },
+    {
+      "category": "news",
+      "title": "IBM Granite Switch 4.1.2 用轻量适配器分派企业助手的请求",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "summary": "IBM 展示了 AskIBM 怎样根据搜索结果决定直接作答，还是把问题转交给专门的智能体。路由适配器和快捷操作适配器共享提示缓存，同一段对话只需处理一次。",
+      "source": "IBM Granite 团队的版本说明，北京时间 2026-12-18 01:52 发布。2026-12-24 核验，归档至 2026-12-18 日报。",
+      "highlight": "当搜索机器人把大量时间花在决定下一步时，可以单独测量路由调用的延迟与分派质量。",
+      "tags": [
+        "Intent Routing",
+        "Model Adapters",
+        "Enterprise Search"
+      ],
+      "topic": [
+        "agent",
+        "rag"
+      ],
+      "time": "2026-12-18",
+      "stars": null,
+      "id": 3
+    },
+    {
+      "category": "repo",
+      "title": "Open WebUI 0.14.2 缩短工作区打开时间，笔记较多时也可更快搜索",
+      "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.2",
+      "summary": "绑定了机器的文件夹可先显示输入框，再在后台查找编程智能体。团队以 250 篇、合计 40 MB 的笔记测试，PostgreSQL 环境打开列表的中位耗时从 486 毫秒降至 110 毫秒。",
+      "source": "Open WebUI 官方 GitHub Releases，北京时间 2026-12-18 09:23 发布。2026-12-24 核验，归档至 2026-12-18 日报。",
+      "highlight": "本地部署可以分别测量输入框可用、笔记列表打开和搜索完成的时间，定位用户真正等待的环节。",
+      "tags": [
+        "Local AI",
+        "User Interface",
+        "Performance"
+      ],
+      "time": "2026-12-18",
+      "stars": null,
+      "id": 4
+    },
+    {
+      "category": "tool",
+      "title": "OpenAI Python SDK 3.73.0 支持在工具结果中返回音频",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.73.0",
+      "summary": "Responses API 的 Python 接口可以把音频放入工具调用结果，供模型处理。补丁还会在重试上传前检查内容能否重新读取，并在返回前关闭已暂停的异步流读取器。",
+      "source": "OpenAI Python SDK 官方 GitHub Releases，北京时间 2026-12-18 11:37 发布。2026-12-24 核验，归档至 2026-12-18 日报。",
+      "highlight": "语音工具可以把检索到的声音片段交回模型，应用也可以检查流式请求结束时资源是否已释放。",
+      "tags": [
+        "Python SDK",
+        "Audio",
+        "Tool Calling"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "time": "2026-12-18",
+      "stars": null,
+      "id": 5
+    },
+    {
+      "category": "tutorial",
+      "title": "给 Qwen4 编程智能体训练一个适配不同推理档位的 LoRA",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "summary": "Hugging Face 在编程智能体实际使用的工具环境中训练 LoRA，冻结 Qwen4 基础权重。适配器与基础模型在高推理档位的 SWE-bench Pro Hard 解题率同为 69.3%，适配器在该档位每次成功解题的输出 token 比基础模型低档位少 21%。",
+      "source": "Hugging Face 官方训练报告，北京时间 2026-12-18 08:00 发布。2026-12-24 核验，归档至 2026-12-18 日报。",
+      "highlight": "文章拆开了推理档位、解题率和每次成功的成本，便于检查缩短输出是否真的节省了解题预算。",
+      "tags": [
+        "LoRA",
+        "GRPO",
+        "Coding Agents"
+      ],
+      "topic": [
+        "post-training",
+        "agent"
+      ],
+      "time": "2026-12-18",
+      "stars": null,
+      "id": 6
+    },
+    {
+      "category": "tutorial",
+      "title": "Allen AI 解释怎样在 vLLM 中接入 Molmo 3 的指点与分割输出",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "summary": "Molmo 3 能逐级定位图像中的点，还能通过专门的分割头输出掩码。教程跟踪了这些信息如何穿过 vLLM 的生成流程，以及后处理如何把位置和掩码映射回原图。",
+      "source": "Allen AI 模型团队的工程教程，北京时间 2026-12-18 03:24 发布。2026-12-24 核验，归档至 2026-12-18 日报。",
+      "highlight": "部署视觉模型时，这个案例展示了如何核对坐标和掩码的尺寸，避免文本生成正常而定位结果偏移。",
+      "tags": [
+        "Vision-Language Models",
+        "Segmentation",
+        "vLLM"
+      ],
+      "time": "2026-12-18",
+      "stars": null,
+      "id": 7
+    },
+    {
+      "category": "tutorial",
+      "title": "NVIDIA 用同一批阿拉伯语音频检验转写提示词的影响",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "summary": "作者只改变转写指令，对照同一批语音的输出。在包含 6,189 段录音的 SADA 测试集上，阿拉伯语指令对应的词错误率相对降低了 19.9%，后续实验显示指令语言和措辞都起作用。",
+      "source": "NVIDIA 团队的语音识别实测，北京时间 2026-12-18 13:00 发布。2026-12-24 核验，归档至 2026-12-18 日报。",
+      "highlight": "复现时可以固定录音、解码设置和文本归一化方法，再判断差异来自提示词还是评分流程。",
+      "tags": [
+        "Speech Recognition",
+        "Arabic",
+        "Prompt Evaluation"
+      ],
+      "time": "2026-12-18",
+      "stars": null,
+      "id": 8
+    },
+    {
+      "category": "repo",
+      "title": "ARC-AGI-3D 让智能体从抽象目标出发，在模拟场景中完成任务",
+      "url": "https://github.com/Tulirous/ARC-AGI-3D",
+      "summary": "研究把 48 项三维任务分别写成具体指令和抽象指令，共 96 种变体，同一任务的起点和完成条件保持一致。在高层控制测试中，成绩最好的智能体完成 44 种变体，人类参与者的总体完成率为 88.1%。",
+      "source": "作者项目仓库及论文 arXiv:2612.28817，首版于 2026-12-17（UTC）提交，入选 2026-12-18 Hugging Face Daily Papers。2026-12-24 核验，归档至 2026-12-18 日报。",
+      "highlight": "同场景切换指令粒度，有助于区分智能体究竟卡在理解目标、探索环境，还是执行动作。",
+      "tags": [
+        "Embodied Agents",
+        "Task Planning",
+        "Evaluation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "time": "2026-12-18",
+      "stars": null,
+      "id": 9
+    },
+    {
+      "category": "paper",
+      "title": "StereoGraft 利用视频生成中途的深度估计补出另一只眼的画面",
+      "url": "https://arxiv.org/abs/2612.29130v1",
+      "summary": "作者观察到，画面细节尚未成形时，中间预测的深度已经趋于稳定。方法据此从正在生成的左眼画面分出右眼视角，更新两侧共有的表面，并为只在右侧露出的区域补全内容。",
+      "source": "作者论文 arXiv:2612.29130，首版于 2026-12-17（UTC）提交，入选 2026-12-18 Hugging Face Daily Papers。2026-12-24 核验，归档至 2026-12-18 日报。",
+      "highlight": "可以分别检查左右眼都看得到的边缘和只在一侧出现的物体，定位立体视频中不同来源的瑕疵。",
+      "tags": [
+        "Stereoscopic Video",
+        "Depth Estimation",
+        "Video Generation"
+      ],
+      "time": "2026-12-18",
+      "stars": null,
+      "id": 10
+    },
+    {
+      "category": "paper",
+      "title": "UE-Edit 用虚幻引擎生成有精确对照的视频编辑训练对",
+      "url": "https://arxiv.org/abs/2612.21694",
+      "summary": "研究人员在引擎中只修改指令指定的场景属性，保留其他物体和拍摄设置，生成源视频、指令和目标视频。数据集包含 41 个场景、42 类编辑操作，共 410,445 组三元组。",
+      "source": "作者论文 arXiv:2612.21694，首版于 2026-12-14（UTC）提交，入选 2026-12-18 Hugging Face Daily Papers。2026-12-24 核验，归档至 2026-12-18 日报。",
+      "highlight": "这类成对样本可以直接检验模型是否在完成指定修改时，顺带改变了无关区域。",
+      "tags": [
+        "Video Editing",
+        "Training Data",
+        "Unreal Engine"
+      ],
+      "time": "2026-12-18",
+      "stars": null,
+      "id": 11
+    },
+    {
+      "category": "paper",
+      "title": "REINFORCE-K 让异步强化学习在采样模型落后时仍能稳定更新",
+      "url": "https://arxiv.org/abs/2612.27713v1",
+      "summary": "不同批次的轨迹可能由较旧的模型权重产生，推理和训练实现也可能给同一 token 分配不同概率。作者保留重要性采样，另加一项 KL 惩罚来约束训练模型与采样时记录的概率，并在长程工具调用和推理任务中检验稳定性。",
+      "source": "作者论文 arXiv:2612.27713，首版于 2026-12-17（UTC）提交，入选 2026-12-18 Hugging Face Daily Papers。2026-12-24 核验，归档至 2026-12-18 日报。",
+      "highlight": "异步训练出问题时，轨迹生成时记录的概率可以帮助区分权重延迟与数值实现造成的偏差。",
+      "tags": [
+        "Asynchronous RL",
+        "Importance Sampling",
+        "Tool Use"
+      ],
+      "topic": [
+        "post-training",
+        "agent"
+      ],
+      "time": "2026-12-18",
+      "stars": null,
+      "id": 12
+    },
+    {
+      "category": "repo",
+      "title": "Cirrus-Search 用自己的检索记录为下一轮训练挑选问题",
+      "url": "https://github.com/cirrus-agents/cirrus-search",
+      "summary": "研究团队以 6.45 亿份文档构建本地搜索环境，先筛出难度合适的问题做监督微调，再用更难的问题训练多步检索。后续强化学习同时看最终答案覆盖了哪些事实，以及压缩上下文后是否保留了已经找到的依据。",
+      "source": "作者项目仓库及论文 arXiv:2612.28290，首版于 2026-12-17（UTC）提交，入选 2026-12-18 Hugging Face Daily Papers。2026-12-24 核验，归档至 2026-12-18 日报。",
+      "highlight": "评估长程搜索时，可以同时记录找到过的证据和最后留下的证据，检查问题出在检索还是压缩。",
+      "tags": [
+        "Search Agents",
+        "Retrieval",
+        "Reinforcement Learning"
+      ],
+      "topic": [
+        "rag",
+        "agent",
+        "post-training"
+      ],
+      "time": "2026-12-18",
+      "stars": null,
+      "id": 13
+    },
+    {
+      "category": "paper",
+      "title": "FaithProfile-Bench 检查推荐系统的用户画像是否忠实反映兴趣变化",
+      "url": "https://arxiv.org/abs/2612.28814v1",
+      "summary": "作者把十个语言模型生成的 1,021 份画像与原始交互逐条对照，分别标注描述错误和时间关系失真。研究还把用户历史倒序，观察画像中有关兴趣先后变化的判断是否随之改变。",
+      "source": "作者论文 arXiv:2612.28814，首版于 2026-12-17（UTC）提交，入选 2026-12-18 Hugging Face Daily Papers。2026-12-24 核验，归档至 2026-12-18 日报。",
+      "highlight": "时间倒序实验可用来区分模型是否真的读懂偏好变化，还是只抓到了反复出现的关键词。",
+      "tags": [
+        "User Profiles",
+        "Personalization",
+        "Evaluation"
+      ],
+      "topic": [
+        "memory"
+      ],
+      "time": "2026-12-18",
+      "stars": null,
+      "id": 14
+    },
+    {
+      "category": "paper",
+      "title": "SceneCompiler 只重建回答空间问题所需的局部场景",
+      "url": "https://arxiv.org/abs/2612.26210v1",
+      "summary": "方法先按问题从单目视频中挑选相关帧，把目标物体及其周边编成可执行的简化三维场景。再选择能看清所问关系的角度渲染，在两个视频空间问答基准上，作者报告推理成本约为直接视频问答的三分之一。",
+      "source": "作者论文 arXiv:2612.26210，首版于 2026-12-16（UTC）提交，入选 2026-12-18 Hugging Face Daily Papers。2026-12-24 核验，归档至 2026-12-18 日报。",
+      "highlight": "面对长视频中的相对位置问题，可以检查答案需要哪些视角，再衡量额外帧是否值得送入模型。",
+      "tags": [
+        "Spatial Reasoning",
+        "Video QA",
+        "3D Reconstruction"
+      ],
+      "time": "2026-12-18",
+      "stars": null,
+      "id": 15
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "category": "tutorial",
+      "title": "980 多次本地编码实验比较了智能体究竟需要多少工具",
+      "url": "https://huggingface.co/blog/nikkikaelar/how-much-harness-does-a-local-model-actually-need",
+      "summary": "作者在一张 RTX 5090 上比较了六个开放权重模型家族和三套运行环境。在 6K 上下文限制的长任务中，Qwen4-35B-A3B 看到实时上下文占用量后，任务完成率从对照组的 83.3% 提升到 100%。实验中，模型没有主动改写聊天记录。",
+      "source": "nikkikaelar 在 Hugging Face 发布的作者文章，发布时间为北京时间 2026-12-20 15:59。2026-12-24 核验，归档至 2026-12-20 日报。",
+      "highlight": "研究公开了运行记录，可以分别核对模型能力、工具设计和计算预算对完成率的影响。",
+      "time": "2026-12-20",
+      "stars": null,
+      "tags": [
+        "Local Agents",
+        "Context Management",
+        "Agent Evaluation"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "repo",
+      "title": "Skyfall 将 Mac 窗口理解与下一步操作规划放在本机",
+      "url": "https://github.com/PycKamil/skyfall",
+      "summary": "这个 Swift 菜单栏助手读取前台窗口的辅助功能树，并用本机模型选择界面元素。遇到树中没有的控件再用视觉定位，默认以预览模式展示动作，执行键鼠操作需要单独打开。",
+      "source": "GitHub 仓库于北京时间 2026-12-20 06:45 创建。项目说明取自作者当日的提交 afc94cdb。2026-12-24 核验，归档至 2026-12-20 日报。",
+      "highlight": "预览模式便于核对元素选错发生在界面读取、视觉定位还是动作选择阶段。",
+      "time": "2026-12-20",
+      "stars": null,
+      "tags": [
+        "Computer Use",
+        "On-Device Inference",
+        "Accessibility"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "news",
+      "title": "NusaStack 发布七个印尼语领域模型的 Apple Silicon 四位量化版",
+      "url": "https://huggingface.co/blog/ridloabelian/nusastack-qwen3-8b-mlx-4bit",
+      "summary": "作者将领域 LoRA 先合并到 BF16 的 Qwen3-8B，再按 64 个权重一组转换成 MLX 四位格式。七个版本包含教育、工具使用等方向，发布者的运行验证中峰值内存约为 4.7 GB。",
+      "source": "ridloabelian 在 Hugging Face 发布的作者文章，发布时间为北京时间 2026-12-20 11:10。2026-12-24 核验，归档至 2026-12-20 日报。",
+      "highlight": "每个仓库配有聊天模板、校验和和试运行记录，便于检查转换后的模型是否按预期加载。",
+      "time": "2026-12-20",
+      "stars": null,
+      "tags": [
+        "LoRA",
+        "MLX",
+        "Multilingual Models"
+      ],
+      "topic": [
+        "post-training"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "tutorial",
+      "title": "机器人竞赛复盘，两次总分相近，为什么有 41 项任务结果不同？",
+      "url": "https://huggingface.co/blog/rusrakhimov/top-5-of-142-physical-ai-competition",
+      "summary": "Team T 用同一个模型在模拟器及真机上执行操作，最终在真机环节并列第一，结合隐藏仿真成绩后总排名第五。复跑同一个模型时，两次总分为 0.483 和 0.494，但 210 个任务中有 41 个从成功变为失败或反过来。",
+      "source": "rusrakhimov 在 Hugging Face 发布的作者文章，发布时间为北京时间 2026-12-20 23:20。2026-12-24 核验，归档至 2026-12-20 日报。",
+      "highlight": "只比较总分会掩盖失败模式变化，逐任务对照和回放能帮助判断新的动作策略是否更可靠。",
+      "time": "2026-12-20",
+      "stars": null,
+      "tags": [
+        "Robot Learning",
+        "Evaluation Variance",
+        "Sim-to-Real"
+      ],
+      "topic": [
+        "post-training"
+      ]
+    },
+    {
+      "id": 5,
+      "category": "repo",
+      "title": "Memoria 用 Git 保存可由多个智能体维护的个人知识图谱",
+      "url": "https://github.com/DecapodLabs/memoria",
+      "summary": "使用者可以交给智能体一段对话、一篇文章或一个观察，由它保存、分类并关联到已有笔记。项目以 Git 仓库保存资料，换模型或设备时仍可使用同一份记录。",
+      "source": "GitHub 仓库于北京时间 2026-12-20 04:24 创建。项目说明取自作者当日的提交 1da651d5。2026-12-24 核验，归档至 2026-12-20 日报。",
+      "highlight": "记忆以用户自己管理的文件存在，检索答案时可以回查来源，并查看记录是何时变更的。",
+      "time": "2026-12-20",
+      "stars": null,
+      "tags": [
+        "Knowledge Graph",
+        "Agent Memory",
+        "Git"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ]
+    },
+    {
+      "id": 6,
+      "category": "repo",
+      "title": "MeRiTA 在 ComfyUI 中把四视图角色和动作视频转换为带骨骼的 GLB",
+      "url": "https://github.com/Burgstall-labs/ComfyUI-MeRiTA",
+      "summary": "项目将角色网格、纹理和骨架的生成与动画制作拆成独立工作流。第一次建立角色后，后续视频可以复用角色目录，只重新提取并映射动作。",
+      "source": "GitHub 仓库于北京时间 2026-12-20 23:21 创建。项目说明取自作者当日的提交 8833d065。2026-12-24 核验，归档至 2026-12-20 日报。",
+      "highlight": "需要生成多条动作时，可单独检查角色资产与动作映射，节省重复生成网格的时间。",
+      "time": "2026-12-20",
+      "stars": null,
+      "tags": [
+        "Character Animation",
+        "Motion Retargeting",
+        "ComfyUI"
+      ]
+    },
+    {
+      "id": 7,
+      "category": "tutorial",
+      "title": "把梵语音类规则写成可被智能体调用的确定性工具",
+      "url": "https://huggingface.co/blog/prabhatkr/maheshvara-sutras-as-data",
+      "summary": "作者将十四行音位表编码成 43 项数据，再用一条派生规则从起点和标记计算对应音类。教程给出类似 MCP 的工具定义、逐步推导和重复符号等边界案例。",
+      "source": "prabhatkr 在 Hugging Face 发布的作者文章，发布时间为北京时间 2026-12-20 09:39。2026-12-24 核验，归档至 2026-12-20 日报。",
+      "highlight": "对于答案由明确规则决定的问题，可以让工具负责精确计算，模型负责解释查询和结果。",
+      "time": "2026-12-20",
+      "stars": null,
+      "tags": [
+        "Tool Calling",
+        "Rule-Based Systems",
+        "Computational Linguistics"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 8,
+      "category": "tool",
+      "title": "OpenCode 2.6.6 支持从远程服务加载独立的界面插件",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6",
+      "summary": "实验性图形插件现在可以在 Web 端及连接远程服务的桌面端使用。插件发现、配置和重新连接随服务分别管理，客户端可根据版本跳过重复下载。",
+      "source": "anomalyco/opencode 的 GitHub v2.6.6 版本说明，北京时间 2026-12-20 15:28 发布。2026-12-24 核验，归档至 2026-12-20 日报。",
+      "highlight": "同一桌面连接多个开发环境时，可以逐个检查各自加载了哪些插件。",
+      "time": "2026-12-20",
+      "stars": null,
+      "tags": [
+        "Coding Agents",
+        "Remote Development",
+        "GUI Plugins"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 9,
+      "category": "tutorial",
+      "title": "用真实峰值流量和延迟目标估算自建推理的三年成本",
+      "url": "https://huggingface.co/blog/RightNowAI/buy-gpus-or-pay-per-token",
+      "summary": "作者将按词元付费的账单与按整卡阶梯增长的自建成本并列计算，纳入机器、托管、电力和工程时间。所需卡数来自业务峰值吞吐、满足延迟要求时的实测单卡吞吐及备用卡数。",
+      "source": "RightNowAI 在 Hugging Face 发布的作者文章，发布时间为北京时间 2026-12-20 00:49。2026-12-24 核验，归档至 2026-12-20 日报。",
+      "highlight": "将平均利用率与峰值分开填写，有助于发现一段很短的流量高峰是否决定了整批硬件规模。",
+      "time": "2026-12-20",
+      "stars": null,
+      "tags": [
+        "Inference Serving",
+        "Capacity Planning",
+        "Cost Modeling"
+      ]
+    },
+    {
+      "id": 10,
+      "category": "repo",
+      "title": "Imprint GLSL 给生成的产品视频逐帧贴上同一份包装文字",
+      "url": "https://github.com/gokayfem/imprint-glsl",
+      "summary": "项目先生成无字产品镜头，再通过运动跟踪和着色器将设计好的标签投影回移动表面。五个示例提供原始画面、掩码、参考图、运动轨迹和渲染结果，还能逐帧切换对照。",
+      "source": "GitHub 仓库于北京时间 2026-12-20 02:44 创建。项目说明取自作者当日的提交 4d7ddd14。2026-12-24 核验，归档至 2026-12-20 日报。",
+      "highlight": "品牌标签或细小字样必须保持一致时，固定文字图稿可以让生成阶段专注于光影和运动。",
+      "time": "2026-12-20",
+      "stars": null,
+      "tags": [
+        "Generated Video",
+        "Surface Tracking",
+        "Compositing"
+      ]
+    },
+    {
+      "id": 11,
+      "category": "tool",
+      "title": "Hermes Agent 支持定时任务错峰启动，并合并处理 webhook 事件",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
+      "summary": "1.0.8 允许定时作业选择错开开始时间，webhook 可把不同事件排入队列并交给同一次运行。新版也支持通过 shell 钩子唤醒空闲会话，并改进压缩对话的恢复速度。",
+      "source": "NousResearch/hermes-agent 的 GitHub v1.0.8 版本说明，北京时间 2026-12-20 16:07 发布。2026-12-24 核验，归档至 2026-12-20 日报。",
+      "highlight": "集中触发作业时，可以检查哪些输入应合并、哪些任务可以错开，以削减瞬时负载。",
+      "time": "2026-12-20",
+      "stars": null,
+      "tags": [
+        "Agent Runtime",
+        "Job Scheduling",
+        "Event Handling"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 12,
+      "category": "repo",
+      "title": "Pretrain Index 把预训练技术整理为带关系和出处的可检索条目",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "summary": "当日仓库快照包含 354 条技术说明与 1,450 条有类型的关联，区分依赖、冲突、演变和可配合使用的技术。条目提供论文与代码的差异提示、可调参数以及小规模验证方法，另有 MCP 查询入口。",
+      "source": "GitHub 仓库于北京时间 2026-12-20 05:14 创建。项目说明取自作者当日的提交 eba0034d。2026-12-24 核验，归档至 2026-12-20 日报。",
+      "highlight": "确定一个训练改动后，可以先沿依赖和冲突关系查证据，再安排小实验。",
+      "time": "2026-12-20",
+      "stars": null,
+      "tags": [
+        "Pretraining",
+        "Knowledge Graph",
+        "Technical Retrieval"
+      ],
+      "topic": [
+        "rag"
+      ]
+    },
+    {
+      "id": 13,
+      "category": "tutorial",
+      "title": "Chicken Run 记录了一个 7.11 亿参数扩散模型从随机初始化到场景编辑的过程",
+      "url": "https://huggingface.co/blog/AbstractPhil/lucia-diffusion-ft1",
+      "summary": "作者逐阶段记录了从 256 到 512 再到 768 像素的训练，并展示全量微调后的场景编辑样例。模型可接受结构化场景描述与空间控制，仓库同时公布了各阶段训练记录和使用说明。",
+      "source": "AbstractPhil 在 Hugging Face 发布的作者文章，发布时间为北京时间 2026-12-20 00:05。2026-12-24 核验，归档至 2026-12-20 日报。",
+      "highlight": "把分辨率提升、场景条件和编辑微调分阶段记录，能追溯生成结果在哪一步发生变化。",
+      "time": "2026-12-20",
+      "stars": null,
+      "tags": [
+        "Diffusion Transformers",
+        "Image Editing",
+        "Full Fine-Tuning"
+      ],
+      "topic": [
+        "post-training"
+      ]
+    },
+    {
+      "id": 14,
+      "category": "repo",
+      "title": "OpenAI Node SDK 7.80 区分服务端事件流意外中断与调用方主动停止",
+      "url": "https://github.com/openai/openai-node/releases/tag/v7.80.0",
+      "summary": "客户端现在能在 Responses 配置更新中传递工具变更，并在读取错误响应正文期间继续执行请求超时限制。流式接口区分调用方发起的停止与 SSE 读取被打断，减少两类情况共用同一恢复逻辑的需要。",
+      "source": "openai/openai-node 的 GitHub v7.80.0 版本说明，北京时间 2026-12-20 03:55 发布。2026-12-24 核验，归档至 2026-12-20 日报。",
+      "highlight": "开发流式智能体时，可只对意外中断考虑重试，避免用户主动停止后任务又被唤起。",
+      "time": "2026-12-20",
+      "stars": null,
+      "tags": [
+        "Streaming APIs",
+        "Tool Calling",
+        "TypeScript SDK"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 15,
+      "category": "repo",
+      "title": "Oh My Pi 扩展让多轮任务能在等待期间暂停，也能被新输入唤醒",
+      "url": "https://github.com/MiaAI-Lab/omp-persistent-mode",
+      "summary": "扩展在主智能体结束一轮后按条件继续，并可派出多个只读助手独立检查资料。轮数、总运行时间和用户输入都会影响是否继续，等待外部任务时无需反复发起模型调用。",
+      "source": "GitHub 仓库于北京时间 2026-12-20 07:01 创建。项目说明取自作者当日的提交 3be1b793。2026-12-24 核验，归档至 2026-12-20 日报。",
+      "highlight": "长任务可以同时保留独立复核、预算上限和人工打断能力。",
+      "time": "2026-12-20",
+      "stars": null,
+      "tags": [
+        "Multi-Agent Systems",
+        "Task Scheduling",
+        "Agent Runtime"
+      ],
+      "topic": [
+        "agent"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "category": "news",
+      "title": "Google 发布 Gemini Helium，面向高频工具调用与多步任务",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "summary": "Google 将 Helium 接入 Gemini API 和 AI Studio，提供 100 万词元上下文。按 Google 的测试，它在默认思考设置下达到 Hydrogen 的最高智能评测成绩，输出词元减少逾 40%。",
+      "source": "Google 官方模型公告，官方 RSS 的北京时间为 2026-12-19 00:00。2026-12-24 核验，归档至 2026-12-19 日报。",
+      "highlight": "评估高频工作流时，可在相同任务集上同时比较完成率、输出词元数和实际耗时。",
+      "time": "2026-12-19",
+      "stars": null,
+      "tags": [
+        "Multimodal Models",
+        "Tool Use",
+        "Inference Efficiency"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "tutorial",
+      "title": "给 Qwen4 接入 DeepSeek 的词组表，两组对照改变了实验结论",
+      "url": "https://huggingface.co/blog/Vardaan97/qwen4-reads-deepseek-engram",
+      "summary": "作者冻结两个模型，在不同分词器之间建立映射，再训练小型读取模块。在预注册验证中，正确表地址比打乱地址的困惑度低 0.53%，但只读取 Qwen4 隐藏状态的等参数模块又比读取外部表低 2.75%。",
+      "source": "Vardaan97 在 Hugging Face 发布的作者文章，发布时间为北京时间 2026-12-19 10:04。2026-12-24 核验，归档至 2026-12-19 日报。",
+      "highlight": "两种对照分别检验外部信息是否有用，以及同等参数量是否有更有效的用法。",
+      "time": "2026-12-19",
+      "stars": null,
+      "tags": [
+        "Model Adaptation",
+        "Ablation Study",
+        "Language Modeling"
+      ],
+      "topic": [
+        "post-training"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "repo",
+      "title": "OpenAI Agents SDK 0.28 为 Python 智能体加入带类型的 A2A 客户端",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+      "summary": "开发者可以通过可选客户端向其他智能体发送请求，并按智能体分别配置本地 MCP 工具的审批。新版还为流式运行标出模型失败与护栏失败，以便调用方选择相应的恢复方式。",
+      "source": "openai/openai-agents-python 的 GitHub v0.28.0 版本说明，北京时间 2026-12-19 01:02 发布。2026-12-24 核验，归档至 2026-12-19 日报。",
+      "highlight": "开发跨智能体流程时，能在接口处检查请求类型，并从事件中读出中断原因。",
+      "time": "2026-12-19",
+      "stars": null,
+      "tags": [
+        "Agent SDK",
+        "Agent Communication",
+        "Tool Calling"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "repo",
+      "title": "Supervision 修复切片推理中关键点偏移和 mAP 阈值边界",
+      "url": "https://github.com/roboflow/supervision/releases/tag/0.34.1",
+      "summary": "InferenceSlicer 会把每块图像上的关键点与旋转框一并转换为全图坐标。计算平均精度时，交并比恰好达到阈值的预测也计为匹配，与 pycocotools 的处理一致。",
+      "source": "roboflow/supervision 的 GitHub 0.34.1 版本说明，北京时间 2026-12-19 04:23 发布。2026-12-24 核验，归档至 2026-12-19 日报。",
+      "highlight": "把目标放在非原点切片、再构造恰好命中阈值的样本，可以直接验证两个常见评测误差。",
+      "time": "2026-12-19",
+      "stars": null,
+      "tags": [
+        "Object Detection",
+        "Keypoint Estimation",
+        "Evaluation"
+      ]
+    },
+    {
+      "id": 5,
+      "category": "tutorial",
+      "title": "Hyperflare 调整 KV 前缀缓存布局，同一内存池多存 21.8% 的页面",
+      "url": "https://huggingface.co/blog/geudrik/packing-small-kv-prefix-cache-planes-at-256-bytes",
+      "summary": "作者在 NemoChonk-Nano 上把各张量的数据块按 256 字节对齐，只对组合后的磁盘记录做 4 KiB 对齐。实测每个 64 词元页面从 492 KiB 缩至 404 KiB，3.5 GiB 的主机内存池可用槽位由 7,459 个升至 9,084 个。",
+      "source": "geudrik 在 Hugging Face 发布的作者文章，发布时间为北京时间 2026-12-19 16:59。2026-12-24 核验，归档至 2026-12-19 日报。",
+      "highlight": "如果重复对话的前缀经常被逐出，可以先检查小张量之间的填充占了多少空间。",
+      "time": "2026-12-19",
+      "stars": null,
+      "tags": [
+        "KV Cache",
+        "Inference Serving",
+        "Memory Layout"
+      ]
+    },
+    {
+      "id": 6,
+      "category": "tool",
+      "title": "Claude Code 正式支持使用 MCP 服务器提供的技能",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "summary": "MCP 服务器现在可以向 Claude Code 提供技能。命令行 JSON 输出也新增 earlier_results 字段，可在后台任务触发后续轮次时保留先前轮次的回答。",
+      "source": "anthropics/claude-code 的 GitHub v2.1.353 版本说明，北京时间 2026-12-19 04:34 发布。2026-12-24 核验，归档至 2026-12-19 日报。",
+      "highlight": "自动化程序可以按轮记录回答，避免把最后一轮误当成整次运行的唯一结果。",
+      "time": "2026-12-19",
+      "stars": null,
+      "tags": [
+        "Coding Agents",
+        "Agent Skills",
+        "MCP"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 7,
+      "category": "tool",
+      "title": "InvokeAI 7.0.1 接入 MiniMax-H3-Image，可用最多 16 张参考图编辑",
+      "url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.1",
+      "summary": "新版可在画布上做图生图、局部重绘和向外扩图。这个蒸馏模型使用六步生成，界面隐藏不适用的引导强度与负面提示设置，已有 H3 视频模型的用户还可以复用文本编码器。",
+      "source": "invoke-ai/InvokeAI 的 GitHub v7.0.1 版本说明，北京时间 2026-12-19 12:06 发布。2026-12-24 核验，归档至 2026-12-19 日报。",
+      "highlight": "把图片模型接入现有工作流时，模型实际支持的控制项和可复用的组件都值得先核对。",
+      "time": "2026-12-19",
+      "stars": null,
+      "tags": [
+        "Image Editing",
+        "Diffusion Models",
+        "Creative Tools"
+      ]
+    },
+    {
+      "id": 8,
+      "category": "repo",
+      "title": "Pydantic AI 可追踪工具输出截断和对话中途的提示变更",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0",
+      "summary": "运行追踪现在记录使用过的能力与工具集，并标明哪些工具结果因长度限制而缩短。受管理提示可以追加变更，给 Pax 会话中途启用插件时也能追加相关说明。",
+      "source": "pydantic/pydantic-ai 的 GitHub v2.83.0 版本说明，北京时间 2026-12-19 21:25 发布。2026-12-24 核验，归档至 2026-12-19 日报。",
+      "highlight": "回查模型遗漏信息的原因时，可以区分工具没有返回内容和框架已经截短结果。",
+      "time": "2026-12-19",
+      "stars": null,
+      "tags": [
+        "Agent Framework",
+        "Tracing",
+        "Context Management"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ]
+    },
+    {
+      "id": 9,
+      "category": "tutorial",
+      "title": "SIAN 用两阶段视觉编码保留桌面局部细节",
+      "url": "https://huggingface.co/blog/OSAILABS/simple-image-attention-network",
+      "summary": "作者将屏幕切成图块，先独立提取局部特征，只重算发生变化的块，再逐帧运行全局注意力。光标或焦点附近可加入原始分辨率的小裁剪，避免小图标在整屏缩小后消失。",
+      "source": "OSAILABS 在 Hugging Face 发布的作者文章，发布时间为北京时间 2026-12-19 04:05。2026-12-24 核验，归档至 2026-12-19 日报。",
+      "highlight": "在界面智能体上测试视觉缓存时，应分别检查静止区域、光标移动和弹窗出现后的结果。",
+      "time": "2026-12-19",
+      "stars": null,
+      "tags": [
+        "Screen Understanding",
+        "Vision Encoders",
+        "GUI Agents"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 10,
+      "category": "repo",
+      "title": "Tressform 把参考图中的风格化头发做成可继续编辑的 Blender 网格",
+      "url": "https://github.com/Lynays/tressform",
+      "summary": "这套智能体技能以连续的薄面四边形组织发束，保留控制网格和细分修改器。作者公开了不同发型与拓扑的示例，并说明现阶段更推荐单视图输入。",
+      "source": "GitHub 仓库于北京时间 2026-12-19 13:42 创建。项目说明取自作者当日的提交 96babfa2。2026-12-24 核验，归档至 2026-12-19 日报。",
+      "highlight": "最终交付是可编辑的 Blender 工程，能继续调整背面轮廓和发束穿插。",
+      "time": "2026-12-19",
+      "stars": null,
+      "tags": [
+        "Blender",
+        "Agent Skills",
+        "Character Modeling"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 11,
+      "category": "tool",
+      "title": "Ollama 为 MLX 后端加入 Mistral 5 的量化导入",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+      "summary": "维护者在 MLX 推理后端增加了 NemoChonk，也就是 Mistral 5 的量化主干导入，并调整了草稿块的生成时机。新版同时增加对 Muse Glimmer 1.5 的支持。",
+      "source": "ollama/ollama 的 GitHub v0.40.25 版本说明，北京时间 2026-12-19 17:09 发布。2026-12-24 核验，归档至 2026-12-19 日报。",
+      "highlight": "本地部署可以先核对模型家族与所用推理后端，减少下载后才发现格式不兼容的情况。",
+      "time": "2026-12-19",
+      "stars": null,
+      "tags": [
+        "Local Inference",
+        "MLX",
+        "Quantization"
+      ]
+    },
+    {
+      "id": 12,
+      "category": "repo",
+      "title": "MCP Python SDK 2.4 引入技能扩展与客户端中间件",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+      "summary": "开发者可以从磁盘或程序定义提供技能，并由客户端核对下载文件的大小和摘要。新开放的扩展接口和中间件也允许客户端在调用发出前检查、修改或拒绝请求，技能支持仍标为暂定。",
+      "source": "modelcontextprotocol/python-sdk 的 GitHub v2.4.0 版本说明，北京时间 2026-12-19 07:33 发布。2026-12-24 核验，归档至 2026-12-19 日报。",
+      "highlight": "现有 MCP 服务可以先单独试验技能发现与调用策略，再决定是否把扩展用在生产流程。",
+      "time": "2026-12-19",
+      "stars": null,
+      "tags": [
+        "MCP",
+        "Agent Skills",
+        "Python SDK"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 13,
+      "category": "tool",
+      "title": "LocalAI 5.3 让用户在消息应用里启动智能体作业并处理确认",
+      "url": "https://github.com/mudler/LocalAI/releases/tag/v5.3.0",
+      "summary": "用户可把任务交给已保存的智能体，回答它的追问或批准变更，并可暂停和恢复后台作业。管理界面同时展示每秒生成词元数、GPU 使用率和功耗。",
+      "source": "mudler/LocalAI 的 GitHub v5.3.0 版本说明，北京时间 2026-12-19 07:37 发布。2026-12-24 核验，归档至 2026-12-19 日报。",
+      "highlight": "排查慢任务时，可把作业正在等用户还是等算力，与同一时段的机器指标对照。",
+      "time": "2026-12-19",
+      "stars": null,
+      "tags": [
+        "Local Inference",
+        "Background Agents",
+        "Observability"
+      ],
+      "topic": [
+        "agent"
+      ]
+    },
+    {
+      "id": 14,
+      "category": "tool",
+      "title": "Notype 在 Mac 当前输入框中完成听写和文字整理",
+      "url": "https://github.com/nishant-Tiwari24/notype",
+      "summary": "使用者按住快捷键说话，应用通过配置的 Groq 服务转写并把文字粘贴回当前应用。不同快捷键可分别选择保留原话或整理措辞，也支持从按住说话切换到持续录音。",
+      "source": "GitHub 仓库于北京时间 2026-12-19 18:55 创建。项目说明取自作者当日的提交 da8accad。2026-12-24 核验，归档至 2026-12-19 日报。",
+      "highlight": "给需要精确保留措辞的记录设置独立快捷键，可以减少自动润色带来的返工。",
+      "time": "2026-12-19",
+      "stars": null,
+      "tags": [
+        "Speech Recognition",
+        "Dictation",
+        "macOS"
+      ]
+    },
+    {
+      "id": 15,
+      "category": "news",
+      "title": "GitHub 公布 Copilot 中 Kimi K3 和 MAI-Code-1.1-Flash 的替代型号",
+      "url": "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "summary": "GitHub 的变更记录列出 Kimi K3.1 Pro 与 MAI Code 2 Flash 两个推荐替代项，涉及聊天、代码补全、行内编辑和智能体模式。企业管理员可以在模型策略中核对组织成员是否已经能使用替代型号。",
+      "source": "GitHub 官方更新日志，公告所列当地日期为 2026-12-18，RSS 记录为北京时间 2026-12-19 03:18。2026-12-24 核验，归档至 2026-12-19 日报。",
+      "highlight": "团队可检查固定了旧模型名称的配置，并用各自实际使用的 Copilot 模式验证迁移。",
+      "time": "2026-12-19",
+      "stars": null,
+      "tags": [
+        "GitHub Copilot",
+        "Model Migration",
+        "Developer Tools"
+      ],
+      "topic": [
+        "agent"
+      ]
+    }
+  ]
+}

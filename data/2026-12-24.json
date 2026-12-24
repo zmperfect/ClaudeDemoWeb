@@ -1,0 +1,274 @@
+{
+  "items": [
+    {
+      "category": "tool",
+      "title": "Hermes Agent 1.1 允许一次规划最多 16 个桌面操作",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "summary": "Hermes 可以先规划一组点击和按键，执行完再查看屏幕结果。团队用早期版本在 Linux 上对照测试，三项办公任务的耗时从 191.3 秒降至 159.4 秒。每项任务在每个版本上只跑了一次，节省的时间能否复现还需要更多样本。",
+      "source": "NousResearch/hermes-agent 官方 GitHub Releases，北京时间 2026-12-24 04:36 发布 v1.1.0。2026-12-24 核验并归档。",
+      "highlight": "填写固定表单时可以连续输入，遇到会随选项改变的下一页，先检查界面再继续。",
+      "tags": [
+        "Computer Use",
+        "Desktop Automation",
+        "Hermes Agent"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 1,
+      "time": "2026-12-24",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "See2Work 让智能体交付成品，表现最好的一组也只完整通过 11.7% 的任务",
+      "url": "https://arxiv.org/abs/2612.39200",
+      "summary": "See2Work 收录 9 个职业领域的 120 项任务，要求智能体结合图片、视频和其他材料做出判断并提交可用的成果。研究者测试了 9 种模型与执行框架组合，单项评分标准的通过率为 46.3% 至 68.9%，满足全部标准的任务比例只有 2.5% 至 11.7%。",
+      "source": "论文 arXiv:2612.39200，首版于 2026-12-23（UTC）提交，入选 2026-12-24 Hugging Face Daily Papers。2026-12-24 核验并归档。",
+      "highlight": "验收时同时统计每项要求的达标率和整份成品的通过率，能看出多少成果还需要人工补做。",
+      "tags": [
+        "Visual Agents",
+        "Task Completion",
+        "Evaluation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 2,
+      "time": "2026-12-24",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Amazon Bedrock 为 Claude Fable 5.2 和 Mythos 5.2 开放欧盟区内跨区域推理",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+      "summary": "客户选择欧盟推理配置后，Bedrock 只会把请求分派到欧盟内的 AWS 区域。没有地区限制的工作负载仍可使用全球跨区域推理。Mythos 5.2 的使用资格仍需 Anthropic 审批。",
+      "source": "AWS 官方更新订阅源，北京时间 2026-12-24 00:00 发布。2026-12-24 核验并归档。",
+      "highlight": "部署时要同时核对模型访问资格和请求路由范围，两个条件分别由不同配置决定。",
+      "tags": [
+        "Amazon Bedrock",
+        "Claude",
+        "Inference Routing"
+      ],
+      "id": 3,
+      "time": "2026-12-24",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "ALBUM 从多视角照片中认出物体，再把库里的 3D 模型放回场景",
+      "url": "https://github.com/Inception3D/ALBUM",
+      "summary": "给定多张照片和标出目标的点，ALBUM 先从素材库中挑选匹配的模型，再估计它在同一场景中的位置、旋转和缩放。推理时可以替换素材库，无需重新微调网络。同一场景查询多个物体时，还能复用已经提取的特征。",
+      "source": "作者项目仓库与配套论文 arXiv:2612.39740，首版于 2026-12-23（UTC）提交，入选 2026-12-24 Hugging Face Daily Papers。2026-12-24 核验并归档。",
+      "highlight": "如果椅子放错了，先看系统是否挑对了椅子，再检查朝向和大小，方便区分检索与摆放错误。",
+      "tags": [
+        "3D Reconstruction",
+        "Asset Retrieval",
+        "Scene Layout"
+      ],
+      "id": 4,
+      "time": "2026-12-24",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "ComfyUI 0.50.0 支持 Kandinsky ImageSR 2.0，重划网格更省显存",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
+      "summary": "新版本支持用 Kandinsky ImageSR 2.0 提升图像分辨率，还让部分网格运算可以在 HIP 和 CUDA 两种平台上运行。开发团队同时降低了实体网格重新划分时的显存需求，并修复了部分模型的 LoRA 训练问题。",
+      "source": "Comfy-Org/ComfyUI 官方 GitHub Releases，北京时间 2026-12-24 07:44 发布 v0.50.0。2026-12-24 核验并归档。",
+      "highlight": "升级后可以用同一张低分辨率图片和同一份网格分别回测，记录细节保留情况与峰值显存。",
+      "tags": [
+        "ComfyUI",
+        "Image Super-Resolution",
+        "3D Mesh"
+      ],
+      "id": 5,
+      "time": "2026-12-24",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "MemoraX W1 用专门的模型写记忆，量化压缩对后续问答的影响",
+      "url": "https://arxiv.org/abs/2612.37536",
+      "summary": "研究者在 Qwen3.5-9B 上训练记忆写入模型，把交互历史整理成包含五个字段的可追溯记录。在三个内部监测集上，与优先保证质量的版本相比，精简版写出的有效记忆合计少用 52.1% 的词元，离线问答平均得分下降 3.13 分。",
+      "source": "论文 arXiv:2612.37536，首版于 2026-12-22（UTC）提交，入选 2026-12-24 Hugging Face Daily Papers。2026-12-24 核验并归档。",
+      "highlight": "挑一批必须记住日期、姓名或用户偏好的问题，固定回答模型，就能检查压缩时丢掉了哪些细节。",
+      "tags": [
+        "Long-Term Memory",
+        "Memory Writing",
+        "Reinforcement Learning"
+      ],
+      "topic": [
+        "memory",
+        "post-training"
+      ],
+      "id": 6,
+      "time": "2026-12-24",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "MemAP 把过去的成败记录用于筛选智能体下一步能做的动作",
+      "url": "https://github.com/MemoryAsProgram/MemAP-code",
+      "summary": "MemAP 用固定程序检索相似情境，按历史反馈给候选动作打分，并排除不符合约束的选择。新的执行反馈会更新经验适用的条件。在 WebArena 上，作者报告使用 GPT-4o 和 GPT-5 时的成功率分别为 61.9% 和 68.7%。",
+      "source": "作者项目仓库与配套论文 arXiv:2612.38570，首版于 2026-12-23（UTC）提交，入选 2026-12-24 Hugging Face Daily Papers。2026-12-24 核验并归档。",
+      "highlight": "检查一次失败时，可以分别追踪找到了哪些旧记录，以及哪条约束让某个动作落选。",
+      "tags": [
+        "Agent Memory",
+        "WebArena",
+        "Action Selection"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 7,
+      "time": "2026-12-24",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Agno 3.3.6 能从文档首页建立索引，追读全文时沿用检索时的版本",
+      "url": "https://github.com/agno-agi/agno/releases/tag/v3.3.6",
+      "summary": "DocsKnowledge 可以从站点首页或 llms.txt 导入文档，支持增量刷新和混合搜索。智能体从搜索结果打开整页时，会读取与命中片段对应的已发布版本，避免索引刚更新就读到不同的操作说明。",
+      "source": "agno-agi/agno 官方 GitHub Releases，北京时间 2026-12-24 03:42 发布 v3.3.6。2026-12-24 核验并归档。",
+      "highlight": "在搜索与打开全文之间发布一次文档更新，检查引用片段与全文能否保持一致。",
+      "tags": [
+        "RAG",
+        "Document Indexing",
+        "Hybrid Search"
+      ],
+      "topic": [
+        "rag",
+        "agent"
+      ],
+      "id": 8,
+      "time": "2026-12-24",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Imagining 只用文字对话，训练多模态助手判断何时该开口",
+      "url": "https://arxiv.org/abs/2612.38500",
+      "summary": "训练时，研究者把音视频描述切成连续的文字片段，每段都配上一条回复或保持沉默的标记。他们用 3.6 万段纯文本对话微调 Qwen3-Omni 的语言部分，推理时仍由原有编码器处理真实音视频。在六项评测中的五项上，该方法超过了参与比较的四个开源流式模型。",
+      "source": "论文 arXiv:2612.38500，首版于 2026-12-23（UTC）提交，入选 2026-12-24 Hugging Face Daily Papers。2026-12-24 核验并归档。",
+      "highlight": "让用户在目标物出现前就提出问题，分别统计助手抢答、及时回答和一直沉默的次数。",
+      "tags": [
+        "Streaming Interaction",
+        "Multimodal AI",
+        "Response Timing"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 9,
+      "time": "2026-12-24",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "有道 Confucius4-T3PO 让同传模型学会何时多等几个词",
+      "url": "https://github.com/netease-youdao/Confucius4-T3PO",
+      "summary": "训练时，模型在相同的原文前缀上尝试提前翻译或继续等待，再比较质量和延迟。在 ACL 60/60 英译中测试中，常规设置下每段原文平均为 4.50 个词，译文的 COMET 分数为 86.95。低延迟设置把平均段长缩至 2.82 个词，分数降至 85.65。",
+      "source": "作者项目仓库与配套论文 arXiv:2612.36232，首版于 2026-12-22（UTC）提交，入选 2026-12-24 Hugging Face Daily Papers。2026-12-24 核验并归档。",
+      "highlight": "平均段长反映模型如何切分输入，评估实际字幕体验还要计入网络传输和解码时间。",
+      "tags": [
+        "Simultaneous Translation",
+        "GRPO",
+        "Latency"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 10,
+      "time": "2026-12-24",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "在 JURECA 上用 Unsloth 和 LoRA 跑通一次单卡微调",
+      "url": "https://huggingface.co/blog/kowanietz/jureca-lora-unsloth",
+      "summary": "作者用 Dolly 15k 的小部分样本微调 Qwen3-1.7B，冻结底座权重，只训练秩为 16 的 LoRA 适配器。教程还解释了如何在 Slurm 集群上提交任务，以及怎样把需要备份的项目文件与训练期间的大量临时读写分开。",
+      "source": "Hugging Face 社区作者 kowanietz 的教程，北京时间 2026-12-24 04:26 发布。2026-12-24 核验并归档。",
+      "highlight": "先跑一轮小样本训练，确认适配器能保存、重新加载并用于推理，再扩大实验规模。",
+      "tags": [
+        "LoRA",
+        "Unsloth",
+        "Slurm"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 11,
+      "time": "2026-12-24",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "LiteLLM 1.108.35 修复图片编辑请求重复占用内存的问题",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.35",
+      "summary": "此前开启调用前检查时，图片编辑请求可能在内存里多留一份上传图片。这个长期支持版本修正了重复保留的问题，也修复了启用检查后，Claude Code 的计费请求头可能导致消息接口返回 400 的故障。",
+      "source": "BerriAI/litellm 官方 GitHub Releases，北京时间 2026-12-24 07:07 发布 v1.108.35。2026-12-24 核验并归档。",
+      "highlight": "回归测试可以同时监测大图并发上传时的内存峰值，以及正常消息请求的错误率。",
+      "tags": [
+        "LiteLLM",
+        "AI Gateway",
+        "Memory Usage"
+      ],
+      "id": 12,
+      "time": "2026-12-24",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Sandswap 让智能体在等待模型回复时交还计算资源，保留自己的文件",
+      "url": "https://arxiv.org/abs/2612.29884",
+      "summary": "Sandswap 把智能体的文件系统与执行任务的虚拟机分开，下一次调用工具时再把文件系统接到空闲的虚拟机上。作者在一次裸机 Claude Code 实验中记录到，六次沙箱调用合计增加 8.2 毫秒开销，同一轮模型调用共耗时 54.31 秒。",
+      "source": "论文 arXiv:2612.29884，首版于 2026-12-18（UTC）提交，入选 2026-12-24 Hugging Face Daily Papers。2026-12-24 核验并归档。",
+      "highlight": "8.2 毫秒只统计沙箱层增加的时间。压测时可以把排队、环境准备、工具执行和等待模型分别计时。",
+      "tags": [
+        "Agent Infrastructure",
+        "Sandbox",
+        "Virtualization"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 13,
+      "time": "2026-12-24",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "DMap 让多张照片共享特征，利用密集像素对应关系改进三维重建",
+      "url": "https://arxiv.org/abs/2612.35478",
+      "summary": "DMap 为每张照片提取一次特征，随后在图像对之间进行粗匹配并细化局部位置。它把密集匹配结果直接送入几何优化，省去将关键点拼接成跨图轨迹的步骤。作者在 ETH3D 上报告的相对位姿 AUC@1° 为 88.6%。",
+      "source": "论文 arXiv:2612.35478，首版于 2026-12-21（UTC）提交，入选 2026-12-24 Hugging Face Daily Papers。2026-12-24 核验并归档。",
+      "highlight": "测试低纹理墙面时，可以把相机位姿误差与重建表面的局部错位放在一起看。",
+      "tags": [
+        "3D Vision",
+        "Dense Matching",
+        "Bundle Adjustment"
+      ],
+      "id": 14,
+      "time": "2026-12-24",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "道路数据建模实测，换到新年份和新区域后，提升树还能领先多少？",
+      "url": "https://huggingface.co/blog/lovedata83/glm-vs-gradient-boosting-road-features",
+      "summary": "作者以洛杉矶县 19,250 段道路为样本，用相同的道路特征和暴露量设置，比较梯度提升树与负二项广义线性模型。预测致命事故次数时，提升树在留出的年份和地区上，解释偏差的比例分别高出 1.5 和 1.7 个百分点。数据只含道路与事故记录，没有保险理赔记录。",
+      "source": "Hugging Face 社区作者 lovedata83 的实验记录，北京时间 2026-12-24 07:23 发布。2026-12-24 核验并归档。",
+      "highlight": "按时间和地区分别留出测试集，能看出模型对未来年份与陌生地点的适应能力有何差别。",
+      "tags": [
+        "Gradient Boosting",
+        "Generalized Linear Models",
+        "Model Evaluation"
+      ],
+      "id": 15,
+      "time": "2026-12-24",
+      "stars": null
+    }
+  ]
+}

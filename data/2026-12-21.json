@@ -1,0 +1,277 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "OpenAI 启动 Voyager，首批合作伙伴开始试用 GPT-Ada",
+      "url": "https://openai.com/index/voyager",
+      "summary": "Voyager 向部分企业和研究机构提供早期模型，并让合作方与 OpenAI 团队共同开发面向具体项目的能力。首批示例包括 AMD 探索芯片设计，以及创作者用自然语言指挥三维建模、灯光和动画。",
+      "source": "OpenAI 官方公告订阅源，北京时间 2026-12-21 22:00 发布。2026-12-24 核验，归档至 2026-12-21 日报。",
+      "highlight": "案例标出了合作伙伴和试用范围，可以据此区分已经演示的能力与普通开发者能直接调用的产品。",
+      "tags": [
+        "Frontier Models",
+        "Chip Design",
+        "3D Content"
+      ],
+      "time": "2026-12-21",
+      "stars": null,
+      "id": 1
+    },
+    {
+      "category": "news",
+      "title": "Hebbia 让文档智能体按修订后的合同条款核对财务数字",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "summary": "Hebbia 先用自有模型从合同、修订件和报表中提取相关条文与数字，再让 GPT-6.3 Astra 依照条款完成计算，并附上可以回查的引用。该公司在部分财务分析测试中观察到，取得可核对答案通常从约九步缩短到五步。",
+      "source": "OpenAI 与客户 Hebbia 发布的案例，北京时间 2026-12-21 08:00 发布。2026-12-24 核验，归档至 2026-12-21 日报。",
+      "highlight": "同一术语在不同版本的文件中可能有不同定义，引用原条款和修订件能帮助读者复核计算过程。",
+      "tags": [
+        "Document Analysis",
+        "Retrieval",
+        "Financial Documents"
+      ],
+      "topic": [
+        "rag",
+        "agent"
+      ],
+      "time": "2026-12-21",
+      "stars": null,
+      "id": 2
+    },
+    {
+      "category": "tool",
+      "title": "Qwen Code 0.30.9 为本地智能体预热工作进程，并接入钉钉登录",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+      "summary": "用户可选择提前启动一组备用进程。项目团队测试中，就绪进程接手任务的中位耗时为 13.2 毫秒，冷启动需要 780 毫秒。另一个更新使自建 Web Shell 可以通过钉钉 OAuth 登录。",
+      "source": "Qwen Code 官方 GitHub Releases，北京时间 2026-12-21 02:54 发布。2026-12-24 核验，归档至 2026-12-21 日报。",
+      "highlight": "智能体交互延迟可以分开计量，进程接手任务的时间与模型生成首个 token 的时间代表不同的等待。",
+      "tags": [
+        "Coding Agents",
+        "Process Management",
+        "Web Shell"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "time": "2026-12-21",
+      "stars": null,
+      "id": 3
+    },
+    {
+      "category": "tutorial",
+      "title": "ModelScope 解释 MS-SWIFT 5.0 如何安排多轮智能体强化学习",
+      "url": "https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age",
+      "summary": "作者把环境、多轮采样、评分和模型更新拆成可替换的环节。异步调度器允许每个样本独立推进，已经采集和评分完成的组可以先进入训练，减少整批等待最长轨迹的时间。",
+      "source": "ModelScope 训练框架团队在 Hugging Face 发布的技术说明，北京时间 2026-12-21 16:39 发布。2026-12-24 核验，归档至 2026-12-21 日报。",
+      "highlight": "对于工具响应时间差别很大的任务，可以用这个安排检查瓶颈究竟来自环境、评分器还是模型更新。",
+      "tags": [
+        "RL Training",
+        "Agent Harnesses",
+        "Asynchronous Rollouts"
+      ],
+      "topic": [
+        "post-training",
+        "agent"
+      ],
+      "time": "2026-12-21",
+      "stars": null,
+      "id": 4
+    },
+    {
+      "category": "tutorial",
+      "title": "LeRobot 公开双臂机器人叠 T 恤的采集和评测过程",
+      "url": "https://huggingface.co/blog/lerobot/robot-folding",
+      "summary": "团队使用八套双臂设备，花约 131 小时采集遥操作演示，并对数据质量和训练设置分别做对照。在作者设定的测试条件下，最终策略折叠随机 T 恤的成功率达到 90%。",
+      "source": "Hugging Face LeRobot 团队教程，北京时间 2026-12-21 19:09 发布。2026-12-24 核验，归档至 2026-12-21 日报。",
+      "highlight": "教程记录了哪些示范该舍弃以及策略怎样失败，便于对照成功演示和日常使用的差距。",
+      "tags": [
+        "Robot Learning",
+        "Imitation Learning",
+        "Dataset Quality"
+      ],
+      "time": "2026-12-21",
+      "stars": null,
+      "id": 5
+    },
+    {
+      "category": "tool",
+      "title": "LangChain 1.7.1 将隐私信息检查扩展到修改后的用户消息",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1",
+      "summary": "Python 版的个人信息中间件会检查新增和编辑过的用户消息，并可识别 IPv6 地址。版本还修复了默认追踪策略在模型节点上的应用。",
+      "source": "LangChain 官方 Python 发行说明，北京时间 2026-12-21 14:50 发布。2026-12-24 核验，归档至 2026-12-21 日报。",
+      "highlight": "允许用户编辑历史消息的应用，可以用编辑前后的输入各跑一次流程，检查中间件是否都被调用。",
+      "tags": [
+        "Middleware",
+        "Agent Framework",
+        "Observability"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "time": "2026-12-21",
+      "stars": null,
+      "id": 6
+    },
+    {
+      "category": "tutorial",
+      "title": "多数票已确定时提前结束剩余推理，减少并行采样的尾延迟",
+      "url": "https://huggingface.co/blog/geudrik/cutting-parallel-self-consistency-p90-tail-latency",
+      "summary": "作者在 Helios 中跟踪已完成答案的票数，把剩余候选和平票规则都计入，再决定能否取消仍在运行的请求。对 40 道 MATH-500 题目各采样八次时，第 90 百分位延迟从 5,592 毫秒降到 3,250 毫秒。",
+      "source": "Helios 工程实验作者在 Hugging Face 发布的实测，北京时间 2026-12-21 21:43 发布。2026-12-24 核验，归档至 2026-12-21 日报。",
+      "highlight": "结果给出了具体题量、并行度和延迟分位数，可用于判断类似办法是否适合自己的投票式服务。",
+      "tags": [
+        "Inference Serving",
+        "Self-Consistency",
+        "Tail Latency"
+      ],
+      "time": "2026-12-21",
+      "stars": null,
+      "id": 7
+    },
+    {
+      "category": "paper",
+      "title": "Jina 让两种尺寸的嵌入模型兼顾文本、文档、声音与视频检索",
+      "url": "https://arxiv.org/abs/2612.31221v1",
+      "summary": "团队在视觉、音频编码器中加入 LoRA，并用面向文档的自蒸馏尽量保留既有检索能力。相较各自的上一代，约 9.5 亿参数和 15.6 亿参数模型在五组基准上的平均成绩分别提高 5.3 分和 3.3 分，视频的增幅最大。",
+      "source": "作者论文 arXiv:2612.31221，首版于 2026-12-18（UTC）提交，入选 2026-12-21 Hugging Face Daily Papers。2026-12-24 核验，归档至 2026-12-21 日报。",
+      "highlight": "多模态检索升级时，除比较新增模态的提升，也可以抽查文档检索和多语种文本是否退化。",
+      "tags": [
+        "Multimodal Embeddings",
+        "Retrieval",
+        "Distillation"
+      ],
+      "topic": [
+        "rag",
+        "post-training"
+      ],
+      "time": "2026-12-21",
+      "stars": null,
+      "id": 8
+    },
+    {
+      "category": "repo",
+      "title": "MemHub 保留被替换的旧记忆，让客服能查到当前有效的账户",
+      "url": "https://github.com/shibing624/memhub",
+      "summary": "系统在写入时区分新增和替换，给旧记录建立指向新记录的关联。两周对照实验每组评审了 200 个回访账户，把过期信息误作现状的回复占比由 11.4% 降至 2.3%。",
+      "source": "作者项目仓库及论文 arXiv:2612.30884，首版于 2026-12-18（UTC）提交，入选 2026-12-21 Hugging Face Daily Papers。2026-12-24 核验，归档至 2026-12-21 日报。",
+      "highlight": "用户常用旧编号描述眼前的问题，双向核查原始表述与当前有效记录，可以减轻错用老资料的问题。",
+      "tags": [
+        "Versioned Memory",
+        "Customer Support",
+        "Retrieval"
+      ],
+      "topic": [
+        "memory",
+        "rag"
+      ],
+      "time": "2026-12-21",
+      "stars": null,
+      "id": 9
+    },
+    {
+      "category": "paper",
+      "title": "SOLO 用已有交互记录构造智能体强化学习任务",
+      "url": "https://arxiv.org/abs/2612.31328v1",
+      "summary": "作者把历史轨迹中的某个动作或观察换成貌似合理的替代项，要求当前策略找出这处改动，以答案正误作为奖励。测试中，这种训练较行为克隆更能迁移到同一环境中的新任务，还可用作后续在线强化学习的起点。",
+      "source": "作者论文 arXiv:2612.31328，首版于 2026-12-18（UTC）提交，入选 2026-12-21 Hugging Face Daily Papers。2026-12-24 核验，归档至 2026-12-21 日报。",
+      "highlight": "已有工具操作日志的团队可以先检验，模型是否理解动作与后果的联系，再考虑搭建完整的训练环境。",
+      "tags": [
+        "Offline Trajectories",
+        "On-Policy RL",
+        "Agent Training"
+      ],
+      "topic": [
+        "post-training",
+        "agent"
+      ],
+      "time": "2026-12-21",
+      "stars": null,
+      "id": 10
+    },
+    {
+      "category": "paper",
+      "title": "Delta3R 用固定大小的记忆从连续视频重建三维场景",
+      "url": "https://arxiv.org/abs/2612.31363v1",
+      "summary": "模型一次结合一帧里的所有视觉 token 更新状态，让较近画面的局部匹配与跨帧累积的几何信息共同估计相机位置。作者的分块实现相较逐 token 更新的对照方法，相关模块峰值显存下降约 40%。",
+      "source": "作者论文 arXiv:2612.31363，首版于 2026-12-18（UTC）提交，入选 2026-12-21 Hugging Face Daily Papers。2026-12-24 核验，归档至 2026-12-21 日报。",
+      "highlight": "读取比较数字时应区分单个注意力模块和整套重建系统的显存开销。",
+      "tags": [
+        "Streaming Reconstruction",
+        "Geometry",
+        "Recurrent Memory"
+      ],
+      "time": "2026-12-21",
+      "stars": null,
+      "id": 11
+    },
+    {
+      "category": "paper",
+      "title": "Web2LongTraj 从网页里的真实操作记录提取长程训练轨迹",
+      "url": "https://arxiv.org/abs/2612.29491v1",
+      "summary": "团队筛查 3.17 亿条网页记录，经核对得到 115 万条轨迹。作者再拉长任务中前提与后续步骤之间的距离，或通过共享的文件等产物拼接多个任务，将这些记录扩展为 106 亿 token 的长程训练材料。",
+      "source": "作者论文 arXiv:2612.29491，首版于 2026-12-17（UTC）提交，入选 2026-12-21 Hugging Face Daily Papers。2026-12-24 核验，归档至 2026-12-21 日报。",
+      "highlight": "从网页构建工具交互数据时，先核对操作及其后果是否都有来源，能减少把未经观察的结果写进样本。",
+      "tags": [
+        "Agent Trajectories",
+        "Mid-Training",
+        "Data Curation"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "time": "2026-12-21",
+      "stars": null,
+      "id": 12
+    },
+    {
+      "category": "paper",
+      "title": "模型权重取平均后，综合分数可能掩盖各分支独有知识的丢失",
+      "url": "https://arxiv.org/abs/2612.30467v1",
+      "summary": "研究人员记录每项事实在哪个分支出现过，再逐项比较合并前后的回答。在一组 Llama-3-8B 实验中，合并模型的综合准确率超过两个来源模型，却丢失了 33% 至 49% 的分支独有题目。",
+      "source": "作者论文 arXiv:2612.30467，首版于 2026-12-18（UTC）提交，入选 2026-12-21 Hugging Face Daily Papers。2026-12-24 核验，归档至 2026-12-21 日报。",
+      "highlight": "合并专门微调的模型时，为各自独有知识单列测试集，可以补足只看总体分数的盲区。",
+      "tags": [
+        "Model Merging",
+        "Knowledge Retention",
+        "Evaluation"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "time": "2026-12-21",
+      "stars": null,
+      "id": 13
+    },
+    {
+      "category": "paper",
+      "title": "小规模预训练实验如何区分配方收益和随机种子带来的差异",
+      "url": "https://arxiv.org/abs/2612.30317v1",
+      "summary": "作者比较四组公开的多种子实验，并用交叉设计分离不同随机来源。结果显示，同一次训练中多个检查点的分数波动不足以替代独立运行，判断两种配方谁更好还需考虑各自的方差。",
+      "source": "作者论文 arXiv:2612.30317，首版于 2026-12-18（UTC）提交，入选 2026-12-21 Hugging Face Daily Papers。2026-12-24 核验，归档至 2026-12-21 日报。",
+      "highlight": "如果小模型试验要决定下一次大训练的预算，记录每种配方的跨种子波动有助于识别不稳定的排名。",
+      "tags": [
+        "Pretraining",
+        "Random Seeds",
+        "Experimental Design"
+      ],
+      "time": "2026-12-21",
+      "stars": null,
+      "id": 14
+    },
+    {
+      "category": "paper",
+      "title": "PITA 直接在像素和文本上训练统一的多模态生成模型",
+      "url": "https://arxiv.org/abs/2612.30448v1",
+      "summary": "作者用两个教师模型将空间结构和语义信息引入 Transformer 中间层，推理时直接处理原始像素。研究在同一框架中考查图像生成与视觉理解，并比较训练时引入两类教师信息各自带来的影响。",
+      "source": "作者论文 arXiv:2612.30448，首版于 2026-12-18（UTC）提交，入选 2026-12-21 Hugging Face Daily Papers。2026-12-24 核验，归档至 2026-12-21 日报。",
+      "highlight": "同一模型既要生成图像又要读懂图像时，可以分别观察几何细节和语义识别，避免单一指标掩盖取舍。",
+      "tags": [
+        "Pixel-Space Models",
+        "Multimodal Learning",
+        "Flow Matching"
+      ],
+      "time": "2026-12-21",
+      "stars": null,
+      "id": 15
+    }
+  ]
+}

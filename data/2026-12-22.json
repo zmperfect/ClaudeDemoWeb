@@ -1,0 +1,278 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "AWS 上线 Claude Opus 5.6 和 Sonnet 5.6，支持分工与批量推理",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "summary": "两款模型现可通过 Amazon Bedrock 和 Claude Platform on AWS 使用。AWS 展示了让 Opus 委派 Sonnet 并行查阅代码和运行测试的做法，也说明了如何用批量推理处理不要求即时返回的文档任务。",
+      "source": "AWS 官方模型公告，官方订阅源记录北京时间 2026-12-22 03:58 发布。2026-12-24 核验，归档至 2026-12-22 日报。",
+      "highlight": "同一套工作流程中，可以分别测复杂步骤的完成率和批量步骤的成本，再决定如何分配两款模型。",
+      "tags": [
+        "Claude",
+        "Model Serving",
+        "AI Agents"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 1,
+      "time": "2026-12-22",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Liquid AI 为 LFM3 发布 DFlash2 草稿模型，加速手机端解码",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "summary": "两个草稿模型分别搭配 LFM3 的文本版和视觉语言版，先生成若干候选，再由目标模型一次验证。团队在 Galaxy S26 Ultra 上测试四比特 LFM3-1.7B，解码速度从每秒 40 个 token 升到 178 个。",
+      "source": "Liquid AI 作者在 Hugging Face 的发布说明，官方订阅源记录北京时间 2026-12-22 02:12 发布。2026-12-24 核验，归档至 2026-12-22 日报。",
+      "highlight": "这个结果给出了具体手机、模型和基线速度，可据此复测长回答的持续吞吐。",
+      "tags": [
+        "Speculative Decoding",
+        "Edge AI",
+        "On-Device Inference"
+      ],
+      "id": 2,
+      "time": "2026-12-22",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "GitHub 员工展示五种 Copilot 技能，从追踪文档引用到核对发布素材",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "summary": "一名技术作者把查找引用页面交给 Copilot，更新共享片段后，她能直接打开受影响的文档逐一审阅。教程给出按文件路径分类的精简示例，还展示了如何让技能按社交平台界面的遮挡区域摆放视频字幕。",
+      "source": "GitHub 官方团队实践教程，官方订阅源记录北京时间 2026-12-22 00:00 发布。2026-12-24 核验，归档至 2026-12-22 日报。",
+      "highlight": "从文档引用入手，容易核对技能是否找全对象，也能让最后的文字判断留在审阅环节。",
+      "tags": [
+        "Coding Agents",
+        "Agent Skills",
+        "Documentation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 3,
+      "time": "2026-12-22",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Google Analytics 的 Ask Advisor 可对照站点流量和 Google 搜索趋势",
+      "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
+      "summary": "Ask Advisor 把 Google Trends 的搜索热度引入聊天，用户可以查询某个品类的搜索兴趣是否与网站流量同步回落，也能查看近 30 天的上升趋势。该功能面向英语媒体资源开放测试。",
+      "source": "Google Analytics 产品更新，官方订阅源记录北京时间 2026-12-22 01:00 发布。2026-12-24 核验，归档至 2026-12-22 日报。",
+      "highlight": "把站点自身的变化与品类整体的搜索热度放在一起，是排查流量异动的一个起点。",
+      "tags": [
+        "Analytics",
+        "Google Trends",
+        "Search Interest"
+      ],
+      "id": 4,
+      "time": "2026-12-22",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "cross-app-local-ai 将本地改写、听写和朗读带到 Mac 应用中",
+      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+      "summary": "这款开源菜单栏工具可读取当前应用的选中文字，在浮层中改写，再由用户确认是否贴回。它按应用保存用户对语气、格式等的偏好，可分别查看、修改或清除，模型下载完成后支持本地离线运行。",
+      "source": "AWS 作者团队开源项目介绍，官方订阅源记录北京时间 2026-12-22 02:55 发布。2026-12-24 核验，归档至 2026-12-22 日报。",
+      "highlight": "把同一句话分别放进邮件和聊天工具，可以观察按应用存储的偏好怎样改变措辞。",
+      "tags": [
+        "Local AI",
+        "macOS",
+        "Personalization"
+      ],
+      "topic": [
+        "memory"
+      ],
+      "id": 5,
+      "time": "2026-12-22",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "NVIDIA 用 Microduck 的原生接口演示机器人如何执行文字指令",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "summary": "示例在 Jetson Orin Nano 上运行智能体和控制程序，由另一台工作站上的 Isaac Sim 提供模拟摄像头、传感器和机器人状态。模拟与实物使用相同接口，开发者可以让机器人根据画面回答问题，或执行简单的移动请求。",
+      "source": "NVIDIA 团队在 Hugging Face 发布的开发教程，官方订阅源记录北京时间 2026-12-22 01:08 发布。2026-12-24 核验，归档至 2026-12-22 日报。",
+      "highlight": "这种搭配能让开发者在目标硬件上测完整应用，又能在可重复的模拟场景中排查感知和动作之间的偏差。",
+      "tags": [
+        "Robot Simulation",
+        "Edge AI",
+        "Vision Language Models"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 6,
+      "time": "2026-12-22",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "AWS 演示如何用专家复核的真实会话校准智能体评分器",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+      "summary": "教程从 AgentCore 保存的会话中挑出常见和边界案例，交给领域专家独立标注预期结果，再用同一批样本比较候选评分器。案例展示了即使答复看似清楚，评分器也可能漏掉业务流程中必须完成的检查。",
+      "source": "AWS 机器学习团队的 AgentCore 教程，官方订阅源记录北京时间 2026-12-22 05:20 发布。2026-12-24 核验，归档至 2026-12-22 日报。",
+      "highlight": "对于多步业务任务，保留工具调用和实际结果后，专家能指出自动评分器究竟漏看了哪一步。",
+      "tags": [
+        "Agent Evaluation",
+        "Human Feedback",
+        "Calibration"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 7,
+      "time": "2026-12-22",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "代码检索评测漏标可行实现，可能低估向量模型的表现",
+      "url": "https://arxiv.org/abs/2612.33656",
+      "summary": "研究者抽查六个基准的 11,861 对查询与候选代码，以 GPT-5.4 复核语义相关性。按该模型的判断，58.9% 至 92.6% 的相关候选未列入原有正例。团队据此用统一规则重评不同系统返回的前十个结果。",
+      "source": "作者论文 arXiv:2612.33656 的 v1 于 2026-12-20 提交，Hugging Face 2026-12-22 论文日榜收录。2026-12-24 核验，归档至 2026-12-22 日报。",
+      "highlight": "代码搜索经常有多种正确实现，阅读排行榜时应同时检查相关性标注覆盖了哪些替代答案。",
+      "tags": [
+        "Code Retrieval",
+        "Embeddings",
+        "Evaluation"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 8,
+      "time": "2026-12-22",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "LLScenes 将 2000 个真实室内外场景重建为可编辑的 Blender 工程",
+      "url": "https://github.com/lllab-org/llscenes",
+      "summary": "编码智能体从多张实拍图估计布局，写代码构建几何、材质和光照，再从原来的机位渲染，与原图对照修正。团队逐场人工复核，发布了各 1000 个室内和室外场景，并保留相机轨迹。",
+      "source": "作者论文 arXiv:2612.34577 的 v1 于 2026-12-21 提交，Hugging Face 2026-12-22 论文日榜收录。2026-12-24 核验，归档至 2026-12-22 日报。",
+      "highlight": "可以直接移动单个物体或修改材质，从同一机位观察变化，适合制作可控的三维场景实验。",
+      "tags": [
+        "3D Reconstruction",
+        "Blender",
+        "Datasets"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 9,
+      "time": "2026-12-22",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "GameCrafter 把探索与首领战放进同一个可编辑的 Unreal Engine 世界",
+      "url": "https://github.com/YeyingLab/GameCrafter",
+      "summary": "团队让多个智能体共用一份设计规格，协调 Blender、Unreal Engine 等工具创建关卡、角色和动作，再用自动试玩定位需要修复的资产。在十项任务上，视觉语言模型评分显示它与对照方法的核心玩法得分接近，主要提升来自美术和呈现。",
+      "source": "作者论文 arXiv:2612.31544 的 v1 于 2026-11-23 提交，Hugging Face 2026-12-22 论文日榜收录。2026-12-24 核验，归档至 2026-12-22 日报。",
+      "highlight": "论文把可玩性与表现力分项报告，便于判断视觉得分变高后，玩法本身是否也有进步。",
+      "tags": [
+        "Game Development",
+        "Unreal Engine",
+        "Multi-Agent Systems"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 10,
+      "time": "2026-12-22",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "桌面智能体看过历史画面后，为什么容易点到控件原来的位置？",
+      "url": "https://arxiv.org/abs/2612.33907",
+      "summary": "作者让同一个冻结模型先看历史画面认出目标，再只根据当前帧确定点击位置。在 167 段真实录屏上，一个 80 亿参数模型直接加入历史画面后命中率从 85% 跌到 9%，分开识别与定位后恢复到 81%。",
+      "source": "作者论文 arXiv:2612.33907 的 v1 于 2026-12-21 提交，Hugging Face 2026-12-22 论文日榜收录。2026-12-24 核验，归档至 2026-12-22 日报。",
+      "highlight": "移动按钮和已经消失的提示可以组成一组针对性测试，同时检查模型记住了什么、点击的又是哪里。",
+      "tags": [
+        "Computer Use",
+        "Visual Grounding",
+        "Interaction History"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 11,
+      "time": "2026-12-22",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "StrideKV 让同一批长上下文请求隔步刷新键值缓存",
+      "url": "https://arxiv.org/abs/2612.35527v1",
+      "summary": "系统把完整键值缓存保留在 CPU 端，让 GPU 在连续几个解码步骤中复用上一次检索出的条目。论文报告，隔步刷新时，在所测 6 万至 24.4 万 token 的上下文上，A100 的解码吞吐量比 ShadowKV 高 34.4% 至 66.0%。",
+      "source": "作者论文 arXiv:2612.35527 的 v1 于 2026-12-21 提交，Hugging Face 2026-12-22 论文日榜收录。2026-12-24 核验，归档至 2026-12-22 日报。",
+      "highlight": "长上下文推理的代价也来自 CPU 与 GPU 间的数据搬运，可观察不同批大小下少搬一次带来的收益。",
+      "tags": [
+        "KV Cache",
+        "Long Context",
+        "Inference Efficiency"
+      ],
+      "id": 12,
+      "time": "2026-12-22",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "六个语音语言模型的口语打分实验发现英语口音偏差",
+      "url": "https://arxiv.org/abs/2612.35377",
+      "summary": "研究者比较五组英语口音的语音样本，把表达方式的评分与内容质量分开分析。在其中三个模型上，说话者的声学特征离美式英语越远，表达评分往往越低，相关系数在 −0.35 至 −0.66 之间。",
+      "source": "作者论文 arXiv:2612.35377 的 v1 于 2026-11-07 提交，Hugging Face 2026-12-22 论文日榜收录。2026-12-24 核验，归档至 2026-12-22 日报。",
+      "highlight": "评估口语评分系统时，转写正确率以外，还应查看不同口音在表达评分上的差距。",
+      "tags": [
+        "Speech Evaluation",
+        "Model Fairness",
+        "Audio Language Models"
+      ],
+      "id": 13,
+      "time": "2026-12-22",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "SpaghettiCodeBench 衡量智能体写完代码后，别人还能否改好它",
+      "url": "https://github.com/COOLPKU/SpaghettiCodeBench",
+      "summary": "在 30 类任务中，构建智能体先按逐步增加的要求编写项目，另一名维护智能体再用最多 20 轮对话完成后续修改。十种构建模型产出的仓库在维护任务上通过率为 50.3% 至 74.7%，干净参考实现为 93.3%。",
+      "source": "作者论文 arXiv:2612.25624 的 v1 于 2026-12-13 提交，Hugging Face 2026-12-22 论文日榜收录。2026-12-24 核验，归档至 2026-12-22 日报。",
+      "highlight": "把验收延伸到独立维护者的下一次修改，能看到初次测试通过时尚未暴露的维护成本。",
+      "tags": [
+        "Coding Agents",
+        "Software Maintenance",
+        "Benchmarking"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 14,
+      "time": "2026-12-22",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "扩散模型强化学习研究比较哪些去噪步骤值得用于训练",
+      "url": "https://arxiv.org/abs/2612.26994",
+      "summary": "作者从同一个策略优化框架比较三类扩散强化学习方法，分析计算开销、训练不稳定和超参数选择。论文给出 Flow-GRPO-Fast 和 DiffusionART-Flash 两种做法，展示了在所测设置下用更少时间步训练、仍能保持生成质量。",
+      "source": "作者论文 arXiv:2612.26994 的 v1 于 2026-12-16 提交，Hugging Face 2026-12-22 论文日榜收录。2026-12-24 核验，归档至 2026-12-22 日报。",
+      "highlight": "比较训练配方时，可以同时记录采样与更新的耗时，并用同一组提示复评画质。",
+      "tags": [
+        "Diffusion Models",
+        "Reinforcement Learning",
+        "Visual Generation"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 15,
+      "time": "2026-12-22",
+      "stars": null
+    }
+  ]
+}
