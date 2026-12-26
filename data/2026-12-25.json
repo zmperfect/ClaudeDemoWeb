@@ -1,0 +1,272 @@
+{
+  "items": [
+    {
+      "category": "repo",
+      "title": "3DGameAgentBench 测试游戏改版，53 个通过末轮验收的版本中有 25 个未满足旧需求",
+      "url": "https://github.com/suyoumo/3DGameAgentBench",
+      "summary": "研究团队用 65 款浏览器 3D 游戏和 529 条用户请求，检查编程智能体能否在多轮改动中保留仍然有效的功能。比如玩家要求隐藏目的地距离后，测试既要确认距离消失，也要检查食物还能否跨关卡保留。加入这些旧需求的测试后，排名前两位的智能体互换了位置。",
+      "source": "作者项目仓库与论文 arXiv:2612.41291，首版于 2026-12-24（UTC）提交，入选 2026-12-25 Hugging Face Daily Papers。2026-12-26 核验，归档至 2026-12-25 日报。",
+      "highlight": "每次改版都标记哪些需求继续生效、哪些已经撤回，就能区分功能回退与用户有意要求的改动。",
+      "tags": [
+        "Game Development",
+        "Coding Agents",
+        "Regression Testing"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 1,
+      "time": "2026-12-25",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Dify 1.21.1 支持在 Claude Code 和 Codex 中创建并测试工作流",
+      "url": "https://github.com/langgenius/dify/releases/tag/1.21.1",
+      "summary": "测试版插件可连接自托管的 Dify 工作区，让用户描述应用需求、查看方案、试跑草稿，再决定是否发布。在工作流画布中，用户也能点选节点，用语音或文字要求重写提示词或连接步骤，并撤销改动。",
+      "source": "langgenius/dify 官方 GitHub Releases，北京时间 2026-12-25 12:20 发布。2026-12-26 核验，归档至 2026-12-25 日报。",
+      "highlight": "同一版本允许为不同 MCP 客户端分别指定工作区和读写权限，适合将查看配置和修改草稿交给不同的助手。",
+      "tags": [
+        "Dify",
+        "Workflow Automation",
+        "MCP"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 2,
+      "time": "2026-12-25",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "JetBrains 版 GitHub Copilot 开放定时任务预览，行内对话可转到聊天面板",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "summary": "用户可以通过 cron 表达式设定任务执行时间，也能在运行详情中叫停正在执行的任务。将行内对话转入 Copilot Chat 时，尚未接受的代码改动会随对话一起保留。",
+      "source": "GitHub Copilot 官方更新日志订阅源，北京时间 2026-12-25 03:35 发布。2026-12-26 核验，归档至 2026-12-25 日报。",
+      "highlight": "当一次局部修改牵涉多个文件时，可以保留原有讨论和待确认的改动，再到侧边栏继续排查。",
+      "tags": [
+        "GitHub Copilot",
+        "JetBrains",
+        "Scheduling"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 3,
+      "time": "2026-12-25",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "智能体交接任务时，待确认的问题有时会被写成结论",
+      "url": "https://arxiv.org/abs/2612.40097",
+      "summary": "研究者在六个公开语料库的 360 项任务中发现，16.8% 的单步交接出现了缺乏依据的表述变化，例如硬性要求变成了建议。即使摘要仍能回答所有被问及的主题，智能体依据摘要做出的决定也有 32.7% 与查看完整记录时相反。",
+      "source": "作者论文 arXiv:2612.40097，首版于 2026-12-24（UTC）提交，入选 2026-12-25 Hugging Face Daily Papers。2026-12-26 核验，归档至 2026-12-25 日报。",
+      "highlight": "验收交接摘要时，除了查找遗漏，还应检查每条要求是否仍然有效、每个结论是否已经得到确认。",
+      "tags": [
+        "Agent Handoff",
+        "Context Compression",
+        "Decision Making"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 4,
+      "time": "2026-12-25",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "并行读图时答错颜色，先检查工具返回顺序",
+      "url": "https://huggingface.co/blog/yuhangzang/tool-image-order",
+      "summary": "作者在 Inkling-2-Mini 和 vLLM 0.35.0 上打乱并行读图结果的返回顺序，观察模型还能否把图片对应到正确的请求。在目标位置发生变化的 328 个纯图测试中，默认配置无一答对，客户端按调用顺序对齐结果后则全部答对。",
+      "source": "Hugging Face 社区作者 yuhangzang 的文章，北京时间 2026-12-25 19:35 发布。2026-12-26 核验，归档至 2026-12-25 日报。",
+      "highlight": "用两张不同颜色的图片反复交换返回次序，可以检查工具调用编号、文字占位符和图片数据是否一起重排。",
+      "tags": [
+        "Vision Language Models",
+        "Parallel Tool Calls",
+        "Debugging"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 5,
+      "time": "2026-12-25",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "RSIBench 让智能体修改自己的执行框架，再用没见过的任务检验改动",
+      "url": "https://arxiv.org/abs/2612.41450",
+      "summary": "研究者固定模型权重，让智能体根据执行记录修改开源框架 Pi，训练任务得分提高后才沿用新版本。在论文的留出测试集上，Claude Opus 5 总分提高了 8.33 个百分点，GPT-5.5 总分提高了 0.55 个百分点，但在科学任务上的分数下降了 8.33 个百分点。",
+      "source": "作者论文 arXiv:2612.41450，首版于 2026-12-24（UTC）提交，入选 2026-12-25 Hugging Face Daily Papers。2026-12-26 核验，归档至 2026-12-25 日报。",
+      "highlight": "把任务按领域拆开统计，可以看出一条对编程有用的新规则是否干扰了其他任务。",
+      "tags": [
+        "Agent Evaluation",
+        "Self-Improvement",
+        "Generalization"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 6,
+      "time": "2026-12-25",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "vLLM 0.36.0 扩展 Qwen4 混合专家模型支持，新增多种语音和视觉模型",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "summary": "该版本支持在 NVIDIA、AMD ROCm 和 Intel XPU 平台上运行 Qwen4 混合专家模型，并接入 Molmo3、Cohere Transcribe 2.0 和 SigLIP2 NaFlex。针对混合注意力模型，开发者还可以让全注意力层使用 NVFP4 键值缓存，滑动窗口层使用 FP8 缓存。",
+      "source": "vllm-project/vllm 官方 GitHub Releases，北京时间 2026-12-25 18:21 发布。2026-12-26 核验，归档至 2026-12-25 日报。",
+      "highlight": "评估混合精度缓存时，固定输入长度和并发数，分别检查显存峰值、生成速度和长文本问答质量。",
+      "tags": [
+        "vLLM",
+        "Model Serving",
+        "KV Cache"
+      ],
+      "id": 7,
+      "time": "2026-12-25",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "CADFlow 用 130 份专业设计任务检验智能体能否交付可用工程",
+      "url": "https://arxiv.org/abs/2612.41332",
+      "summary": "研究者提供图纸、规格和已有工程文件，让智能体在原生 CAD 环境中完成机械、建筑、电路等五个领域的设计。评测将功能正确性、工程质量和视觉质量分开计分。参与测试的 12 款模型中，最高得分为 71.93 分，多数低于 50 分，满分为 100 分。",
+      "source": "作者论文 arXiv:2612.41332，首版于 2026-12-24（UTC）提交，入选 2026-12-25 Hugging Face Daily Papers。2026-12-26 核验，归档至 2026-12-25 日报。",
+      "highlight": "即使模型做出的形状看起来正确，也可以打开原始工程核对尺寸、部件关系和约束是否还有效。",
+      "tags": [
+        "CAD",
+        "Multimodal Agents",
+        "Evaluation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 8,
+      "time": "2026-12-25",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "每个词元用 2 KB 存放跨层键值缓存，注意力计算直接读取压缩数据",
+      "url": "https://arxiv.org/abs/2612.40502",
+      "summary": "作者将一个词元在各层的键和值压缩成一份共享的四位编码，计算注意力时每层只读取其中的一部分。研究团队冻结底座权重，只训练轻量编码器与解码器。在 Qwen3-4B 和 Llama-3.1-8B-Instruct 的八项 LongBench 测试中，压缩方案保留了原始 BF16 方案得分的 98.8% 至 99.3%。",
+      "source": "作者论文 arXiv:2612.40502，首版于 2026-12-24（UTC）提交，入选 2026-12-25 Hugging Face Daily Papers。2026-12-26 核验，归档至 2026-12-25 日报。",
+      "highlight": "把缓存容量和每一步实际读取的数据量分开测量，能看出节省的显存是否也带来了速度收益。",
+      "tags": [
+        "KV Cache",
+        "Long Context",
+        "Quantization"
+      ],
+      "id": 9,
+      "time": "2026-12-25",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Diffuspace 公布 Clover 的本地部署进展，SGLang 主分支已支持块扩散解码",
+      "url": "https://huggingface.co/blog/Diffuspace/clover-local-deployment-update",
+      "summary": "Clover-35B-A3B-Preview 可以在单张 80 GB H100 上通过 SGLang 运行。作者还提供了面向 Basalt 的 NVFP4 权重包和支持 Strata 的独立代码分支，这两条路径在文章发布时仍处于不同的集成阶段。",
+      "source": "Hugging Face 社区作者 Diffuspace 的文章，北京时间 2026-12-25 23:20 发布。2026-12-26 核验，归档至 2026-12-25 日报。",
+      "highlight": "作者报告文档编辑的加速幅度高于整体结果，部署前值得按实际任务类型分别测量。",
+      "tags": [
+        "Diffusion Language Models",
+        "SGLang",
+        "Local Inference"
+      ],
+      "id": 10,
+      "time": "2026-12-25",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "WorldVerse 把分散机位和连续镜头放进同一个生成场景",
+      "url": "https://arxiv.org/abs/2612.39578",
+      "summary": "WorldVerse 可以在一次生成中组合独立机位、连续的相机轨迹和多条路线。模型根据相机位姿给画面编码，还可以利用点云或三维高斯泼溅提供的场景信息，帮助镜头从不同路径返回同一地点时保留相同的空间布局。",
+      "source": "作者论文 arXiv:2612.39578，首版于 2026-12-23（UTC）提交，入选 2026-12-25 Hugging Face Daily Papers。2026-12-26 核验，归档至 2026-12-25 日报。",
+      "highlight": "让镜头沿两条路线回到同一扇门前，对比门窗位置和遮挡关系，容易发现空间布局的漂移。",
+      "tags": [
+        "World Models",
+        "Camera Control",
+        "Novel View Synthesis"
+      ],
+      "id": 11,
+      "time": "2026-12-25",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "LLaVA-OneVision-2.5 用视频编码信息挑选画面区域，回答时继续接收新帧",
+      "url": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
+      "summary": "模型根据视频码流中的编码开销，在固定的视觉词元预算内保留各处变化活跃的图像块。处理视频时，主分支持续接收画面，另一个分支生成回复，再将回复写回主分支的记忆。作者报告这套机制最高支持每秒 30 帧的流式输入。",
+      "source": "作者项目仓库与论文 arXiv:2612.38897，首版于 2026-12-23（UTC）提交，入选 2026-12-25 Hugging Face Daily Papers。2026-12-26 核验，归档至 2026-12-25 日报。",
+      "highlight": "可以在助手回答途中短暂切换界面，再追问刚才发生的变化，检验它能否记住回答期间的画面。",
+      "tags": [
+        "Video Understanding",
+        "Streaming Inference",
+        "Multimodal Models"
+      ],
+      "topic": [
+        "memory"
+      ],
+      "id": 12,
+      "time": "2026-12-25",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "NPO 公开异步强化学习代码和日志，用随训练更新的参考策略减缓偏移",
+      "url": "https://github.com/callsys/NPO",
+      "summary": "异步训练中，生成样本的策略可能已经落后于正在更新的模型。NPO 用缓慢变化的参数平均值结合前瞻估计，给每轮更新提供参考。作者在 FP4 异步训练实验中报告，推理与智能体任务表现改善的同时，通用文本困惑度仍接近基础模型。",
+      "source": "作者项目仓库与论文 arXiv:2612.41057，首版于 2026-12-24（UTC）提交，入选 2026-12-25 Hugging Face Daily Papers。2026-12-26 核验，归档至 2026-12-25 日报。",
+      "highlight": "仓库提供原始日志，可以对照任务正确率和通用文本困惑度的变化，检查训练是否出现明显偏移。",
+      "tags": [
+        "Reinforcement Learning",
+        "Policy Optimization",
+        "Asynchronous Training"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 13,
+      "time": "2026-12-25",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "机器人训练对照实验发现，学习预测未来画面有助于应对干扰",
+      "url": "https://arxiv.org/abs/2612.41454",
+      "summary": "研究者使用相同的机器人示范数据和动作模块设计，比较世界动作模型与视觉语言动作模型。在四项真实环境任务中，前者和后者的常规试验成功率分别为 78% 和 72%，加入干扰物后分别为 40% 和 26.67%。研究者还发现，移除视频预测训练后，前者在六组对照设置中均落后于后者。",
+      "source": "作者论文 arXiv:2612.41454，首版于 2026-12-24（UTC）提交，入选 2026-12-25 Hugging Face Daily Papers。2026-12-26 核验，归档至 2026-12-25 日报。",
+      "highlight": "把干扰物单列为一组测试条件，能看出模型对环境变化的适应能力。",
+      "tags": [
+        "Robotics",
+        "World Action Models",
+        "Imitation Learning"
+      ],
+      "id": 14,
+      "time": "2026-12-25",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "AIRBench 用同一论文的不同改写版本测试模型评审偏好",
+      "url": "https://arxiv.org/abs/2612.41229",
+      "summary": "研究者选取 ChatGPT 问世前已上传至 arXiv 的 117 篇录用论文，分别生成侧重行文清晰和侧重提高录用机会的两个版本。五个模型在独立会话中给出 1,755 份评审，多数评分持平。按平局折算后，两种改写相对原稿的胜率分别为 53.4% 和 55.9%。",
+      "source": "作者论文 arXiv:2612.41229，首版于 2026-12-24（UTC）提交，入选 2026-12-25 Hugging Face Daily Papers。2026-12-26 核验，归档至 2026-12-25 日报。",
+      "highlight": "评分实验把表达质量、研究贡献和论证可靠性分开，有助于辨认哪些分数更容易受措辞影响。",
+      "tags": [
+        "Peer Review",
+        "Evaluation Bias",
+        "Scientific Writing"
+      ],
+      "id": 15,
+      "time": "2026-12-25",
+      "stars": null
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "SWE-Bench-ProMax 公开 2,160 条编程智能体运行记录，同一任务跑三次有多稳定？",
+      "url": "https://huggingface.co/datasets/swe-bench-promax/SWE-Bench-ProMax-Trajectories",
+      "summary": "团队对 80 个编程任务分别测试 9 种模型与推理配置，每种组合运行三轮，公开记录同时保留了成功与失败的过程。按清单复算，720 组中有 200 组三次都通过，442 组三次都失败，另有 78 组的结果随轮次变化。",
+      "source": "SWE-Bench-ProMax 团队于北京时间 2026-12-26 22:20 创建轨迹数据仓库。复算依据为 v2.0.1 的 manifest.csv，按任务和配置分组统计 passed 字段。2026-12-26 核验并归档。",
+      "highlight": "挑出同一配置下时成时败的任务，对照工具调用和测试反馈，可以定位两次执行从哪一步开始分歧。",
+      "tags": [
+        "Coding Agents",
+        "SWE-Bench-ProMax",
+        "Reproducibility"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 1,
+      "time": "2026-12-26",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "RickshawBench 比较 120 辆 AI 制作的三轮车，三角面更多就更受欢迎吗？",
+      "url": "https://huggingface.co/blog/azettl/i-asked-10-ai-models-to-build-a-rickshaw-do-more-t",
+      "summary": "作者让 10 种模型与智能体组合分别用 Three.js 直接建模，或先用 Blender 建模再导出，制作浦那和曼谷两地的三轮车。在 850 次明确选出一方的盲投中，面数更多的作品赢了 80.4%。固定对手、城市、制作方式和问题，只统计双方都曾占据面数优势的对局后，仅剩 57 票，这个比例降至 59.6%。",
+      "source": "Hugging Face 社区作者 azettl 的文章，北京时间 2026-12-26 09:27 发布。2026-12-26 核验并归档。",
+      "highlight": "同一查看器里，Blender 组的三角面数中位数更高，绘制调用次数中位数却更低。评估游戏素材时值得同时记录帧耗时。",
+      "tags": [
+        "3D Generation",
+        "Blender",
+        "Three.js",
+        "Human Evaluation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 2,
+      "time": "2026-12-26",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Qwen Code 0.32.0 改为从安装目录运行技能，保留相对路径依赖",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "summary": "Qwen Code 的 Serve 模式会直接从安装位置运行技能，省去每轮复制文件的步骤。这样，技能内的相对导入可以沿用原来的目录结构，权限检查与钩子也按原有机制执行。",
+      "source": "QwenLM/qwen-code 官方 GitHub Releases，北京时间 2026-12-26 15:10 发布 v0.32.0。2026-12-26 核验并归档。",
+      "highlight": "升级时可以选一个需要读取相邻模板、导入同目录模块的技能做回归测试。",
+      "tags": [
+        "Qwen Code",
+        "Agent Skills",
+        "Developer Tools"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 3,
+      "time": "2026-12-26",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "ModelsLab 推出 MiniMax-H3-Looped，尝试减少安静镜头中凭空出现的人声",
+      "url": "https://huggingface.co/ModelsLab/MiniMax-H3-Looped",
+      "summary": "这款基于 MiniMax-H3 的社区模型将视频生成和 32 kHz 立体声输出整合进同一套权重。作者用语音门控控制对白，并在模型页面提供静音、对话和动作场景的前后对照，还能选择锁定输入首帧。",
+      "source": "ModelsLab 与 MStudio 在 Hugging Face 的项目说明与文件列表，仓库创建于北京时间 2026-12-26 00:11。2026-12-26 核验并归档。",
+      "highlight": "分别测试无人说话、只有环境声和多人对话的镜头，能区分多余人声、背景声丢失和口型不同步。",
+      "tags": [
+        "Video Generation",
+        "Audio Generation",
+        "Diffusion Transformers"
+      ],
+      "id": 4,
+      "time": "2026-12-26",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "OpenClaw 允许定时监控在部分检查失败后回到原会话请求修复",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21",
+      "summary": "例如监控任务还能读到新帖，却取不到回复时，可以继续发送新帖，同时向原会话报告读取回复失败。符合条件的任务会触发智能体排查，并由后续调度验证修复结果。按官方说明，手动指定故障提醒的接收位置会跳过自动修复。",
+      "source": "openclaw/openclaw 官方 GitHub Releases，北京时间 2026-12-26 07:17 发布 v2026.12.21。2026-12-26 核验并归档。",
+      "highlight": "监控程序要能明确报告哪项检查失败。若把读取异常当成空列表返回，智能体就收不到修复信号。",
+      "tags": [
+        "OpenClaw",
+        "Scheduled Tasks",
+        "Agent Reliability"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 5,
+      "time": "2026-12-26",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Bloodshot 让编程智能体用代码制作影片，先抽查关键帧再渲染整片",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "summary": "Bloodshot 把三维建模、渲染与剪辑放进同一个代码工程，随附的智能体技能指导模型先抽查静帧，再渲染短片段核对动作和声音。项目为 Apple 芯片的 Mac 和 x86-64 Linux 提供命令行程序，Windows x64 支持仍在实验阶段。作者提示 1.0 之前不保证向后兼容。",
+      "source": "作者于北京时间 2026-12-26 06:13 创建 GitHub 仓库，项目说明和代码取自当日提交 a08a238e。2026-12-26 核验并归档。",
+      "highlight": "修改灯光后，可以只重画相同时间点的几个镜头，先看反射和阴影有没有偏差。",
+      "tags": [
+        "Bloodshot",
+        "Creative Coding",
+        "3D Rendering"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 6,
+      "time": "2026-12-26",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "一次本地 Qwen4 实验用 18 个词元的采样偏置减少重复推理",
+      "url": "https://huggingface.co/blog/pearsonkyle/reduce-qwen4-overthinking-using-logit-bias",
+      "summary": "作者从一次编程会话里找出反复犹豫时常用的词元，在 Strata 上降低了量化版 Qwen4-35B-A3B 选中它们的概率。实验中每轮推理用量从 5,663 个词元降到 2,447 个。作者确认模型能发出格式有效的工具调用，但没有评判选用的工具是否正确。",
+      "source": "Hugging Face 社区作者 pearsonkyle 的文章，北京时间 2026-12-26 07:11 发布。2026-12-26 核验并归档。",
+      "highlight": "采样偏置也会改变最终回答的措辞，复测时应同时检查任务完成率和回答质量。",
+      "tags": [
+        "Qwen4",
+        "Logit Bias",
+        "Local Inference"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 7,
+      "time": "2026-12-26",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "GOES–SRRL 将卫星云图与地面天空照片对齐，供模型预测下一小时的太阳辐照度",
+      "url": "https://huggingface.co/datasets/VisintSolarForecasting/GOES-SRRL",
+      "summary": "数据集将科罗拉多州同一观测站的天空照片、辐照度记录和 GOES-16 卫星观测按时间对齐，覆盖 969 个观测日。标准任务给模型六次连续观测，要求它每隔十分钟预测一次未来的水平面总辐照度，最远预测到一小时后。",
+      "source": "VisintSolarForecasting 在 Hugging Face 的项目说明与文件列表，仓库创建于北京时间 2026-12-26 12:08。2026-12-26 核验并归档。",
+      "highlight": "相邻样本会共享部分画面。官方将 2023 年全年单独留作测试，避免同一帧既用于训练又用于测试。",
+      "tags": [
+        "Multimodal Learning",
+        "Solar Forecasting",
+        "Time Series"
+      ],
+      "id": 8,
+      "time": "2026-12-26",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "lease-please 让多个编码智能体排队使用同一端口或浏览器配置",
+      "url": "https://github.com/andykog/lease-please",
+      "summary": "在 macOS 和 Linux 上，同一台机器、同一用户下的 Codex、Claude Code、Pi 和 OpenCode 2 会话，可以共同登记正在使用的资源。一个会话拿到租约后，其余会话等待资源释放。这个约定只对参与的程序有效，无法阻止其他进程直接占用端口。",
+      "source": "作者于北京时间 2026-12-26 06:06 创建 GitHub 仓库，项目说明和代码取自当日提交 7c88612e。2026-12-26 核验并归档。",
+      "highlight": "两个项目都依赖固定的本地回调地址时，可以轮流跑测试，减少并发启动时的端口冲突。",
+      "tags": [
+        "Coding Agents",
+        "Resource Scheduling",
+        "Developer Tools"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 9,
+      "time": "2026-12-26",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Reactive Labs 用 100 道机器人软件工程题测试编程智能体",
+      "url": "https://huggingface.co/datasets/reactive-labs/dexterous-robot-manipulation",
+      "summary": "这套任务分布在 20 个 Python 代码库里，智能体要结合标定日志、机器人结构描述和工程工单，处理多指抓取、双臂交接和触觉防滑等问题。评测在离线容器内按固定规则打分，结果反映软件任务的完成情况。",
+      "source": "Reactive Labs 在 Hugging Face 的项目说明与文件列表，仓库创建于北京时间 2026-12-26 17:46。2026-12-26 核验并归档。",
+      "highlight": "可以分别检查智能体是否读懂了工单、选对了坐标系并通过测试。实机表现还需单独验证。",
+      "tags": [
+        "Robotics",
+        "Coding Agents",
+        "Evaluation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 10,
+      "time": "2026-12-26",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "为什么压测优化版 vLLM 前后，都要再跑一次原版？",
+      "url": "https://huggingface.co/blog/RightNowAI/benchmark-optimized-model-vs-stock-vllm",
+      "summary": "RightNowAI 建议用同一张显卡和同一批请求，固定精度、输入长度与并发量，按原版、优化版、原版的顺序做三轮测量。每轮开始前重启服务，避免之前留下的前缀缓存让后续版本看起来更快。",
+      "source": "Hugging Face 社区作者 RightNowAI 的文章，北京时间 2026-12-26 02:11 发布。2026-12-26 核验并归档。",
+      "highlight": "如果前后两次原版的吞吐量已经相差很大，就先查运行环境，再判断优化带来了多少收益。",
+      "tags": [
+        "vLLM",
+        "Inference Benchmark",
+        "Prefix Caching"
+      ],
+      "id": 11,
+      "time": "2026-12-26",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "platelet 把智能体写的文本变成多视角像素图，可直接导出到 Godot",
+      "url": "https://github.com/corasan/platelet",
+      "summary": "platelet 支持 Linux、Windows 和 Apple 芯片的 Mac，智能体可以通过配套技能或 MCP 服务编写素材描述并查看多视角预览。检查工具能提示循环动画中的闪烁和脚部滑动，导出工具则可以生成精灵图集与 Godot 场景。",
+      "source": "作者于北京时间 2026-12-26 01:48 创建 GitHub 仓库，项目说明和代码取自当日提交 fa03d38e。2026-12-26 核验并归档。",
+      "highlight": "把同一件道具在白天、夜晚和缩小后的轮廓放在一起看，更容易发现游戏里难以辨认的细节。",
+      "tags": [
+        "Pixel Art",
+        "Godot",
+        "MCP"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 12,
+      "time": "2026-12-26",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "FINAL-Bench 发起无反向传播预训练挑战赛，参赛者提交训练数据",
+      "url": "https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on",
+      "summary": "参赛者从 124 个领域中选择一项，提交训练语料，由主办方使用固定的 EGNIUM 引擎在 CPU 上从头训练语言模型。比赛按隐藏测试集上的成绩与基线比较，设有 3 MB 和 30 MB 两个数据规模上限。",
+      "source": "Hugging Face 社区作者 FINAL-Bench 的文章，北京时间 2026-12-26 11:24 发布。2026-12-26 核验并归档。",
+      "highlight": "在同一领域和容量限制下，可以分开比较材料覆盖面、去重和文本组织方式对结果的影响。",
+      "tags": [
+        "Pretraining",
+        "Data Curation",
+        "Model Evaluation"
+      ],
+      "id": 13,
+      "time": "2026-12-26",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "Objective Projection 作者解释如何使用 500 对小说片段研究 AI 写作",
+      "url": "https://huggingface.co/blog/leventbulut/where-to-start-objective-projection-dataset",
+      "summary": "每对片段用两种方式描写同一场景，一种直接点明情绪，另一种借动作和实物细节表达。作者手写了 300 对土耳其语片段，另有 200 对英语片段由 Claude 翻译或改写。两部分标注字段不同，部分规则标签由脚本自动生成。",
+      "source": "Hugging Face 社区作者 leventbulut 的文章，北京时间 2026-12-26 15:28 发布。2026-12-26 核验并归档。",
+      "highlight": "比较不同语言的写作表现时，需要考虑创作方式的差异。读者是否更喜欢其中一种风格仍待验证。",
+      "tags": [
+        "Text Generation",
+        "Dataset Documentation",
+        "Creative Writing"
+      ],
+      "id": 14,
+      "time": "2026-12-26",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "sayhand 用语音指挥 Windows 桌面，也能在屏幕上直接标注",
+      "url": "https://github.com/Lenfaa/sayhand",
+      "summary": "在 64 位 Windows 10 或 11 上，用户可以按键说话或开启持续语音会话，视觉模型根据屏幕截图返回鼠标位置和键盘动作。程序默认只打印计划执行的操作，启用实际控制后，用户点击、滚动或按键都能让它暂停。截图会发给所选模型服务商，实时模式还会传送音视频。",
+      "source": "作者于北京时间 2026-12-26 00:20 创建 GitHub 仓库，项目说明和代码取自当日提交 b3b1a5b4。2026-12-26 核验并归档。",
+      "highlight": "先在不含私人信息的窗口预演，检查模型找对按钮后再决定是否交给它执行。",
+      "tags": [
+        "Computer Use",
+        "Voice Control",
+        "Windows"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 15,
+      "time": "2026-12-26",
+      "stars": null
+    }
+  ]
+}
