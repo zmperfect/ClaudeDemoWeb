@@ -1,0 +1,277 @@
+{
+  "items": [
+    {
+      "category": "repo",
+      "title": "Uspace 边看视频边重建三维场景，还能判断何时有足够信息回答问题",
+      "url": "https://github.com/H-EmbodVis/Uspace",
+      "summary": "同一个多模态模型在视频逐帧到达时估计画面深度和相机位姿，并用相同的内部表示回答空间问题。作者报告，Uspace-4B 在 Stream3D-Bench 上判断回答时机的准确率为 96.1%，单卡处理每帧约需 33 毫秒。",
+      "source": "作者项目仓库与论文 arXiv:2612.41456，首版于 2026-12-24（UTC）提交，入选 2026-12-28 Hugging Face Daily Papers。2026-12-29 核验，归档至 2026-12-28 日报。",
+      "highlight": "可以在镜头转过拐角前先提问，分别观察模型什么时候开口，以及它对遮挡物和距离的判断是否准确。",
+      "tags": [
+        "Streaming Video",
+        "Spatial Reasoning",
+        "3D Reconstruction"
+      ],
+      "id": 1,
+      "time": "2026-12-28",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Qwen Code 0.33.1 支持原地修改模型标识，并同步迁移已有引用",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "summary": "用户在网页界面修改模型标识时，服务端和 SDK 可以同步更新指向旧标识的引用。管理智能体的用户还能从会话列表看出哪些任务正在等待批准，哪些问题需要补充回答。",
+      "source": "QwenLM/qwen-code 官方 GitHub Releases，北京时间 2026-12-28 11:28 发布 v0.33.1。2026-12-29 核验，归档至 2026-12-28 日报。",
+      "highlight": "改完模型名称后，分别从历史会话和新会话发起请求，可以检查两条路径是否都能找到目标模型。",
+      "tags": [
+        "Qwen Code",
+        "Coding Agents",
+        "Model Routing"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 2,
+      "time": "2026-12-28",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "EgoDays 让视觉助手在 28 天相似日常里找对发生某件事的那一天",
+      "url": "https://arxiv.org/abs/2612.32646",
+      "summary": "研究者用已有的第一视角录像，为五种人物档案各编排了 28 天的活动，再生成 1,000 道有画面依据的问题。表现最好的记忆方法答对了 43.4%，直接给出证据帧时准确率达到 77.7%。研究者发现，系统即使保留了相关画面，也容易混淆不同日期的相似活动。",
+      "source": "作者论文 arXiv:2612.32646，首版于 2026-12-19（UTC）提交，入选 2026-12-28 Hugging Face Daily Papers。2026-12-29 核验，归档至 2026-12-28 日报。",
+      "highlight": "把“每天都做什么”和“哪一天做法例外”配成一组问题，能检验记忆系统是否保留了具体日期。",
+      "tags": [
+        "Episodic Memory",
+        "Egocentric Video",
+        "Retrieval"
+      ],
+      "topic": [
+        "memory",
+        "rag"
+      ],
+      "id": 3,
+      "time": "2026-12-28",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Unsloth 测试版整合图像、视频和音频创作，文件问答可跳到引用原句",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta",
+      "summary": "Unsloth 0.1.943 测试版让图像和视频共用素材库与提示词输入栏，用户可接着把编辑后的图片做成视频。新增的音频页面支持语音与转录，基于文件的问答则提供可点击的编号引用，方便回看出处。",
+      "source": "unslothai/unsloth 官方 GitHub Releases，北京时间 2026-12-28 23:48 发布 v0.1.943-beta。2026-12-29 核验，归档至 2026-12-28 日报。",
+      "highlight": "用一份多处出现相同数字的长文档试问，检查引用能否定位到真正解释这个数字的句子。",
+      "tags": [
+        "Unsloth",
+        "Multimodal AI",
+        "Document QA"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 4,
+      "time": "2026-12-28",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "UniVA-Skill 让创作者先审核分镜，视频智能体再按批准的版本调用工具",
+      "url": "https://github.com/UniVA-Verse/Univa-Skill",
+      "summary": "团队把 99 项制作技能、7 套流程和 33 种媒体工具接入同一套接口。智能体先将需求整理成分镜、生成提示和验收条件，实际调用必须匹配获批版本。作者在两个对照案例中仍发现一处本应连续的运镜被切断，制作记录可以定位到第 12.75 秒。",
+      "source": "作者项目仓库与论文 arXiv:2612.37753，首版于 2026-12-22（UTC）提交，入选 2026-12-28 Hugging Face Daily Papers。2026-12-29 核验，归档至 2026-12-28 日报。",
+      "highlight": "遇到镜头不连贯时，可以对照分镜、实际调用参数和成片，判断偏差发生在规划阶段还是生成阶段。",
+      "tags": [
+        "Video Production",
+        "Agent Skills",
+        "Human Review"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 5,
+      "time": "2026-12-28",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "小模型通过 240 项测试后，为什么仍把 123 加 55 算成了 114？",
+      "url": "https://huggingface.co/blog/nmicic/a-tiny-transformer-passed-240-tests-and-got-123-55",
+      "summary": "作者调整了一个微型 Transformer 的四个权重，常规算术与位运算测试仍全部通过。随后，他利用模型有限的注意力范围，枚举可能影响下一步输出的局部状态，从失败记录中反推出这道错题。这个错误在 8 位、16 位和 32 位输入下都能重现。",
+      "source": "Hugging Face 社区作者 nmicic 的文章，北京时间 2026-12-28 08:42 发布。2026-12-29 核验，归档至 2026-12-28 日报。",
+      "highlight": "一次失败可以反推出具体的回归用例，再用相同输入比较改动前后的输出。",
+      "tags": [
+        "Model Verification",
+        "Arithmetic",
+        "Transformers"
+      ],
+      "id": 6,
+      "time": "2026-12-28",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "llama.cpp 为混合专家模型增加主机内存缓存，减少重复读取专家权重",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13758",
+      "summary": "在 b13758 构建中，设备缓存找不到所需专家时，可先从主机缓存中取出权重并上传。两级缓存都未命中时，系统再从映射的模型文件读取数据，并允许用户设置主机缓存容量。",
+      "source": "ggml-org/llama.cpp 官方 GitHub Releases，北京时间 2026-12-28 23:04 发布 b13758。2026-12-29 核验，归档至 2026-12-28 日报。",
+      "highlight": "调大缓存时同步观察内存占用、磁盘读取量和生成延迟，能判断当前模型的专家复用率是否值得多占内存。",
+      "tags": [
+        "llama.cpp",
+        "Mixture of Experts",
+        "Inference"
+      ],
+      "id": 7,
+      "time": "2026-12-28",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "LanceDB 测试版支持 Voyage 代码嵌入，并调整 Jina 对网址字符串的处理",
+      "url": "https://github.com/lancedb/lancedb/releases/tag/v0.43.0-beta.17",
+      "summary": "0.43.0-beta.17 的 Python 接口新增 voyage-code-3 和 voyage-3-large 嵌入模型支持。使用 Jina 嵌入时，形似网址的字符串会按文本本身编码，发布说明将这项行为变更列为兼容性调整。",
+      "source": "lancedb/lancedb 官方 GitHub Releases，北京时间 2026-12-28 19:51 发布 v0.43.0-beta.17。2026-12-29 核验，归档至 2026-12-28 日报。",
+      "highlight": "代码库里常有链接和接口地址，升级前可以挑几条这样的记录，对比向量检索返回的前十项。",
+      "tags": [
+        "LanceDB",
+        "Embeddings",
+        "Code Search"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 8,
+      "time": "2026-12-28",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "BenchSage 从自然语言需求生成可执行的智能体评测任务",
+      "url": "https://github.com/yixuantt/BenchSage",
+      "summary": "团队从 15 个领域的 1,167 项评测工作中整理出 269 项可复用技能，把任务设计、方案复核、构建和执行验证分给四种角色。分析编程测试记录时，团队发现有些智能体一看到原有测试通过就停止修改，遗漏了边界条件或破坏了已有功能。",
+      "source": "作者项目仓库与论文 arXiv:2612.40707，首版于 2026-12-24（UTC）提交，入选 2026-12-28 Hugging Face Daily Papers。2026-12-29 核验，归档至 2026-12-28 日报。",
+      "highlight": "给评测生成器一条真实的功能变更要求，再检查它生成的测试是否同时覆盖新功能和旧行为。",
+      "tags": [
+        "BenchSage",
+        "Agent Evaluation",
+        "Test Generation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 9,
+      "time": "2026-12-28",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "AWS Quick 在美国政府云西部区域开放自动化流程和带引用的研究报告",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+      "summary": "该区域的用户可以在对话里描述业务流程，由 Quick 生成按需或定时执行的自动化任务。研究功能可综合多个来源生成带引用的报告，聊天智能体也能分工协作，在浏览器关闭后继续工作。",
+      "source": "AWS 官方更新订阅源，北京时间 2026-12-28 23:00 发布。2026-12-29 核验，归档至 2026-12-28 日报。",
+      "highlight": "适合把一次性调研改成周期性任务，先抽查报告中的引文能否支持对应结论，再决定是否定期运行。",
+      "tags": [
+        "AWS Quick",
+        "Workflow Automation",
+        "Research Agents"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 10,
+      "time": "2026-12-28",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Basil 1B 公开分块扩散语言模型的训练、专家合并与推理代码",
+      "url": "https://github.com/Rhine-AI-Lab/basil",
+      "summary": "Basil 将序列切成每块 32 个词元，在块内通过多轮去噪生成内容。监督微调后，团队再用强化学习训练数学、代码和科学三个领域的专家，合并时分别调整更新幅度。论文报告的约 1,500 个 H200 GPU 小时覆盖预训练与微调阶段。",
+      "source": "作者项目仓库与论文 arXiv:2612.37545，首版于 2026-12-22（UTC）提交，入选 2026-12-28 Hugging Face Daily Papers。2026-12-29 核验，归档至 2026-12-28 日报。",
+      "highlight": "仓库把预训练、后训练和推理代码分开，方便检查哪一步改变了解题准确率，哪一步影响生成速度。",
+      "tags": [
+        "Diffusion Language Models",
+        "Reinforcement Learning",
+        "Model Merging"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 11,
+      "time": "2026-12-28",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "NusaStack 作者演示如何在 CPU 和 Apple Metal 上使用预编译算子",
+      "url": "https://huggingface.co/blog/ridloabelian/nusastack-edge-transformer-kernels-cpu-metal",
+      "summary": "教程介绍四个预编译算子包，涉及归一化、门控激活和旋转位置编码。作者在 M4 Pro 上测试时，将残差相加和归一化合并后，一组单精度输入的 CPU 耗时从 0.210 毫秒降至 0.094 毫秒。该数字只覆盖这组输入上的单项操作。",
+      "source": "Hugging Face 社区作者 ridloabelian 的文章，北京时间 2026-12-28 15:28 发布。2026-12-29 核验，归档至 2026-12-28 日报。",
+      "highlight": "部署前先核对系统、处理器架构和 PyTorch 版本，再用实际输入尺寸比较输出误差与耗时。",
+      "tags": [
+        "Edge Inference",
+        "PyTorch",
+        "Apple Metal"
+      ],
+      "id": 12,
+      "time": "2026-12-28",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Obs2Act 让机器人把规划教训写成文字，把感知经验保存为可执行工具",
+      "url": "https://arxiv.org/abs/2612.40783",
+      "summary": "机器人逐步记录目标、关键观测、动作和验证结果，任务结束后再区分规划错误和感知错误。前者写入文字记忆，后者用于修复或生成感知工具。作者在三项真机任务上报告，迭代三轮后，相比只用文字记忆的基线，总体成功率提高了 40 个百分点。",
+      "source": "作者论文 arXiv:2612.40783，首版于 2026-12-24（UTC）提交，入选 2026-12-28 Hugging Face Daily Papers。2026-12-29 核验，归档至 2026-12-28 日报。",
+      "highlight": "机器人插接失败时，可以分开追查动作顺序和接触判定，避免把传感器判断错误写成错误的操作建议。",
+      "tags": [
+        "Robot Learning",
+        "Tool Use",
+        "Agent Memory"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 13,
+      "time": "2026-12-28",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Talk2Switch 测试用户中途改口后，机器人能否接着当前场景完成新任务",
+      "url": "https://arxiv.org/abs/2612.37610",
+      "summary": "这套评测让机器人在物品已被移动的情况下接收新指令，保留前面动作造成的状态变化。研究团队分别统计机器人是否完成新目标并满足限制，以及它能否正确处理口头请求。配套的 SHINE 框架让规划、验证和恢复等角色共享按时间记录的场景记忆。",
+      "source": "作者论文 arXiv:2612.37610，首版于 2026-12-22（UTC）提交，入选 2026-12-28 Hugging Face Daily Papers。2026-12-29 核验，归档至 2026-12-28 日报。",
+      "highlight": "把口头指令的理解和最终动作分开打分，能识别出已经听懂要求、却仍按旧计划行动的情况。",
+      "tags": [
+        "Task Switching",
+        "Voice Interaction",
+        "Robotics"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 14,
+      "time": "2026-12-28",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "优化大模型 CUDA 算子之前，怎样估算整次推理能快多少？",
+      "url": "https://huggingface.co/blog/RightNowAI/cuda-kernel-optimization-for-llms",
+      "summary": "RightNowAI 建议固定提示词、输出长度和并发量，分别统计读取输入与生成回答时各算子占用的 GPU 时间。按文中的理论示例，某算子如果只占总耗时的 10%，即使它本身快一倍，整体速度也只会提高约 5%。",
+      "source": "Hugging Face 社区作者 RightNowAI 的文章，北京时间 2026-12-28 02:52 发布。2026-12-29 核验，归档至 2026-12-28 日报。",
+      "highlight": "先多跑几轮测出原始速度的波动范围。如果预期收益还小于波动，就优先检查耗时占比更大的操作。",
+      "tags": [
+        "CUDA",
+        "Profiling",
+        "Inference Optimization"
+      ],
+      "id": 15,
+      "time": "2026-12-28",
+      "stars": null
+    }
+  ]
+}

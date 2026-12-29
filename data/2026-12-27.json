@@ -1,0 +1,285 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "蚂蚁 inclusionAI 用 CalibFlow 把十套专用模型与适配器合入一个 Qwen4 模型",
+      "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "summary": "Uni-Merge 团队以 Qwen4-35B-A3B 为底座，合并三套完整权重和七套适配器，省去了重新训练的步骤。团队报告，合并后 C-Eval 得分从 59.81 升至 76.08，指令遵循评测 IFEval 从 76.34 升至 81.70。仓库提供 BF16 和 GGUF 两种格式。",
+      "source": "inclusionAI 于北京时间 2026-12-27 09:32 在 Hugging Face 创建模型仓库，已核对当日提交 4b7be7d3 的说明与文件。2026-12-29 核验，归档至 2026-12-27 日报。",
+      "highlight": "同一次合并在视觉问答基准 MMMU 上只提升了 1 分。选择模型时值得按实际任务分别比较收益。",
+      "tags": [
+        "Model Merging",
+        "Qwen4",
+        "LoRA",
+        "Multimodal Models"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 1,
+      "time": "2026-12-27",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "CrewAI 1.15.55 用摘要保留旧工具结果，智能体可按需回看原文",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55",
+      "summary": "CrewAI 可以把较早的工具结果以提纲形式交给智能体，遇到需要核实的细节时再读取完整内容。版本还加入面向 Excel 文件的语义搜索工具 XLSXSearchTool，并修复了恢复记忆时未保留原模型配置的问题。",
+      "source": "crewAIInc/crewAI 官方 GitHub Releases，北京时间 2026-12-27 06:01 发布 1.15.55。2026-12-29 核验，归档至 2026-12-27 日报。",
+      "highlight": "用一份长表格测试跨轮追问，检查智能体引用合计数时能否查回原先命中的明细行。",
+      "tags": [
+        "CrewAI",
+        "Tool Use",
+        "Context Management",
+        "Semantic Search"
+      ],
+      "topic": [
+        "agent",
+        "memory",
+        "rag"
+      ],
+      "id": 2,
+      "time": "2026-12-27",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Diffusers.js Studio 在浏览器里用本机显卡生成和编辑图片",
+      "url": "https://huggingface.co/blog/Monster-Code/diffusersjs-studio",
+      "summary": "浏览器通过 WebGPU 在本机运行模型，首次下载的权重会缓存在浏览器里。用户可以用 Qwen-Image 编辑图像，再用 Kandinsky ImageSR 2.0 放大两倍或四倍。作品保存在当前浏览器的 IndexedDB 图库中。",
+      "source": "Hugging Face 社区作者 Monster-Code 的文章，北京时间 2026-12-27 22:21 发布。2026-12-29 核验，归档至 2026-12-27 日报。",
+      "highlight": "第一次计时要单独记录权重下载。清理网站数据前，可以先从图库导出需要保留的作品。",
+      "tags": [
+        "WebGPU",
+        "Diffusers.js",
+        "Image Editing"
+      ],
+      "id": 3,
+      "time": "2026-12-27",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "SupraLabs 提供 5,600 段计算器对话，拆分出 16,170 个助手训练回合",
+      "url": "https://huggingface.co/datasets/SupraLabs/Calculator-Use-Agent-5K",
+      "summary": "数据集把一次完整对话拆成多条训练样本，每条保留此前的提问、工具调用和返回值，目标是下一步操作或最终回答。调用与结果通过标识符配对，部分样本还模拟了工具报错和可用工具变化。",
+      "source": "SupraLabs 于北京时间 2026-12-27 01:43 在 Hugging Face 创建数据集仓库，已核对当日提交 2184bf20 的说明与文件。2026-12-29 核验，归档至 2026-12-27 日报。",
+      "highlight": "划分训练集与测试集时，应让同一段对话的所有回合留在同一侧，避免后续样本的历史泄露前一步答案。",
+      "tags": [
+        "Function Calling",
+        "Training Data",
+        "Supervised Fine-Tuning"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 4,
+      "time": "2026-12-27",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "日本国立信息学研究所推出面向日英学术任务的 80 亿参数推理模型",
+      "url": "https://huggingface.co/llm-jp/sci-llm-jp-4-8b-thinking",
+      "summary": "LLM-jp 团队先在学术文本上继续预训练，再分两阶段微调推理、编程和工具使用能力，最后用可验证奖励把强化学习的上下文从 32K 延长到 64K。团队报告，sci-llm-jp-4-8b-thinking 在 SciBench v1.1 的平均分为 65.8，同系列的 llm-jp-4.1-8b-thinking 得分为 54.5。",
+      "source": "llm-jp 于北京时间 2026-12-27 15:52 在 Hugging Face 创建模型仓库，已核对当日提交 e142d898 的说明与文件。2026-12-29 核验，归档至 2026-12-27 日报。",
+      "highlight": "模型卡同时列出英语和日语的测试结果，便于检查同类科学问题换一种语言后是否仍能答对。",
+      "tags": [
+        "LLM-jp",
+        "Scientific Reasoning",
+        "RLVR",
+        "SFT"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 5,
+      "time": "2026-12-27",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "怎样判断智能体交接时有没有把付款人和收款人弄反？",
+      "url": "https://huggingface.co/blog/prabhatkr/why-agent-eval-is-hard",
+      "summary": "作者建议在任务开始时单独记录动作发起者、对象、接收者、数量、单位和限制范围，让这张记录随任务传递。每次交接都可检查字段，并在最后对照实际工具参数。文章还复盘了评测误差，有八次调用因多传了一个备注字段而被判错，付款人、收款人和金额都正确。",
+      "source": "Hugging Face 社区作者 prabhatkr 的文章，北京时间 2026-12-27 18:11 发布。2026-12-29 核验，归档至 2026-12-27 日报。",
+      "highlight": "把业务字段错误和接口格式错误分开统计，才能判断应改进任务理解还是参数生成。",
+      "tags": [
+        "Agent Evaluation",
+        "Multi-Agent Systems",
+        "Tool Calling"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 6,
+      "time": "2026-12-27",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "H3 Vanish Anything 用文字指定视频里要移除的对象",
+      "url": "https://huggingface.co/subash/H3-Vanish-Anything",
+      "summary": "这款 MiniMax H3 的 LoRA 允许用户直接描述需要移除的物体或特效，省去逐帧绘制遮罩的步骤。作者用 971 对视频训练，每对包含一个真实镜头及其加入道具、烟雾或降雪等元素后的版本。",
+      "source": "subash 于北京时间 2026-12-27 17:54 在 Hugging Face 创建模型仓库，已核对当日提交 9194e61a 的说明与文件。2026-12-29 核验，归档至 2026-12-27 日报。",
+      "highlight": "测试时可以挑选前景遮挡和相机移动同时发生的镜头，观察物体消失后背景能否保持连续。",
+      "tags": [
+        "Video Editing",
+        "LoRA",
+        "MiniMax H3"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 7,
+      "time": "2026-12-27",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "llama.cpp b13733 允许在支持的设备上选用 BF16 激活值",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
+      "summary": "新版本为 llama.cpp 和 llama-bench 增加了 --act-type 选项，可以在支持的模型和设备上选择 BF16。部分计算仍保留 FP32 精度，例如 Qwen3.5 相关实现中的门控和状态更新。",
+      "source": "ggml-org/llama.cpp 官方 GitHub Releases，北京时间 2026-12-27 22:53 发布 b13733。2026-12-29 核验，归档至 2026-12-27 日报。",
+      "highlight": "保持权重、上下文长度和批量大小一致，再比较两种激活精度下的显存占用、吞吐量和输出差异。",
+      "tags": [
+        "llama.cpp",
+        "BF16",
+        "Inference"
+      ],
+      "id": 8,
+      "time": "2026-12-27",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "TeluguStructQA 给泰卢固语教材问答配上可追溯的章节出处",
+      "url": "https://huggingface.co/datasets/pavanipotturi/TeluguStructQA",
+      "summary": "该数据集覆盖语言、科学和社会科学三类教材，每类都单独提供文档库和问答集。每条问题记录都含教材编号、相关文档标题和参考答案，标题可以对应到所属学科的原文。",
+      "source": "pavanipotturi 于北京时间 2026-12-27 01:10 在 Hugging Face 创建数据集仓库，已核对当日提交 4f407e12 的说明与文件。2026-12-29 核验，归档至 2026-12-27 日报。",
+      "highlight": "先检查检索结果是否命中指定章节，再评分最终答案，可以把找错材料与读错材料分开。",
+      "tags": [
+        "RAG",
+        "Information Retrieval",
+        "Telugu",
+        "Question Answering"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 9,
+      "time": "2026-12-27",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "五个 Ideogram 4.6 适配器可以从图片生成深度、法线和姿态等六类图",
+      "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora",
+      "summary": "MatatabiAI 为不同视觉任务训练 LoRA，其中普通分割与补全被遮挡区域的分割共用一组权重。作者称每项任务使用约 1,000 至 4,400 对训练样本，并提供工作流和示例图。",
+      "source": "MatatabiAI 于北京时间 2026-12-27 06:52 在 Hugging Face 创建模型仓库，已核对当日提交 2431033d 的说明与文件。2026-12-29 核验，归档至 2026-12-27 日报。",
+      "highlight": "相对深度图适合观察前后关系。将生成结果用于三维场景前，还需要核对尺度和遮挡边界。",
+      "tags": [
+        "Computer Vision",
+        "Depth Estimation",
+        "Segmentation",
+        "LoRA"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 10,
+      "time": "2026-12-27",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "在多台工作站部署本地编程助手，如何测出长对话后段的速度？",
+      "url": "https://huggingface.co/blog/RightNowAI/private-coding-models-on-developer-workstations",
+      "summary": "RightNowAI 建议固定模型提交版本、配置文件和测试命令，显式设置上下文长度以及放到 GPU 上的层数。示例分别在空上下文和已有 32,768 个词元的情况下读取 8,192 个新词元、生成 256 个词元，各重复五次。",
+      "source": "Hugging Face 社区作者 RightNowAI 的文章，北京时间 2026-12-27 02:30 发布。2026-12-29 核验，归档至 2026-12-27 日报。",
+      "highlight": "再计时一次从提交编程要求到测试通过的完整任务，能看出推理加速给用户节省了多少等待时间。",
+      "tags": [
+        "Local Inference",
+        "Coding Agents",
+        "Benchmarking"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 11,
+      "time": "2026-12-27",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Vercel AI SDK 7.1.21 修复动态工具参数中断后无法继续接收的问题",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.21",
+      "summary": "AI SDK 在创建动态工具消息片段时会保留已经收到的原始输入，供后续恢复参数流时使用。新版还让静态和动态工具共用更新逻辑，减少打包时的重复代码。",
+      "source": "vercel/ai 官方 GitHub Releases，北京时间 2026-12-27 08:16 发布 ai@7.1.21。2026-12-29 核验，归档至 2026-12-27 日报。",
+      "highlight": "可在一段参数尚未完整到达时断开再恢复连接，检查最终工具输入是否缺失前半段或重复拼接。",
+      "tags": [
+        "AI SDK",
+        "Streaming",
+        "Tool Calling"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 12,
+      "time": "2026-12-27",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Drama-3-Japanese v2 将声音特征和说话方式拆成两组描述",
+      "url": "https://huggingface.co/Aratako/Drama-3-Japanese-v2",
+      "summary": "Aratako 在 Fish Audio Drama 3 上微调日语单人语音模型，用户可以分别描述音色和整段话的情绪、语速。新版本沿用 Drama 3 的英文自由标签及七种区间标签，旧版日语标签需要转换后再使用。",
+      "source": "Aratako 于北京时间 2026-12-27 10:39 在 Hugging Face 创建模型仓库，已核对当日提交 32612a38 的说明与文件。2026-12-29 核验，归档至 2026-12-27 日报。",
+      "highlight": "为角色录制不同情绪的台词时，可以固定音色描述，只调整语速和情绪，逐句比较说话人的一致性。",
+      "tags": [
+        "Text-to-Speech",
+        "Japanese",
+        "Voice Design"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 13,
+      "time": "2026-12-27",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Supervision 0.34.3 修复视觉检测结果导出失败和透明通道丢失",
+      "url": "https://github.com/roboflow/supervision/releases/tag/0.34.3",
+      "summary": "JSONSink 可以写出日期、时间和 NumPy 时间戳。新版在笔记本中绘图时保留图像的透明通道，合并检测结果时也把掩码中隐藏的像素视为背景。",
+      "source": "roboflow/supervision 官方 GitHub Releases，北京时间 2026-12-27 02:11 发布 0.34.3。2026-12-29 核验，归档至 2026-12-27 日报。",
+      "highlight": "用带时间戳和透明边缘的检测样本跑一遍导出、合并和可视化，能同时检查数据与显示是否一致。",
+      "tags": [
+        "Computer Vision",
+        "Segmentation",
+        "Roboflow"
+      ],
+      "id": 14,
+      "time": "2026-12-27",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "LogicTrap 用一条线索把同一道逻辑题改成唯一解、多解和无解",
+      "url": "https://huggingface.co/datasets/RedCatTeam/LogicTrap-V1",
+      "summary": "LogicTrap-V1 收录 3,900 组三联题，共 11,700 道，提供英语和俄语版本。每组只有一条线索发生变化，其类型和位置保持不变，作者用 Z3 验证各题的解是否存在及是否唯一。",
+      "source": "RedCatTeam 于北京时间 2026-12-27 21:18 在 Hugging Face 创建数据集仓库，已核对当日提交 45718757 的说明与文件。2026-12-29 核验，归档至 2026-12-27 日报。",
+      "highlight": "按整组三题是否都判断正确来评分，可以发现模型是否习惯在条件不足时也给出唯一答案。",
+      "tags": [
+        "Logical Reasoning",
+        "Evaluation",
+        "Multilingual NLP"
+      ],
+      "id": 15,
+      "time": "2026-12-27",
+      "stars": null
+    }
+  ]
+}

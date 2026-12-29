@@ -1,0 +1,279 @@
+{
+  "items": [
+    {
+      "category": "news",
+      "title": "Amazon Bedrock 开放 OpenAI 智能体托管预览，支持跨多轮任务保留会话",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "summary": "AWS 在部分区域开放预览，由 Bedrock 运行 OpenAI 的 Codex 执行框架并保存会话状态，工具仍在客户控制的计算环境中执行。官方演示中，智能体先发现发票金额高出采购单 15%，等供应商提交修正版后，再沿用原会话核对差额。",
+      "source": "AWS 官方产品公告，北京时间 2026-12-29 01:08 发布。2026-12-29 核验并归档。",
+      "highlight": "测试长任务时，可以把同一份文件的两次修订隔开提交，检查智能体是否记得上次发现的问题，并使用最新版本复核。",
+      "tags": [
+        "Amazon Bedrock",
+        "OpenAI",
+        "Managed Agents"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 1,
+      "time": "2026-12-29",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "TerraWeld 用少量生成的全景图重建三维场景，逐处修复视角切换时的错位",
+      "url": "https://arxiv.org/abs/2612.42213",
+      "summary": "TerraWeld 先按图像区域对齐深度，让不同视角里同一面墙或地板落到一致的位置，再建立三维高斯场景。系统在每个位置修复周围多个方向的画面，并复用这些画面更新局部纹理。作者在 50 个场景上报告，相比所测基线，平均视觉质量评分更高，跟踪误差更低。",
+      "source": "作者论文 arXiv:2612.42213，首版于 2026-12-25（UTC）提交，入选 2026-12-29 Hugging Face Daily Papers。2026-12-29 核验并归档。",
+      "highlight": "沿原路走回起点时，观察门框边缘和墙面纹理能否对齐，可以发现只看单帧容易漏掉的问题。",
+      "tags": [
+        "3D Reconstruction",
+        "Gaussian Splatting",
+        "World Generation"
+      ],
+      "id": 2,
+      "time": "2026-12-29",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Diffusers 0.44.0 接入 Ideogram 4.6 dev，重复编辑时可保留未改动区域的像素",
+      "url": "https://github.com/huggingface/diffusers/releases/tag/v0.44.0",
+      "summary": "Ideogram 4.6 dev 支持用一张或多张参考图编辑画面。当输出与参考图尺寸一致时，默认开启的 snapback 功能会从第一张参考图还原未变化的像素，使用时需要安装 OpenCV。新版还提供了实验性的命令行服务，可通过 HTTP 调用生成流程。",
+      "source": "huggingface/diffusers 官方 GitHub Releases，北京时间 2026-12-29 13:29 发布 v0.44.0。2026-12-29 核验并归档。",
+      "highlight": "连续替换同一张产品图的背景时，可以比较开关该功能前后，包装小字和衣物纹理是否逐轮变模糊。",
+      "tags": [
+        "Diffusers",
+        "Image Editing",
+        "Ideogram"
+      ],
+      "id": 3,
+      "time": "2026-12-29",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Chronicle 把实时语音应答和后台任务执行分开评测",
+      "url": "https://github.com/NARUTO-2024/Chronicle",
+      "summary": "语音助手一边听用户补充要求，一边把耗时工作交给后台，任一环节出错都可能影响最终结果。Chronicle 提供训练与评测代码，配套的 WavAgentBench 包含 749 个单轮快照和 258 个端到端任务，可以分别测试实时对话、调用本地工具和异步委派。",
+      "source": "作者仓库与配套论文 arXiv:2612.41890，首版于 2026-12-25（UTC）提交，入选 2026-12-29 Hugging Face Daily Papers。2026-12-29 核验并归档。",
+      "highlight": "对同一请求分别检查口头答复、委派参数与最终文件，能判断错误发生在听懂需求、转交任务还是执行阶段。",
+      "tags": [
+        "Voice Agents",
+        "Full Duplex",
+        "WavAgentBench"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 4,
+      "time": "2026-12-29",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Qwen Code 0.34.0 可让新子会话执行已批准的计划",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "summary": "用户在 Web Shell 中批准方案后，可以另开子会话执行。服务端创建子会话时也能单独指定推理强度。桌面端新增托盘任务中心，方便查看后台进程状态、运行中的任务和最近会话。",
+      "source": "QwenLM/qwen-code 官方 GitHub Releases，北京时间 2026-12-29 09:00 发布 v0.34.0。2026-12-29 核验并归档。",
+      "highlight": "在计划中写明允许修改的文件和验收条件，再检查新会话是否能独立完成任务，可以发现交接时遗漏的信息。",
+      "tags": [
+        "Qwen Code",
+        "Coding Agents",
+        "Task Delegation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 5,
+      "time": "2026-12-29",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "LangChain JS 修复重复合并会话状态的问题，四次追加曾写出十五条记录",
+      "url": "https://github.com/langchain-ai/langchainjs/releases/tag/langchain%401.6.16",
+      "summary": "带中间件的 createAgent 之前会把同一会话保存的状态再次当作输入，触发重复合并。官方示例里，每次调用只向列表追加一项，四次调用后却得到 15 项。1.6.16 修正了这条状态传递路径。",
+      "source": "langchain-ai/langchainjs 官方 GitHub Releases，北京时间 2026-12-29 13:04 发布 langchain@1.6.16。2026-12-29 核验并归档。",
+      "highlight": "给每次调用分配不同编号，连续执行四次后核对数量和顺序，能比只检查最后一条消息更早发现重复写入。",
+      "tags": [
+        "LangChain JS",
+        "Conversation State",
+        "Middleware"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 6,
+      "time": "2026-12-29",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "WEX 让智能体代员工调用内部工具时沿用员工本人的权限",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "summary": "WEX 用 Amazon Bedrock AgentCore 搭建了共同的 MCP 网关，供近 6,500 名员工和智能体访问企业系统。以个人名义发起的工具调用会带上身份服务颁发的凭据，并沿用该员工的访问范围，便于追溯工单和查询由谁发起。",
+      "source": "AWS 与 WEX 工程团队的实践文章，北京时间 2026-12-29 02:05 发布。2026-12-29 核验并归档。",
+      "highlight": "可以用权限不同的两个测试账号提出相同查询，分别核查返回内容和审计记录中的调用者。",
+      "tags": [
+        "MCP",
+        "AgentCore",
+        "Identity Management"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 7,
+      "time": "2026-12-29",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Coding-WAM 先让机器人在仿真中完成任务，再用成功录像指导实机动作",
+      "url": "https://github.com/BWR-hhh/Coding-WAM",
+      "summary": "编程智能体从一张带深度信息的图像建立物理仿真场景，反复修改动作程序直至仿真成功，再把机器人视角的录像交给控制模型。七项未见过的 RoboTwin 2.0 任务中，在微调数据相同的条件下，使用仿真录像的平均成功率为 61.6%，使用人类示范录像为 54.6%。",
+      "source": "作者仓库与配套论文 arXiv:2612.42338，首版于 2026-12-25（UTC）提交，入选 2026-12-29 Hugging Face Daily Papers。2026-12-29 核验并归档。",
+      "highlight": "论文另列了实机结果。在新布局中，机器人尝试把陌生罐子放到指定位置，30 次中成功 24 次。",
+      "tags": [
+        "Robot Learning",
+        "Physical Simulation",
+        "World Action Models"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 8,
+      "time": "2026-12-29",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "蒸馏后回答变得像谁？Bolt E2B 的篇幅与措辞给出不同线索",
+      "url": "https://huggingface.co/blog/AlElG/model-inheritance-part-2-response-length",
+      "summary": "作者比较了 Bolt E2B、它的基础模型 Gemma 4 E2B IT 与教师模型 Nemotron 3.5 Bolt E4B 在 818 条指令上的回答。按单词数衡量，学生模型有 611 条回答更接近教师。改看用词重合度，则有 481 条更接近基础模型。",
+      "source": "Hugging Face 社区作者 AlElG 的实验记录，北京时间 2026-12-29 01:16 发布。2026-12-29 核验并归档。",
+      "highlight": "这项对照只涉及一组模型。评估蒸馏效果时，可以把回答长短、措辞和指令完成率分开统计。",
+      "tags": [
+        "On-Policy Distillation",
+        "Instruction Following",
+        "Evaluation"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 9,
+      "time": "2026-12-29",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Pydantic AI 2.85.0 可按需加载 MCP 技能，并在压缩上下文时保留工作流状态",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+      "summary": "启用 include_skills 后，MCP 服务提供的技能可以等到需要时再加载。开发者还能把 DynamicWorkflow 和 RepoContext 的相关内容保留到本次运行结束，让智能体在压缩对话历史后继续使用它们。",
+      "source": "pydantic/pydantic-ai 官方 GitHub Releases，北京时间 2026-12-29 01:07 发布 v2.85.0。2026-12-29 核验并归档。",
+      "highlight": "选一项有多个阶段的仓库任务，在中途压缩对话，再检查当前阶段和操作目录是否仍然正确。",
+      "tags": [
+        "Pydantic AI",
+        "MCP",
+        "Context Compaction"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 10,
+      "time": "2026-12-29",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Google 演示如何用搜索 AI 模式把个人计划排进日历",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "summary": "Google 的新年计划指南演示了如何在 AI 模式的 Canvas 中制定训练日程，以及怎样寻找附近的网球课或烹饪课。用户还可以通过 Personal Intelligence 连接 Google 日历，把选好的课程安排进现有日程。",
+      "source": "Google 搜索官方博客订阅源，北京时间 2026-12-29 00:00 发布。2026-12-29 核验并归档。",
+      "highlight": "试用时可以给定几个已有约会和一段可用时间，观察助手能否在推荐课程时避开冲突。",
+      "tags": [
+        "Google Search",
+        "AI Mode",
+        "Personalization"
+      ],
+      "topic": [
+        "memory"
+      ],
+      "id": 11,
+      "time": "2026-12-29",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "多人共用智能体时，谁提出要求、谁批准执行需要分别记录",
+      "url": "https://arxiv.org/abs/2612.42483",
+      "summary": "这篇综述沿着信息共享、团队记忆、任务规划和执行等环节，梳理多人协作中常见的交接问题。比如计划被改写后，旧方案的批准状态可能被带到新方案中。作者还区分了真实团队研究、模拟用户实验和纯智能体评测的证据。",
+      "source": "作者论文 arXiv:2612.42483，首版于 2026-12-26（UTC）提交，入选 2026-12-29 Hugging Face Daily Papers。2026-12-29 核验并归档。",
+      "highlight": "测试协作助手时，可以安排一人提议、另一人审批，再由第三人修改范围，检查系统能否追溯每个决定对应的版本。",
+      "tags": [
+        "Team Agents",
+        "Shared Memory",
+        "Human Collaboration"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 12,
+      "time": "2026-12-29",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "模型推理加速后，怎样判断输出是否仍然一致？",
+      "url": "https://huggingface.co/blog/RightNowAI/check-an-optimized-model-gives-the-same-outputs",
+      "summary": "作者建议先让原版模型对同一批输入重复运行，测出它本身的波动，再与优化版比较。逐个词元相同、数值误差在容许范围内、评测总分相同，分别回答了不同的问题。即使总分持平，具体答错的样本也可能已经换了一批。",
+      "source": "RightNowAI 在 Hugging Face 发布的测试指南，北京时间 2026-12-29 03:01 发布。2026-12-29 核验并归档。",
+      "highlight": "保留逐题结果，优先检查从正确变成错误的样本，再定位差异首次出现在哪一层或哪一个词元。",
+      "tags": [
+        "Inference Optimization",
+        "Regression Testing",
+        "Model Evaluation"
+      ],
+      "id": 13,
+      "time": "2026-12-29",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "ContrastFlow 用遮挡前后的预测差异，让机器人动作跟上物体位置变化",
+      "url": "https://github.com/dwipddalal/ContrastFlow",
+      "summary": "研究者发现，机器人模型即使已经关注目标区域，动作仍可能偏向训练时见过的位置。ContrastFlow 临时遮住受关注的视觉信息，用前后两次预测的差异调整动作生成，无需额外训练或辅助模型。作者在仿真环境和四项实机精细操作任务上进行了测试。",
+      "source": "作者仓库与配套论文 arXiv:2612.27445，首版于 2026-12-16（UTC）提交，入选 2026-12-29 Hugging Face Daily Papers。2026-12-29 核验并归档。",
+      "highlight": "把目标放到训练中不常见的位置，分别记录动作落点的平均偏差和多次尝试的离散程度，能看出动作是否更准、更稳定。",
+      "tags": [
+        "Robot Manipulation",
+        "Vision Language Action",
+        "Test-Time Inference"
+      ],
+      "id": 14,
+      "time": "2026-12-29",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "招标文件核对实验发现，13 项误判中有 12 项出在规则判断",
+      "url": "https://huggingface.co/blog/animeshQKD/bid-or-no-bid-a-tender-checker-where-code-not-the",
+      "summary": "Bid or No-Bid 用语言模型提取印度 GeM 服务招标文件的条件并附原文，再由代码核对企业资料。作者在 12 份留出的文件上做了一轮测试，发现 13 个被误标为满足的单项条件中，12 个源于程序对声明、办公地点或许可证的判断。这里统计的是单项条件，整份投标的结论另算。",
+      "source": "Hugging Face 社区作者 animeshQKD 的实验记录，北京时间 2026-12-29 14:02 发布。2026-12-29 核验并归档。",
+      "highlight": "给规则引擎补测试时，可以专门加入资料不全的样本，检查它能否把无法确定的条件交给人工复核。",
+      "tags": [
+        "Document AI",
+        "Information Extraction",
+        "Error Analysis"
+      ],
+      "id": 15,
+      "time": "2026-12-29",
+      "stars": null
+    }
+  ]
+}
