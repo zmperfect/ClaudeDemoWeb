@@ -1,0 +1,287 @@
+{
+  "items": [
+    {
+      "category": "repo",
+      "title": "BlenderWorks 让智能体交付可检查的三维工程，最佳模型完整通过率为 49.3%",
+      "url": "https://github.com/nopnor/BlenderWorks",
+      "summary": "研究者依据实测图纸、技术手册和专利设计了 67 项 Blender 任务，涵盖从零建模、制作动画和修复场景。评测先识别各部件，再用 505 项自动检查验证几何形状、运动关系和原有部件是否完好。8 款参测模型中，GPT-6.2 Sol 综合得分最高，为 81.4%，但它只完整解决了 49.3% 的任务。",
+      "source": "作者仓库与配套论文 arXiv:2612.43824，首版于 2026-12-27（UTC）提交，入选 2026-12-31 Hugging Face Daily Papers。2026-12-31 核验并归档。",
+      "highlight": "验收带铰链的零件时，可以换个角度查看接缝，再播放完整动作，检查本该刚性的部件有没有被拉长。",
+      "tags": [
+        "Blender",
+        "3D Modeling",
+        "Agent Evaluation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 1,
+      "time": "2026-12-31",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Agnes 3.1 Flash 开放模型权重，支持百万词元上下文和图像、视频输入",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+      "summary": "Agnes 3.1 Flash 的语言模型部分约有 420 亿个参数，每个词元激活约 44 亿个。模型支持原生工具调用，可调整推理强度，上下文窗口为 1,048,576 个词元。团队同时提供图像和视频处理器，以及 vLLM 插件。",
+      "source": "Agnes-AI 于北京时间 2026-12-31 17:49 在 Hugging Face 创建仓库，依据当日提交 1dee682a 的说明与文件。2026-12-31 核验并归档。",
+      "highlight": "估算部署成本时还要核对主机内存。模型另有一张约 200 亿参数的词组嵌入表，推理时放在主机内存中。",
+      "tags": [
+        "Vision-Language Models",
+        "Long Context",
+        "Tool Calling",
+        "Mixture of Experts"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 2,
+      "time": "2026-12-31",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Amazon SageMaker 可在自有 HyperPod 集群上压测大模型推理配置",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "summary": "使用 Amazon EKS 管理 HyperPod 集群的团队，现在可以按自己的模型和流量特征比较部署方案。用户选择提高吞吐量、缩短首个词元等待时间或降低成本后，服务会筛选容器、张量并行度和批大小，用 NVIDIA AIPerf 实测并给出排序。",
+      "source": "AWS 官方产品公告，北京时间 2026-12-31 07:30 发布。2026-12-31 核验并归档。",
+      "highlight": "分别用短对话和长文档请求做两轮测试，看看同一套配置在不同负载下的排名是否变化。",
+      "tags": [
+        "SageMaker",
+        "LLM Inference",
+        "Benchmarking"
+      ],
+      "id": 3,
+      "time": "2026-12-31",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "腾讯 ARC 的 WorldBind 让生成场景在绕行一圈后仍保留原来的纹理",
+      "url": "https://github.com/TencentARC/WorldBind",
+      "summary": "WorldBind 将物体表面的三维位置与历史关键帧中的外观信息分开保存。系统先追踪不同画面中同一处表面的对应关系，等多个视角的观测一致后再更新几何信息。重访时，它会把可信旧帧中的纹理映射到当前视角，减少反复生成造成的偏移。",
+      "source": "作者仓库与配套论文 arXiv:2612.47186，首版于 2026-12-29（UTC）提交，入选 2026-12-31 Hugging Face Daily Papers。2026-12-31 核验并归档。",
+      "highlight": "让镜头沿同一路线多次返回一扇门，分别观察门框位置与门牌图案的变化，可以区分几何偏移和纹理漂移。",
+      "tags": [
+        "World Models",
+        "Spatial Memory",
+        "Video Generation"
+      ],
+      "topic": [
+        "memory"
+      ],
+      "id": 4,
+      "time": "2026-12-31",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Youtu-VL-GUI 仅凭屏幕截图和键鼠操作完成跨平台桌面任务",
+      "url": "https://arxiv.org/abs/2612.48633",
+      "summary": "团队先从验证通过的操作示范中挑选步骤做监督微调，再在真实桌面环境中用强化学习训练模型。评测只允许使用图形界面，论文报告的成绩包括 macOS 上 MacArena 的 89.6%、Ubuntu 上 OSWorld 2.1 的 56.1% 和 Windows Agent Arena 的 67.5%。",
+      "source": "作者论文 arXiv:2612.48633，首版于 2026-12-30（UTC）提交，入选 2026-12-31 Hugging Face Daily Papers。2026-12-31 核验并归档。",
+      "highlight": "三个测试集的任务不同。比较两款桌面助手时，最好固定同一套任务，并说明是否允许调用终端或应用接口。",
+      "tags": [
+        "Computer Use",
+        "GUI Agents",
+        "Reinforcement Learning"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 5,
+      "time": "2026-12-31",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "同样的 2,000 道问答题，哪些只有多轮检索能答对？",
+      "url": "https://huggingface.co/datasets/MHkhan50/agentic-rag-router-oracle-labels",
+      "summary": "Agentic RAG Router 数据集记录了两个尺寸的 Qwen2.5 模型在直接回答、单轮检索和多轮检索共五种配置下的答案、得分与计算量。按词元级 F1 至少为 0.6 的判分标准复算，有 83 题只有多轮检索配置答对，另有 750 题五种配置全部答错。",
+      "source": "MHkhan50 于北京时间 2026-12-31 00:13 在 Hugging Face 创建仓库，依据当日提交 3469b7d9 的说明与文件，按 oracle_labels.csv 的五列判分记录复算。2026-12-31 核验并归档。",
+      "highlight": "路由标签中有 833 题指向多轮检索，其中包括全部 750 道无人答对的题。统计检索收益时，先用 none_correct 字段区分这两种情况。",
+      "tags": [
+        "RAG",
+        "Query Routing",
+        "Question Answering"
+      ],
+      "topic": [
+        "rag",
+        "agent"
+      ],
+      "id": 6,
+      "time": "2026-12-31",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "OpenClaw 修复重启后定时任务重复发送通知的问题",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.25",
+      "summary": "OpenClaw 在电脑从睡眠中唤醒后可以重试定时任务，并修复了周期任务在服务重启后重复发送 webhook 的问题。即使任务调用子智能体，运行时也会遵守任务所有者当前的工具和应用权限。",
+      "source": "openclaw/openclaw 官方 GitHub Releases，北京时间 2026-12-31 20:40 发布 v2026.12.25。2026-12-31 核验并归档。",
+      "highlight": "可用只写测试日志的定时任务模拟休眠和重启，核对每次计划执行的时间与实际通知次数。",
+      "tags": [
+        "OpenClaw",
+        "Scheduled Tasks",
+        "Reliability"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 7,
+      "time": "2026-12-31",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "Reelvolve 让智能体通过对照实验改进三维预演和视频生成的配合",
+      "url": "https://github.com/merrick-lei/reelvolve",
+      "summary": "用三维程序预演动作时，生成视频可能错过指定时机，又把预演模型的粗糙外观照搬下来。Reelvolve 让智能体根据试验结果调整指令、开发工具或重排流程，并把有效做法保留给后续任务。作者报告，在 CVRSI-Bench 上，搭配 MiniMax H3 和 Seedance 2.5 时，综合得分比各自初始版本提高了 7.1% 和 6.0%。",
+      "source": "作者仓库与配套论文 arXiv:2612.45391，首版于 2026-12-28（UTC）提交，入选 2026-12-31 Hugging Face Daily Papers。2026-12-31 核验并归档。",
+      "highlight": "检查两个物体相碰的镜头时，可以分别记录接触时刻是否准确、最终材质是否保留了预演的简陋外观。",
+      "tags": [
+        "Video Generation",
+        "3D Simulation",
+        "Agent Learning"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 8,
+      "time": "2026-12-31",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "Dropbox 怎样把分散在 20 多个系统里的产品资料整理成发布文档",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "summary": "Dropbox 将 Jira 工单、Figma 设计稿、Slack 讨论和内部文档等资料接入 AWS Quick 的多步流程。系统按用途生成版本说明、常见问题、客服指南和培训材料，再交给编辑审核。团队称，原本需要多天的资料整理和草拟工作现在可在几分钟内完成。",
+      "source": "AWS 与 Dropbox 团队的实践文章，北京时间 2026-12-31 00:32 发布。2026-12-31 核验并归档。",
+      "highlight": "抽查一项上线前临时变更的功能，看版本说明和客服指南是否都引用了最新决定，可以发现多份文档之间的冲突。",
+      "tags": [
+        "Document Retrieval",
+        "Enterprise Search",
+        "Workflow Automation"
+      ],
+      "topic": [
+        "rag",
+        "agent"
+      ],
+      "id": 9,
+      "time": "2026-12-31",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "DeepSWE-Pro 用 227 道编程题检查智能体能否同时满足相互依赖的需求",
+      "url": "https://huggingface.co/datasets/InfiX-ai/deep-swe-pro",
+      "summary": "这套评测覆盖 94 个代码仓库和 22 种编程语言。智能体提交补丁后，离线验证器会把补丁应用到干净的代码副本上。新增行为和原有功能的所有必测项都通过，任务才算完成。",
+      "source": "InfiX-ai 于北京时间 2026-12-31 14:54 在 Hugging Face 创建仓库，依据当日提交 8fe188dd 的说明与文件。2026-12-31 核验并归档。",
+      "highlight": "例如批量更新任务状态时，只要后续一项发生冲突，前面已生效的更新也得撤销，调用方才能从原状态重试。",
+      "tags": [
+        "Coding Agents",
+        "DeepSWE-Pro",
+        "Regression Testing"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 10,
+      "time": "2026-12-31",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "多轮智能体训练如何把任务最终结果反馈到前面的动作？",
+      "url": "https://arxiv.org/abs/2612.48151",
+      "summary": "Multi-Turn FlowRL 先按完整任务的结果确定训练目标，再将目标分配到各段交互记录中，只对智能体做出的动作计分。研究者在相同训练预算下与 GRPO 比较，任务成功率在 ALFWorld 上最多提高 4.69 个百分点，在 AppWorld 上最多提高 5.91 个百分点。",
+      "source": "作者论文 arXiv:2612.48151，首版于 2026-12-30（UTC）提交，入选 2026-12-31 Hugging Face Daily Papers。2026-12-31 核验并归档。",
+      "highlight": "除了最终成功率，还可以检查智能体是否反复回到同一状态，以及中途放弃的工作流有没有减少。",
+      "tags": [
+        "Multi-Turn RL",
+        "Credit Assignment",
+        "Agent Training"
+      ],
+      "topic": [
+        "post-training",
+        "agent"
+      ],
+      "id": 11,
+      "time": "2026-12-31",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "两张 AMD 显卡上的 llama-server 压测，短请求加速后长提示词反而变慢",
+      "url": "https://huggingface.co/blog/qmonaventures/llama-server-throughput-two-amd-gpus",
+      "summary": "作者用两张 Radeon AI PRO R9700 运行 Qwen3.6-27B，升级 llama.cpp 并关闭主机内存中的提示缓存和上下文检查点。八个客户端同时发短请求时，合计吞吐量从每秒 80 个词元升到 163 个。当请求共享较长的系统提示词时，修改这两项设置却让吞吐量接近减半。",
+      "source": "Hugging Face 社区作者 qmonaventures 的实验记录，北京时间 2026-12-31 05:58 发布。2026-12-31 核验并归档。",
+      "highlight": "短请求和共享长前缀的请求应分开测。前者能暴露状态复制的开销，后者能体现复用缓存的收益。",
+      "tags": [
+        "llama.cpp",
+        "AMD ROCm",
+        "Inference Throughput"
+      ],
+      "id": 12,
+      "time": "2026-12-31",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "SketchInbetween 让手绘线稿补帧时的细线和轮廓更连贯",
+      "url": "https://arxiv.org/abs/2612.47616",
+      "summary": "模型先在起止关键帧之间匹配线稿上的点，再预测这些点在中间帧可能经过的路径。同一组路径还用于筛选跨帧注意力最需要比较的画面区域。作者报告，在 ML240 测试中，这一做法减少了 50% 的注意力计算量，补帧质量没有下降。",
+      "source": "作者论文 arXiv:2612.47616，首版于 2026-12-30（UTC）提交，入选 2026-12-31 Hugging Face Daily Papers。2026-12-31 核验并归档。",
+      "highlight": "用交叉的发丝或快速转向的衣褶做测试，逐帧查看线条是否断开、粘连或突然换位。",
+      "tags": [
+        "Line Art",
+        "Animation",
+        "Frame Interpolation"
+      ],
+      "id": 13,
+      "time": "2026-12-31",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "多语种 GTE 向量模型量化实验，哪些层值得保留原精度？",
+      "url": "https://huggingface.co/blog/ridloabelian/gte-multilingual-base-onnx-mlx-4bit-edge",
+      "summary": "作者将 gte-multilingual-base 转换成 ONNX 和 Apple 芯片可用的 MLX 版本，用同一批 12 条多语种样本对照原始 FP32 向量。在 ONNX 动态 INT8 实验里，排除 36 个 GeGLU 投影层后，样本中最低的余弦相似度从 0.9576 提高到 0.9806。",
+      "source": "Hugging Face 社区作者 ridloabelian 的实验记录，北京时间 2026-12-31 03:44 发布。2026-12-31 核验并归档。",
+      "highlight": "这批样本只测量向量变化。部署到检索系统前，还需要用实际查询核对相关文档的排名和召回率。",
+      "tags": [
+        "Embeddings",
+        "ONNX",
+        "Quantization"
+      ],
+      "topic": [
+        "rag"
+      ],
+      "id": 14,
+      "time": "2026-12-31",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "GitHub 年度热门文章回顾，编程智能体怎样共享记忆和交叉审查代码",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "summary": "GitHub 汇总了 2026 年读者关注的工程实践，包括让编程助手、命令行工具和代码审查共享项目经验，以及让另一系列的模型复查初稿。文章也回顾了如何在 GitHub Actions 中安排智能体定期整理问题和维护文档。",
+      "source": "GitHub 官方博客年度回顾，北京时间 2026-12-31 00:00 发布。2026-12-31 核验并归档。",
+      "highlight": "选一项经常在代码审查时被指出的仓库约定，检查智能体能否在下一次编写代码时主动应用它。",
+      "tags": [
+        "GitHub Copilot",
+        "Code Review",
+        "Agent Memory"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 15,
+      "time": "2026-12-31",
+      "stars": null
+    }
+  ]
+}

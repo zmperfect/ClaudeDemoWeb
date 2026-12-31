@@ -1,0 +1,282 @@
+{
+  "items": [
+    {
+      "category": "repo",
+      "title": "CodeWorld-Bench 追踪视频里消失的传球动作，找出错误始于代码、镜头还是生成模型",
+      "url": "https://github.com/YiMu-VidGen/CodeWorld-Bench",
+      "summary": "团队用可编辑的场景程序和目标镜头录像，分别检查智能体是否写对动作、相机是否拍到动作、视频模型是否保留动作。在支持直接生成的六款模型上，先由智能体制作无纹理引导动画，平均任务得分提高了 25.17 分，满分为 100 分。研究者故意改错引导动画中的一个事件后，40 段视频中有 31 段复现了这个错误。",
+      "source": "作者项目仓库与论文 arXiv:2612.45348，首版于 2026-12-28（UTC）提交，入选 2026-12-30 Hugging Face Daily Papers。2026-12-31 核验，归档至 2026-12-30 日报。",
+      "highlight": "项目提供可运行的 Three.js 场景和同一镜头的生成结果，逐帧对照就能判断应先改场景程序还是重做视频。",
+      "tags": [
+        "Code-to-Video",
+        "Three.js",
+        "Agent Evaluation"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 1,
+      "time": "2026-12-30",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Qwen Code 0.35.0 允许中途插入新要求，还能按工作区释放闲置运行环境",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+      "summary": "在托管智能体会话里，用户可以选中一条或全部排队消息，打断当前模型输出并立即送入新要求。本地服务状态页支持筛选和排序运行环境，用户可以逐个清理，也能按工作区批量释放闲置资源。",
+      "source": "QwenLM/qwen-code 官方 GitHub Releases，北京时间 2026-12-30 13:02 发布 v0.35.0。2026-12-31 核验，归档至 2026-12-30 日报。",
+      "highlight": "如果任务方向已经改变，可以提前发出纠正指令，再检查智能体是否仍在执行被撤回的步骤。",
+      "tags": [
+        "Qwen Code",
+        "Coding Agents",
+        "Runtime Management"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 2,
+      "time": "2026-12-30",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "MemGist 让模型先用压缩记忆，再按需找回原文",
+      "url": "https://arxiv.org/abs/2612.45943",
+      "summary": "MemGist 让选定的记忆词元承担两项工作，既用紧凑表示保留上下文，也为对应原文建立索引。研究者用三阶段监督微调和强化学习训练模型决定何时存储、何时回忆、何时读取原文。在包含 128K 个词元的历史记录上，作者报告解码速度达到保留完整键值缓存方案的 3.66 倍。",
+      "source": "作者论文 arXiv:2612.45943，首版于 2026-12-29（UTC）提交，入选 2026-12-30 Hugging Face Daily Papers。2026-12-31 核验，归档至 2026-12-30 日报。",
+      "highlight": "评测时可以分别问一段对话的大意和其中精确的版本号，观察模型是否会在需要细节时取回原句。",
+      "tags": [
+        "Long-Term Memory",
+        "Retrieval",
+        "KV Cache"
+      ],
+      "topic": [
+        "memory",
+        "rag",
+        "post-training"
+      ],
+      "id": 3,
+      "time": "2026-12-30",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "LingYu 发布 47 项双臂机器人任务的真实遥操作记录，保留各传感器原始采样频率",
+      "url": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-v110-47-tasks",
+      "summary": "LingYu Robotics 公开的 1.1.0 版数据集包含 2,683 段演示，覆盖七类场景，共计 53.05 小时。原生 MCAP 文件保留了 45 赫兹双目视频、77 赫兹控制器输入和 200 赫兹机械臂关节指令，研究者可自行选择重采样和对齐方式。",
+      "source": "Hugging Face 社区作者 LingYu-Robotics 的文章，北京时间 2026-12-30 13:49 发布。2026-12-31 核验，归档至 2026-12-30 日报。",
+      "highlight": "抓取失败时，可以回看手柄输入、关节指令和画面之间的时间差，检查动作与观察是否错位。",
+      "tags": [
+        "Robotics",
+        "Teleoperation",
+        "Multimodal Data"
+      ],
+      "id": 4,
+      "time": "2026-12-30",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "YiMu v1 在生成数字人视频时接收连续指令，同步调整语音、动作和场景",
+      "url": "https://github.com/YiMu-VidGen/YiMu",
+      "summary": "用户提供参考图像与声音样本后，可以在生成过程中继续输入文字，指挥角色说话、改变身体动作或拿起道具。作者在并行计算和低精度推理条件下报告，模型可按每秒 24 帧输出 768p 视频，首帧等待时间约为 900 毫秒。",
+      "source": "作者项目仓库与论文 arXiv:2612.45409，首版于 2026-12-28（UTC）提交，入选 2026-12-30 Hugging Face Daily Papers。2026-12-31 核验，归档至 2026-12-30 日报。",
+      "highlight": "测试实时互动时，还需要单独测量发出第二条指令后，角色过多久才开始改变动作。",
+      "tags": [
+        "Avatar Generation",
+        "Streaming Video",
+        "Audio-Visual Synchronization"
+      ],
+      "id": 5,
+      "time": "2026-12-30",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "编程任务失败后值得换执行框架吗？一项复盘按首次使用的框架分组比较",
+      "url": "https://huggingface.co/blog/AlElG/same-model-different-harness-part-2",
+      "summary": "作者重看 25 种编程智能体框架的运行记录，固定任务、模型和推理设置，比较一次失败之后其他独立尝试的通过率。起始框架排在末六位时，原框架重试的通过率为 22.18%，换用前六位框架的平均通过率为 36.18%。所有尝试均从头开始，没有继承上次的报错和修改。",
+      "source": "Hugging Face 社区作者 AlElG 的文章，北京时间 2026-12-30 05:13 发布。2026-12-31 核验，归档至 2026-12-30 日报。",
+      "highlight": "分析重试策略时，先把起始框架按表现分组，可以避免失败次数多的框架左右总体结论。",
+      "tags": [
+        "Coding Agents",
+        "Evaluation",
+        "Retry Strategy"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 6,
+      "time": "2026-12-30",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "微软 FocalRL 让长任务中的智能体回到关键错误发生前，练习局部修正",
+      "url": "https://github.com/microsoft/FocalRL",
+      "summary": "FocalRL 先在失败记录中定位影响结果的关键步骤，再恢复到出错前的状态，尝试几种后续操作。训练过程同时使用局部修正评分和完整任务结果。作者报告，基于 Qwen3.5-9B 训练的研究智能体在 BrowseComp 上达到 57.9% 的准确率。",
+      "source": "作者项目仓库与论文 arXiv:2612.37570，首版于 2026-12-22（UTC）提交，入选 2026-12-30 Hugging Face Daily Papers。2026-12-31 核验，归档至 2026-12-30 日报。",
+      "highlight": "把检索选错资料和写作引用错误分开评价，可以让训练反馈更准确地落在出错的那一步。",
+      "tags": [
+        "FocalRL",
+        "Reinforcement Learning",
+        "Credit Assignment"
+      ],
+      "topic": [
+        "agent",
+        "post-training"
+      ],
+      "id": 7,
+      "time": "2026-12-30",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "AWS 团队展示如何让新项目按需求找到前人做过的智能体组件",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "summary": "团队把分散在不同项目中的可复用组件编入目录，补充功能摘要、审核状态和使用历史，让工程师与智能体按需求检索。目录管理的组件已超过 100 个，团队还用工程师最终选择的组件来评估推荐结果。",
+      "source": "AWS 机器学习博客订阅源，北京时间 2026-12-30 00:52 发布。2026-12-31 核验，归档至 2026-12-30 日报。",
+      "highlight": "保留推荐清单和最终采用记录，有助于区分检索没有找到合适组件，还是找到了却不符合项目条件。",
+      "tags": [
+        "Asset Reuse",
+        "Semantic Search",
+        "AI Engineering"
+      ],
+      "topic": [
+        "rag",
+        "agent"
+      ],
+      "id": 8,
+      "time": "2026-12-30",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "MapNavBench 测试机器人看手绘地图找路，标出当前位置后成功率从 52% 升至 98%",
+      "url": "https://arxiv.org/abs/2612.45578",
+      "summary": "团队把同一类导航任务使用的地图从等比例俯视图逐步简化到只保留地标和连接关系的草图。模型在两种地图上的成功率分别为 90% 和 52%，在草图上获知自身位置后达到 98%。另一组实验显示，地图过期时，即使知道当前位置也可能走回头路。",
+      "source": "作者论文 arXiv:2612.45578，首版于 2026-12-28（UTC）提交，入选 2026-12-30 Hugging Face Daily Papers。2026-12-31 核验，归档至 2026-12-30 日报。",
+      "highlight": "可以把地图定位、路线规划和现场变化分开测试，先确认机器人是否知道自己站在哪里。",
+      "tags": [
+        "Robot Navigation",
+        "Vision Language Models",
+        "MCP"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 9,
+      "time": "2026-12-30",
+      "stars": null
+    },
+    {
+      "category": "tool",
+      "title": "Langfuse 4.107 支持复制单次调用轨迹，并通过网址分享仪表盘筛选条件",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.107.0",
+      "summary": "开发者可以把一条执行轨迹复制为 JSON，也能用 J 和 K 在轨迹之间切换。仪表盘支持把筛选条件写入网址，图表也可以使用固定的时间分桶和保存的默认时间范围。",
+      "source": "langfuse/langfuse 官方 GitHub Releases，北京时间 2026-12-30 00:04 发布 v4.107.0。2026-12-31 核验，归档至 2026-12-30 日报。",
+      "highlight": "排查偶发问题时，可以先看同一时段的调用分布，再选一条失败记录与相邻成功记录逐步对照。",
+      "tags": [
+        "Langfuse",
+        "LLM Observability",
+        "Tracing"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 10,
+      "time": "2026-12-30",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "Cast 按上下文复用情况为多个智能体分配推理实例",
+      "url": "https://arxiv.org/abs/2612.46239",
+      "summary": "Cast 在安排哪些智能体共用实例时，会估计上下文前缀能在缓存中保留多久、未命中时需重新处理多少输入，以及共享计算的耗时。研究者在四套多智能体工作流中与 Agentix 比较，平均调用延迟最多降低 44%，平均任务完成时间最多缩短 42%。",
+      "source": "作者论文 arXiv:2612.46239，首版于 2026-12-29（UTC）提交，入选 2026-12-30 Hugging Face Daily Papers。2026-12-31 核验，归档至 2026-12-30 日报。",
+      "highlight": "优化多智能体服务时，可以同时关注单次调用延迟与整个任务耗时，检查排队和缓存竞争是否抵消了加速。",
+      "tags": [
+        "Multi-Agent Systems",
+        "KV Cache",
+        "Inference Scheduling"
+      ],
+      "topic": [
+        "agent",
+        "memory"
+      ],
+      "id": 11,
+      "time": "2026-12-30",
+      "stars": null
+    },
+    {
+      "category": "paper",
+      "title": "HandCrafter 从单机位视频补出其他视角，重建被物体挡住的手部动作",
+      "url": "https://arxiv.org/abs/2612.45443",
+      "summary": "研究者先用几何模型把视频投影到新的观察角度，再由视频扩散模型补全缺失区域。系统借助少量二维关节位置，在多个视角之间估计手部姿态与形状，省去逐帧检测和裁剪手部图像的步骤。",
+      "source": "作者论文 arXiv:2612.45443，首版于 2026-12-28（UTC）提交，入选 2026-12-30 Hugging Face Daily Papers。2026-12-31 核验，归档至 2026-12-30 日报。",
+      "highlight": "在角色动作采集里，可以重点检查手指绕到物体背后、再回到画面时，关节运动是否连续。",
+      "tags": [
+        "Hand Tracking",
+        "3D Reconstruction",
+        "Video Diffusion"
+      ],
+      "id": 12,
+      "time": "2026-12-30",
+      "stars": null
+    },
+    {
+      "category": "tutorial",
+      "title": "如何只学习删掉哪些权重？一份后训练教程用笔记本演示掩码学习",
+      "url": "https://huggingface.co/blog/ToluClassics/paper-reproduction-the-surprising-effectiveness-of",
+      "summary": "这篇复现教程冻结预训练权重，另行训练掩码，用它决定把哪些权重置零。文中引用的原论文实验显示，在所测设置中，置零不到 0.05% 的权重也能取得与全量微调相近的表现。教程提供可运行的笔记本，逐步解释掩码初始化和更新过程。",
+      "source": "Hugging Face 社区作者 ToluClassics 的文章，北京时间 2026-12-30 23:07 发布。2026-12-31 核验，归档至 2026-12-30 日报。",
+      "highlight": "复现时可以加一组随机置零相同比例权重的对照，检查性能变化与挑选权重的方法有多大关系。",
+      "tags": [
+        "Post-Training",
+        "Model Pruning",
+        "Supervised Fine-Tuning"
+      ],
+      "topic": [
+        "post-training"
+      ],
+      "id": 13,
+      "time": "2026-12-30",
+      "stars": null
+    },
+    {
+      "category": "repo",
+      "title": "SWE-Xplorer 让编程智能体合并到达同一代码状态的探索记录，再挑选补丁",
+      "url": "https://github.com/kagnlp/SWE-Xplorer",
+      "summary": "每轮搜索都会尝试多条修改路径，汇总到达相同代码状态的线索，再选择值得继续探索的路径，最后比较候选补丁。在 SWE-bench Verified 上使用 GPT-5 mini 时，搜索轮次从三轮增至五轮，任务解决率从 54.6% 提升至 61.4%。",
+      "source": "作者项目仓库与论文 arXiv:2612.44936，首版于 2026-12-28（UTC）提交，入选 2026-12-30 Hugging Face Daily Papers。2026-12-31 核验，归档至 2026-12-30 日报。",
+      "highlight": "增加搜索预算后，记录新找到的修复方案数量和重复探索比例，能看出多跑几轮是否带来了不同解法。",
+      "tags": [
+        "Coding Agents",
+        "Tree Search",
+        "SWE-bench"
+      ],
+      "topic": [
+        "agent"
+      ],
+      "id": 14,
+      "time": "2026-12-30",
+      "stars": null
+    },
+    {
+      "category": "news",
+      "title": "Hugging Face 工程师回顾 2026 年的 42 项开放音频 AI 成果",
+      "url": "https://huggingface.co/blog/bezzam/audio-2026",
+      "summary": "作者 Eric Bezzam 整理了语音合成、转写、直接语音对话、说话人分离和音频数据等领域的 42 个项目。其中 14 项涉及语音合成、10 项涉及自动语音识别，同一项目可能属于多个类别。文章还讨论了小模型、流式听写、全双工对话和多语言评测。",
+      "source": "Hugging Face 社区作者 bezzam 的文章，北京时间 2026-12-30 19:41 发布。2026-12-31 核验，归档至 2026-12-30 日报。",
+      "highlight": "为语音助手选型时，可以先按听写、实时对话或多人录音区分使用场景，再回到项目页面核对语言覆盖和延迟。",
+      "tags": [
+        "Audio AI",
+        "Speech Recognition",
+        "Speech Synthesis"
+      ],
+      "id": 15,
+      "time": "2026-12-30",
+      "stars": null
+    }
+  ]
+}
